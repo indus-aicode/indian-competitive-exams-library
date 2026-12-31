@@ -1,268 +1,1283 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Indian Competitive Exams Digital Library</title>
-  <meta name="description" content="Verified portals for Indian competitive exams and global open textbooks, courses, research, and olympiads." />
-  <meta name="theme-color" content="#07040f" />
+  <title>Digital Gurukul Granthalaya</title>
+  <meta name="description" content="A calm index of 541 verified portals for Indian competitive exams and global open learning. Search, save, and open the official source. Nothing is re-hosted." />
+  <meta name="theme-color" content="#FAF6EE" />
+  <meta property="og:title" content="Digital Gurukul Granthalaya" />
+  <meta property="og:description" content="विद्या ददाति विनयम् — open knowledge from UPSC to global research." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23FAF6EE' width='32' height='32'/%3E%3Cpath d='M16 5c2 4 2 6 0 8-2-2-2-4 0-8zm0 8c3 1 6 3 6 7 0 4-3 7-6 7s-6-3-6-7c0-4 3-6 6-7z' fill='none' stroke='%23C2591A' stroke-width='1.4'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600;700&family=Noto+Sans+Devanagari:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root { --paper:#ffe9f3; --sheet:#fff7fb; --ink:#1a0a16; --muted:#5c3a4e; --line:#f0b4d0; --indigo:#9a1458; --on:#fff7fb; --amber:#0c6470; --amber-soft:#d7f6fb; --indigo-soft:#ffd0e6; color-scheme:light; }
-    html[data-theme="dark"] { --paper:#07040f; --sheet:#140a1c; --ink:#f6eef8; --muted:#d8c8e0; --line:#4a2758; --indigo:#ff4d9a; --on:#14010c; --amber:#67e8ff; --amber-soft:#123038; --indigo-soft:#3d1633; color-scheme:dark; }
-    * { box-sizing:border-box; }
-    body {
-      margin:0;
-      color:var(--ink);
-      font-family:Outfit,"Segoe UI",sans-serif;
-      line-height:1.45;
-      background:
-        radial-gradient(900px 420px at 100% -10%, color-mix(in srgb, var(--indigo) 55%, transparent), transparent 60%),
-        radial-gradient(700px 380px at -10% 0%, color-mix(in srgb, var(--amber) 40%, transparent), transparent 55%),
-        var(--paper);
-    }
-    body::before {
-      content:"";
-      position:fixed;
-      inset:0;
-      pointer-events:none;
-      background-image:linear-gradient(color-mix(in srgb, var(--ink) 7%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--ink) 7%, transparent) 1px, transparent 1px);
-      background-size:56px 56px;
-      mask-image:linear-gradient(to bottom, #000, transparent 72%);
-    }
-    button, select, a { font:inherit; }
-    button { cursor:pointer; }
-    .wrap { position:relative; z-index:1; max-width:72rem; margin:0 auto; padding:1.25rem 1rem 3rem; }
-    .top { display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; }
-    .kicker { margin:0; font-size:.75rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--amber); }
-    h1 { font-family:"Bebas Neue","Arial Narrow",sans-serif; font-weight:400; letter-spacing:.02em; font-size:clamp(3.2rem,9vw,6.4rem); line-height:.86; margin:.35rem 0 .6rem; max-width:12ch; text-shadow:0 0 28px color-mix(in srgb, var(--indigo) 70%, transparent); }
-    .lede, .host, .card p, .guide p { color:var(--muted); }
-    .lede { margin:0; max-width:40rem; }
-    .stats { margin:.85rem 0 0; font-weight:700; letter-spacing:.04em; text-transform:uppercase; font-size:.92rem; }
-    .stats b { color:var(--indigo); }
-    .stats em { color:var(--amber); font-style:normal; }
-    .ghost, .scope, .chip, .seg button, select { min-height:2.75rem; border-radius:2px 16px; border:1px solid var(--line); background:var(--sheet); color:var(--ink); font-weight:700; }
-    .ghost { padding:0 .9rem; }
-    details { margin-top:1rem; border:1px solid var(--line); border-radius:2px 18px; background:color-mix(in srgb, var(--sheet) 88%, transparent); }
-    summary { min-height:2.75rem; padding:.8rem 1rem; font-weight:700; cursor:pointer; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; }
-    .guide { display:grid; gap:1rem; border-top:1px solid var(--line); padding:1rem; }
-    @media (min-width:800px) { .guide { grid-template-columns:1fr 1fr 1fr; } .row select { flex:1 1 16rem; } }
-    .guide h2 { font-family:"Bebas Neue",sans-serif; font-size:1.6rem; letter-spacing:.04em; margin:0; color:var(--ink); font-weight:400; }
-    .bar { position:sticky; top:0; z-index:5; margin:1rem -1rem 0; padding:.75rem 1rem 0; background:color-mix(in srgb, var(--paper) 84%, transparent); backdrop-filter:blur(16px); }
-    .search { width:100%; height:3rem; border-radius:2px 16px; border:1px solid color-mix(in srgb, var(--indigo) 45%, var(--line)); background:var(--sheet); color:var(--ink); padding:0 1rem; }
-    .row, .scroll { display:flex; gap:.45rem; margin-top:.6rem; }
-    .row { flex-wrap:wrap; }
-    .row select { flex:1 1 100%; }
-    .scroll { overflow-x:auto; padding-bottom:.35rem; }
-    .scope, .chip, .seg button { flex:0 0 auto; padding:0 .85rem; }
-    select { padding:0 .75rem; max-width:100%; }
-    .seg { display:inline-flex; border:1px solid var(--line); border-radius:2px 16px; overflow:hidden; background:var(--sheet); }
-    .seg button { border:0; border-radius:0; }
-    [aria-pressed="true"] { background:var(--indigo); color:var(--on); border-color:transparent; }
-    .scope[aria-pressed="true"] { background:var(--ink); color:var(--paper); }
-    .meta { display:flex; justify-content:space-between; align-items:center; gap:.75rem; margin:.7rem 0 .9rem; flex-wrap:wrap; }
-    .grid { display:grid; gap:.75rem; }
-    @media (min-width:800px) { .grid { grid-template-columns:1fr 1fr; } }
-    @media (min-width:1100px) { .grid { grid-template-columns:1fr 1fr 1fr; } }
-    .card { position:relative; background:linear-gradient(160deg, color-mix(in srgb, var(--indigo) 18%, var(--sheet)), var(--sheet) 48%); border:1px solid var(--line); border-radius:2px 18px; padding:.95rem 1rem 1rem; display:flex; flex-direction:column; gap:.45rem; box-shadow:inset 3px 0 0 var(--indigo); transition:transform .18s ease, box-shadow .18s ease; }
-    .card:hover { transform:translateY(-3px); box-shadow:inset 3px 0 0 var(--amber), 0 16px 36px color-mix(in srgb, var(--indigo) 30%, transparent); }
-    .tier { margin:0; font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--amber); }
-    .card h3 { margin:0; font-family:"Bebas Neue",sans-serif; font-size:1.7rem; font-weight:400; letter-spacing:.03em; line-height:.95; color:var(--ink); }
-    .card p { margin:0; }
-    .host { font-size:.8rem; }
-    .actions { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:auto; padding-top:.35rem; }
-    .actions a, .actions button, .more { min-height:2.6rem; border-radius:2px 16px; border:1px solid var(--line); background:var(--sheet); color:var(--ink); padding:0 .75rem; text-decoration:none; font-weight:700; display:inline-flex; align-items:center; }
-    .actions a.primary { background:var(--indigo); color:var(--on); border-color:transparent; flex:1; justify-content:center; letter-spacing:.06em; text-transform:uppercase; }
-    .badge { font-size:.72rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; border-radius:2px 10px; padding:.15rem .5rem; background:var(--indigo-soft); color:var(--indigo); }
-    .badge.warn { background:var(--amber-soft); color:var(--amber); }
-    .morewrap { display:flex; justify-content:center; margin-top:1rem; }
-    .toast { position:fixed; left:50%; bottom:1rem; transform:translateX(-50%); background:var(--indigo); color:var(--on); padding:.6rem 1rem; border-radius:2px 16px; font-weight:700; z-index:9; }
-    .empty { padding:2rem 1rem; text-align:center; color:var(--muted); }
-    :focus-visible { outline:2px solid var(--amber); outline-offset:2px; }
-    @media (prefers-reduced-motion: reduce) { .card, .card:hover { transition:none; transform:none; } }
-  </style>
+:root {
+  --paper: #faf6ee;
+  --sheet: #f3ece0;
+  --line: #dfd3be;
+  --ink: #1e1b18;
+  --muted: #5c5346;
+  --saffron: #c2591a;
+  --saffron-fill: #8e3a0e;
+  --brass: #a67c2e;
+  --brass-ink: #6f4c14;
+  --leaf: #2e5e42;
+  --leaf-soft: #e4efe7;
+  --sand: #e7ddd0;
+  --on-accent: #fff8f1;
+  --shadow: 0 1px 0 rgba(30, 27, 24, 0.04);
+  color-scheme: light;
+}
+
+html[data-theme="sandhya"] {
+  --paper: #141210;
+  --sheet: #1e1a17;
+  --line: #332c25;
+  --ink: #f2e9dc;
+  --muted: #c9bba8;
+  --saffron: #e08e45;
+  --saffron-fill: #e08e45;
+  --brass: #d4a15a;
+  --brass-ink: #e0b56a;
+  --leaf: #9dccae;
+  --leaf-soft: #1c2820;
+  --sand: #2a241e;
+  --on-accent: #1a120c;
+  --shadow: none;
+  color-scheme: dark;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+html,
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--saffron-fill);
+}
+
+h1,
+h2,
+h3 {
+  font-family: Eczar, "Palatino Linotype", Palatino, serif;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.sr,
+.skip {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip:focus {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 50;
+  width: auto;
+  height: auto;
+  margin: 0;
+  clip: auto;
+  padding: 0.6rem 0.9rem;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+}
+
+.mast,
+.adhyaya,
+.results,
+.pager,
+.colophon {
+  width: min(1120px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.mast {
+  padding: 1.5rem 0 0.5rem;
+}
+
+.mast-bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.emblem {
+  width: 42px;
+  height: 42px;
+  flex: none;
+  color: var(--saffron);
+  margin-top: 0.2rem;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brass-ink);
+}
+
+h1 {
+  margin: 0.1rem 0 0;
+  font-size: clamp(2.1rem, 5vw, 3.6rem);
+  line-height: 0.95;
+  max-width: 16ch;
+}
+
+.subtitle {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.sanskrit {
+  font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", sans-serif;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lede {
+  max-width: 42rem;
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+}
+
+.license-banner {
+  margin-top: 0.85rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--brass-ink);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.rule {
+  margin: 1.15rem 0 0.2rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  height: 4px;
+}
+
+.utilities,
+.realms,
+.chips,
+.controls,
+.actions,
+.drawer-actions,
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.utilities {
+  align-items: center;
+}
+
+.text-btn,
+.chip,
+.realms button,
+.seg button,
+.actions button,
+.actions a,
+.drawer-actions button,
+.pager button,
+.to-top,
+.more-exams {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  background: var(--sheet);
+  border-radius: 2px;
+  padding: 0 0.85rem;
+  font-weight: 600;
+}
+
+.text-btn {
+  background: transparent;
+}
+
+.text-btn.quiet {
+  border-color: transparent;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.adhyaya {
+  padding: 1rem 0 0.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.realms button[aria-pressed="true"],
+.chip[aria-pressed="true"],
+.seg button[aria-pressed="true"] {
+  background: var(--saffron-fill);
+  border-color: var(--saffron-fill);
+  color: var(--on-accent);
+}
+
+.realms .hint {
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.realms span:not(.hint) {
+  font-variant-numeric: tabular-nums;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 52px;
+  padding: 0 0.9rem;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.search svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  color: var(--brass-ink);
+}
+
+.search input {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  border: 0;
+  background: transparent;
+  outline: none;
+}
+
+.search input::placeholder {
+  color: var(--muted);
+}
+
+.chips {
+  align-items: center;
+}
+
+.more-exams {
+  display: none;
+  align-self: flex-start;
+  color: var(--brass-ink);
+  background: transparent;
+}
+
+.controls {
+  align-items: center;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--line);
+}
+
+.section-label {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+
+select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  background: var(--sheet);
+  border-radius: 2px;
+  padding: 0 0.7rem;
+}
+
+.seg {
+  display: inline-flex;
+  flex-wrap: wrap;
+  border: 1px solid var(--line);
+  background: var(--sheet);
+}
+
+.seg button {
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.seg button + button {
+  border-left: 1px solid var(--line);
+}
+
+.count {
+  margin: 0;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.results {
+  padding: 1rem 0 0.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.results.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 1rem 1rem 0.95rem;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-left-width: 3px;
+  border-left-color: var(--saffron);
+  box-shadow: var(--shadow);
+}
+
+.card[data-source="global"] {
+  border-left-color: var(--brass);
+}
+
+.kicker {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brass-ink);
+}
+
+.card h2,
+.list-title {
+  margin: 0;
+  font-size: 1.45rem;
+  line-height: 1.15;
+}
+
+.summary,
+.license,
+.domain-line,
+.empty,
+.drawer-note,
+.dialog-body p,
+.colophon p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.summary {
+  font-size: 0.95rem;
+}
+
+.license {
+  font-size: 0.8rem;
+}
+
+.domain-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.7rem;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.domain-line a {
+  color: var(--ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.seal {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
+  padding: 0 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.seal.open {
+  color: var(--leaf);
+  background: var(--leaf-soft);
+}
+
+.seal.only {
+  color: var(--muted);
+  background: var(--sand);
+}
+
+.actions {
+  margin-top: auto;
+  padding-top: 0.35rem;
+}
+
+.actions a,
+.actions button,
+.drawer-actions button {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.actions a.primary,
+.drawer-actions button.primary {
+  background: var(--saffron-fill);
+  border-color: var(--saffron-fill);
+  color: var(--on-accent);
+}
+
+.pager {
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0 1rem;
+}
+
+.pager button[aria-current="page"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.pager .gap {
+  color: var(--muted);
+  min-width: 1rem;
+  text-align: center;
+}
+
+.colophon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  align-items: center;
+  padding: 0.5rem 0 5rem;
+  border-top: 1px solid var(--line);
+}
+
+.colophon p {
+  flex: 1 1 16rem;
+  font-size: 0.9rem;
+}
+
+.to-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 15;
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1rem;
+  transform: translateX(-50%);
+  z-index: 40;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.65rem 1rem;
+  font-weight: 650;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(30, 27, 24, 0.42);
+  z-index: 25;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 30;
+  width: min(26rem, 100%);
+  height: 100%;
+  background: var(--sheet);
+  border-left: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1rem 1.5rem;
+}
+
+.drawer-head,
+.dialog-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.6rem;
+}
+
+.drawer-head h2,
+.dialog-head h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.drawer-note {
+  margin: 0.75rem 0;
+  font-size: 0.9rem;
+}
+
+.drawer-body {
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+  min-height: 0;
+}
+
+.saved-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.saved-row a {
+  color: var(--ink);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.saved-row button {
+  align-self: flex-start;
+  min-height: 36px;
+  border: 0;
+  background: none;
+  color: var(--saffron-fill);
+  padding: 0;
+  font-weight: 650;
+}
+
+dialog {
+  width: min(40rem, calc(100% - 2rem));
+  border: 1px solid var(--line);
+  background: var(--sheet);
+  color: var(--ink);
+  padding: 1rem 1.1rem 1.25rem;
+}
+
+dialog::backdrop {
+  background: rgba(30, 27, 24, 0.46);
+}
+
+.dialog-body {
+  display: grid;
+  gap: 1rem;
+  padding-top: 0.9rem;
+}
+
+.dialog-body h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.35rem;
+}
+
+.dialog-body ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+.empty {
+  padding: 2.5rem 0.5rem;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
+body.is-focus .brand,
+body.is-focus .intro,
+body.is-focus .rule {
+  display: none;
+}
+
+body.is-focus .mast {
+  padding-top: 0.75rem;
+}
+
+@media (max-width: 639px) {
+  .chips:not(.is-open) .chip:nth-child(n + 7) {
+    display: none;
+  }
+
+  .more-exams {
+    display: inline-flex;
+  }
+
+  .count {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (min-width: 720px) {
+  .results:not(.list) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1100px) {
+  .results:not(.list) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--saffron-fill);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+</style>
+  <script>
+    try {
+      if (localStorage.getItem("gurukul-theme") === "sandhya") {
+        document.documentElement.dataset.theme = "sandhya";
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", "#141210");
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="top">
-        <p class="kicker">Vice night terminal · India + global</p>
-        <button class="ghost" id="theme" type="button">Day</button>
-      </div>
-      <h1>Indian Competitive Exams Digital Library</h1>
-      <p class="lede">Verified portals for Indian exams, from UPSC to Group D, plus global open textbooks, courses, research, and olympiads. Search, then open the official site.</p>
-      <p class="stats"><b id="total">541</b> links · <span id="sections">18</span> sections · <em id="mirrors">0</em> safe to mirror</p>
-      <details>
-        <summary>Licensing and how to use this</summary>
-        <div class="guide">
-          <div>
-            <h2>Safe to mirror</h2>
-            <p>Only when the license says so: CC BY, CC BY-SA, CC BY-NC-SA, GODL, public domain, or a permissive code license. Keep the attribution.</p>
-          </div>
-          <div>
-            <h2>Link only</h2>
-            <p>Do not re-host NCERT textbooks, NDLI, Balbharati, NIMI manuals, or paid-audit course platforms. Open the official page instead.</p>
-          </div>
-          <div>
-            <h2>Two catalogs</h2>
-            <p>India exams covers the December 2026 verified directory. Global library adds open textbooks, OCW, research archives, civil-service data, CS curricula, and olympiads.</p>
-          </div>
-        </div>
-      </details>
-    </header>
-    <div class="bar">
-      <input class="search" id="q" type="search" placeholder="Search UPSC, OpenStax, arXiv, olympiad, or a site" aria-label="Search resources" />
-      <div class="scroll" id="scopes" role="group" aria-label="Catalog"></div>
-      <div class="row">
-        <select id="section" aria-label="Section"></select>
-        <div class="seg" role="group" aria-label="License">
-          <button type="button" data-lic="all" aria-pressed="true">All</button>
-          <button type="button" data-lic="mirror">Safe to mirror</button>
-          <button type="button" data-lic="official">Link only</button>
+  <a class="skip" href="#results">Skip to the index</a>
+  <header class="mast">
+    <div class="mast-bar">
+      <div class="brand">
+        <svg class="emblem" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="26" r="5.5" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M24 8c2.2 4.2 2.2 6.4 0 8.2C21.8 14.4 21.8 12.2 24 8z" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M12 20c4 1.2 6.2 3.2 7.2 6.4-3.4-.2-6-1.6-7.2-6.4zM36 20c-4 1.2-6.2 3.2-7.2 6.4 3.4-.2 6-1.6 7.2-6.4z" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M10 30c3.6 2.4 6.6 2.8 9.2 1.6-2.2 2.6-5.2 3.6-9.2 1.6zM38 30c-3.6 2.4-6.6 2.8-9.2 1.6 2.2 2.6 5.2 3.6 9.2 1.6z" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M24 31.5v8" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+        <div>
+          <p class="eyebrow">Granthalaya</p>
+          <h1>Digital Gurukul Granthalaya</h1>
         </div>
       </div>
-      <div class="scroll" id="chips" role="group" aria-label="Topics"></div>
-      <div class="meta">
-        <p id="count" aria-live="polite">Loading catalog</p>
-        <div class="seg">
-          <button type="button" id="savedOnly" aria-pressed="false">Saved</button>
-        </div>
+      <div class="utilities">
+        <button type="button" id="focus" class="text-btn" aria-pressed="false">Focus</button>
+        <button type="button" id="theme" class="text-btn">Sandhya</button>
+        <button type="button" id="open-desk" class="text-btn" aria-haspopup="dialog">
+          Desk <span id="desk-count">0</span>
+        </button>
       </div>
     </div>
-    <div id="results"></div>
-    <div class="morewrap"><button class="more" id="more" type="button" hidden>Show more</button></div>
+    <p class="subtitle intro">
+      <span class="sanskrit" lang="sa">विद्या ददाति विनयम्</span>
+      — Open Knowledge from UPSC to Global Research
+    </p>
+    <p class="lede intro">A quiet index of official and open portals. Indian exams from UPSC to Group D, plus global textbooks, courses, research, and olympiads. Nothing is re-hosted.</p>
+    <button type="button" class="license-banner intro" id="open-license">Licensing & 2026 domain shifts</button>
+    <div class="rule" aria-hidden="true"></div>
+  </header>
+
+  <div class="adhyaya">
+    <div class="realms" role="group" aria-label="Realm">
+      <button type="button" data-realm="all" aria-pressed="true">All <span id="count-all">—</span></button>
+      <button type="button" data-realm="india" aria-pressed="false">Bharatiya Pariksha <span id="count-india">—</span></button>
+      <button type="button" data-realm="global" aria-pressed="false">Vishwa Vidya <span class="hint">Global</span> <span id="count-global">—</span></button>
+    </div>
+
+    <label class="search">
+      <span class="sr">Search the granthalaya</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 16.5L20 20.5" stroke="currentColor" stroke-width="1.6"/></svg>
+      <input id="q" type="search" placeholder="Search by exam (UPSC, RRB Group D, GATE, IELTS), textbook, or portal..." autocomplete="off" />
+    </label>
+
+    <div id="chips" class="chips" role="group" aria-label="Exam paths">
+      <button type="button" class="chip" data-exam="upsc" aria-pressed="false">UPSC</button>
+      <button type="button" class="chip" data-exam="ssc" aria-pressed="false">SSC</button>
+      <button type="button" class="chip" data-exam="rail" aria-pressed="false">Railways / Group D</button>
+      <button type="button" class="chip" data-exam="psc" aria-pressed="false">State PSC</button>
+      <button type="button" class="chip" data-exam="bank" aria-pressed="false">Banking & Defence</button>
+      <button type="button" class="chip" data-exam="ncert" aria-pressed="false">NCERT & SCERT</button>
+      <button type="button" class="chip" data-exam="gate" aria-pressed="false">GATE / NEET / JEE</button>
+      <button type="button" class="chip" data-exam="global" aria-pressed="false">Global Exams</button>
+      <button type="button" class="chip" data-exam="cs" aria-pressed="false">CS & AI</button>
+      <button type="button" class="chip" data-exam="olymp" aria-pressed="false">Olympiads & GitHub</button>
+    </div>
+    <button type="button" id="more-exams" class="more-exams" aria-expanded="false">+ More Exams</button>
+
+    <div class="controls">
+      <label class="section-label">
+        <span class="sr">Section</span>
+        <select id="section"></select>
+      </label>
+      <div class="seg" role="group" aria-label="License">
+        <button type="button" data-lic="all" aria-pressed="true">All</button>
+        <button type="button" data-lic="mirror" aria-pressed="false">Safe to Mirror</button>
+        <button type="button" data-lic="official" aria-pressed="false">Link Only</button>
+      </div>
+      <div class="seg" role="group" aria-label="Layout">
+        <button type="button" id="view-cards" data-view="cards" aria-pressed="true">Cards</button>
+        <button type="button" id="view-list" data-view="list" aria-pressed="false">List</button>
+      </div>
+      <button type="button" id="clear" class="text-btn quiet">Clear</button>
+      <p id="count" class="count" aria-live="polite">Opening the granthalaya…</p>
+    </div>
   </div>
-  <div class="toast" id="toast" hidden>Link copied</div>
+
+  <main id="results" class="results" tabindex="-1"></main>
+  <nav id="pager" class="pager" aria-label="Pages" hidden></nav>
+
+  <footer class="colophon">
+    <p>URLs are kept as verified. Mega-portals such as NCERT, NDLI, NPTEL, and arXiv hold more than one row can show.</p>
+    <button type="button" class="text-btn quiet" id="open-license-2">Licensing & 2026 domain shifts</button>
+  </footer>
+
+  <button type="button" id="to-top" class="to-top" hidden>Back to top</button>
+  <div id="toast" class="toast" role="status" hidden>Link copied</div>
+
+  <div id="backdrop" class="backdrop" hidden></div>
+  <aside id="desk" class="drawer" role="dialog" aria-modal="true" aria-labelledby="desk-title" hidden>
+    <div class="drawer-head">
+      <h2 id="desk-title">Shishya Desk</h2>
+      <button type="button" id="close-desk" class="text-btn">Close</button>
+    </div>
+    <p class="drawer-note">Saved on this browser. Export before you clear the site data.</p>
+    <div class="drawer-actions">
+      <button type="button" id="export-json">Export JSON</button>
+      <button type="button" id="export-text">Export text</button>
+    </div>
+    <div id="desk-list" class="drawer-body"></div>
+  </aside>
+
+  <dialog id="license" aria-labelledby="license-title">
+    <div class="dialog-head">
+      <h2 id="license-title">Licensing & 2026 domain shifts</h2>
+      <button type="button" id="close-license" class="text-btn">Close</button>
+    </div>
+    <div class="dialog-body">
+      <section>
+        <h3>Safe to mirror</h3>
+        <p>Copy only when the license says so: CC BY, CC BY-SA, CC BY-NC-SA, GODL, public domain, or a permissive code license. Keep the attribution and the non-commercial limit where it applies. NPTEL, Shodhganga, data.gov.in, and many GitHub datasets fall here.</p>
+      </section>
+      <section>
+        <h3>Official link only</h3>
+        <p>Do not re-host NCERT textbooks, NDLI (scraping is banned), Balbharati, NIMI manuals, or IGNOU units that are not marked with a Creative Commons tag. Open the official page instead.</p>
+      </section>
+      <section>
+        <h3>Domain shifts</h3>
+        <ul>
+          <li>SSC headquarters → ssc.gov.in</li>
+          <li>Railways → rrb.indianrailways.gov.in and rrbapply.gov.in</li>
+          <li>SBI → sbi.bank.in</li>
+          <li>Telangana → tgpsc.gov.in and tgprb.in</li>
+          <li>NTA → nta.gov.in and examprepkaro.nta.gov.in</li>
+        </ul>
+      </section>
+    </div>
+  </dialog>
+
   <script>
-    const CHIPS = [
-      ["upsc","UPSC",/\bUPSC\b|\bCSE\b|\bCDS\b|\bNDA\b|\bCAPF\b|\bIFoS\b|\bEPFO\b/i],
-      ["ssc","SSC",/\bSSC\b/i],
-      ["rail","Railways / Group D",/\bRRB\b|\bRRC\b|Group D|Railways|\bALP\b/i],
-      ["bank","Banking",/\bBank|\bIBPS\b|\bRBI\b|\bSBI\b|\bSEBI\b|\bNABARD\b|\bLIC\b|Insurance|\bSIDBI\b|\bEXIM\b|\bGIC\b/i],
-      ["psc","State PSC",/State PSC|UPPSC|BPSC|MPPSC|RPSC|TNPSC|GPSC|WBPSC|OPSC|HPSC|JPSC|Kerala PSC|TGPSC/i],
-      ["gate","GATE / Engineering",/\bGATE\b|\bESE\b|\bIES\b|Engineering|\bNPTEL\b|\bISRO\b/i],
-      ["neet","NEET / JEE",/\bNEET\b|\bJEE\b/i],
-      ["ncert","NCERT / SCERT",/NCERT|SCERT|ePathshala|DIKSHA|Samacheer|Balbharati/i],
-      ["texts","Open textbooks",/OpenStax|LibreTexts|Open Textbook|Wikibooks|CK-12|Pressbooks/i],
-      ["mooc","MOOCs / OCW",/\bOCW\b|\bMOOC\b|Coursera|\bedX\b|OpenLearn|Khan Academy|Class Central|Saylor/i],
-      ["research","Research",/arXiv|bioRxiv|medRxiv|PubMed|preprint|\bDOAJ\b|\bCORE\b|Semantic Scholar/i],
-      ["cs","CS / AI",/\bCS50\b|Machine Learning|freeCodeCamp|Hugging Face|Deep Learning|Python/i],
-      ["olymp","Olympiads",/Olympiad|\bIMO\b|\bIOI\b|\bICPC\b|\bUSACO\b|\bIPhO\b|\bIChO\b/i],
-      ["odata","Open data",/World Bank|UNESCO|\bOECD\b|Gapminder|Our World in Data|Open Data/i]
+const PAGE_SIZE = 24;
+const THEME_KEY = "gurukul-theme";
+const SAVED_KEY = "gurukul-desk";
+
+const CHIPS = [
+  { id: "upsc", re: /\bUPSC\b|\bCSE\b|\bCDS\b|\bNDA\b|\bCAPF\b|\bIFoS\b|\bEPFO\b/i },
+  { id: "ssc", re: /\bSSC\b/i },
+  { id: "rail", re: /\bRRB\b|\bRRC\b|Group D|Railways|\bALP\b/i },
+  { id: "psc", re: /State PSC|Public Service Commission|UPPSC|BPSC|MPPSC|RPSC|TNPSC|GPSC|WBPSC|OPSC|HPSC|JPSC|Kerala PSC|TGPSC|\bPSCs\b/i },
+  { id: "bank", re: /\bBank|\bIBPS\b|\bRBI\b|\bSBI\b|\bSEBI\b|\bNABARD\b|\bLIC\b|Insurance|Defence|Defense|Paramilitary|Indian Army|Indian Navy|Air Force|\bAFCAT\b|\bCDS\b/i },
+  { id: "ncert", re: /NCERT|SCERT|ePathshala|DIKSHA|Samacheer|Balbharati/i },
+  { id: "gate", re: /\bGATE\b|\bNEET\b|\bJEE\b|\bESE\b|\bIES\b|\bNPTEL\b/i },
+  { id: "global", re: /\bIELTS\b|\bTOEFL\b|\bGRE\b|\bGMAT\b|\bSAT\b|\bACT\b|\bCFA\b|Standardized|Cambridge Assessment|Pearson/i },
+  { id: "cs", re: /\bCS50\b|Machine Learning|freeCodeCamp|Hugging Face|Deep Learning|\bPython\b|\bAI\b|Computer Science/i },
+  { id: "olymp", re: /Olympiad|\bIMO\b|\bIOI\b|\bICPC\b|\bUSACO\b|\bIPhO\b|\bIChO\b|github\.com/i },
+];
+
+const state = {
+  items: [],
+  q: "",
+  section: "",
+  license: "all",
+  exams: new Set(),
+  realm: "all",
+  page: 1,
+  view: "cards",
+  saved: new Set(readSaved()),
+};
+
+const $ = (id) => document.getElementById(id);
+
+function readSaved() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SAVED_KEY) || "[]");
+    return Array.isArray(raw) ? raw.filter((key) => typeof key === "string") : [];
+  } catch {
+    return [];
+  }
+}
+
+function writeSaved() {
+  localStorage.setItem(SAVED_KEY, JSON.stringify([...state.saved]));
+}
+
+function esc(value) {
+  const map = {
+    "&": "&" + "amp;",
+    "<": "&" + "lt;",
+    ">": "&" + "gt;",
+    '"': "&" + "quot;",
+    "'": "&" + "#39;",
+  };
+  return String(value).replace(/[&<>"']/g, (ch) => map[ch]);
+}
+
+function keyOf(item) {
+  return `${item.source}:${item.id}`;
+}
+
+function hostOf(url) {
+  try {
+    return new URL(url).host.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+}
+
+function blob(item) {
+  return `${item.name} ${item.content} ${item.tier} ${item.section} ${item.url} ${item.license}`;
+}
+
+function matches(item) {
+  if (state.realm !== "all" && item.source !== state.realm) return false;
+  if (state.section && item.section !== state.section) return false;
+  if (state.license === "mirror" && !item.mirrorable) return false;
+  if (state.license === "official" && item.mirrorable) return false;
+  if (state.exams.size) {
+    const text = blob(item);
+    let hit = false;
+    for (const chip of CHIPS) {
+      if (state.exams.has(chip.id) && chip.re.test(text)) hit = true;
+    }
+    if (!hit) return false;
+  }
+  const terms = state.q.trim().toLowerCase().split(/\s+/).filter((term) => term.length > 1);
+  if (!terms.length) return true;
+  const hay = blob(item).toLowerCase();
+  return terms.every((term) => hay.includes(term));
+}
+
+function filteredItems() {
+  return state.items.filter(matches);
+}
+
+function toast(message) {
+  const el = $("toast");
+  el.textContent = message;
+  el.hidden = false;
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => {
+    el.hidden = true;
+  }, 1600);
+}
+
+async function copyText(value) {
+  try {
+    await navigator.clipboard.writeText(value);
+    return true;
+  } catch {
+    try {
+      const field = document.createElement("textarea");
+      field.value = value;
+      field.setAttribute("readonly", "");
+      field.style.position = "fixed";
+      field.style.left = "-9999px";
+      document.body.appendChild(field);
+      field.select();
+      const ok = document.execCommand("copy");
+      field.remove();
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+}
+
+function seal(item) {
+  return item.mirrorable
+    ? '<span class="seal open">Open / Mirrorable</span>'
+    : '<span class="seal only">Official Link Only</span>';
+}
+
+function card(item) {
+  const where = item.source === "global" ? "Vishwa" : "Bharat";
+  const saved = state.saved.has(keyOf(item));
+  return `<article class="card" data-source="${item.source}">
+    <p class="kicker">${esc(where)} · ${esc(item.tier)}</p>
+    <h2>${esc(item.name)}</h2>
+    <p class="summary">${esc(item.content)}</p>
+    <p class="domain-line"><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(hostOf(item.url))}</a>${seal(item)}</p>
+    <p class="license">${esc(item.license)}</p>
+    <div class="actions">
+      <a class="primary" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">Open Portal</a>
+      <button type="button" data-copy="${esc(keyOf(item))}">Copy URL</button>
+      <button type="button" data-save="${esc(keyOf(item))}" aria-pressed="${saved}">${saved ? "Saved" : "Save to Desk"}</button>
+    </div>
+  </article>`;
+}
+
+function pageList(current, total) {
+  const wanted = new Set([1, total, current - 1, current, current + 1]);
+  const nums = [...wanted].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
+  const out = [];
+  let prev = 0;
+  for (const n of nums) {
+    if (prev && n - prev > 1) out.push("…");
+    out.push(n);
+    prev = n;
+  }
+  return out;
+}
+
+function render() {
+  const list = filteredItems();
+  const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+  if (state.page > pages) state.page = pages;
+  const start = (state.page - 1) * PAGE_SIZE;
+  const slice = list.slice(start, start + PAGE_SIZE);
+  const results = $("results");
+  results.classList.toggle("list", state.view === "list");
+  if (!state.items.length) {
+    results.innerHTML = '<p class="empty">Opening the granthalaya…</p>';
+  } else if (!slice.length) {
+    results.innerHTML = '<p class="empty">No portals match. Clear a filter or try a broader exam.</p>';
+  } else {
+    results.innerHTML = slice.map(card).join("");
+  }
+  const from = list.length ? start + 1 : 0;
+  const to = start + slice.length;
+  $("count").textContent = list.length
+    ? `Showing ${from}–${to} of ${list.length}`
+    : "Showing 0";
+
+  const pager = $("pager");
+  if (list.length <= PAGE_SIZE) {
+    pager.hidden = true;
+    pager.innerHTML = "";
+  } else {
+    pager.hidden = false;
+    const nums = pageList(state.page, pages)
+      .map((entry) =>
+        entry === "…"
+          ? '<span class="gap" aria-hidden="true">…</span>'
+          : `<button type="button" data-page="${entry}" ${entry === state.page ? 'aria-current="page"' : ""}>${entry}</button>`,
+      )
+      .join("");
+    pager.innerHTML = `<button type="button" data-page="prev" ${state.page === 1 ? "disabled" : ""}>Prev</button>${nums}<button type="button" data-page="next" ${state.page === pages ? "disabled" : ""}>Next</button>`;
+  }
+  $("desk-count").textContent = String(state.saved.size);
+  renderDesk();
+}
+
+function renderDesk() {
+  const box = $("desk-list");
+  const rows = state.items.filter((item) => state.saved.has(keyOf(item)));
+  if (!rows.length) {
+    box.innerHTML = '<p class="empty">The desk is empty. Save a portal from the index.</p>';
+    return;
+  }
+  box.innerHTML = rows
+    .map(
+      (item) => `<div class="saved-row">
+        <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.name)}</a>
+        <span class="license">${esc(hostOf(item.url))}</span>
+        <button type="button" data-save="${esc(keyOf(item))}">Remove</button>
+      </div>`,
+    )
+    .join("");
+}
+
+function fillSections() {
+  const select = $("section");
+  const india = [];
+  const global = [];
+  const seen = new Set();
+  for (const item of state.items) {
+    if (seen.has(item.section)) continue;
+    seen.add(item.section);
+    (item.source === "global" ? global : india).push(item.section);
+  }
+  const option = (section) => `<option value="${esc(section)}">${esc(section)}</option>`;
+  select.innerHTML = `<option value="">All sections</option><optgroup label="Bharatiya Pariksha">${india.map(option).join("")}</optgroup><optgroup label="Vishwa Vidya">${global.map(option).join("")}</optgroup>`;
+}
+
+function setRealmCounts() {
+  const india = state.items.filter((item) => item.source === "india").length;
+  const global = state.items.filter((item) => item.source === "global").length;
+  $("count-all").textContent = String(india + global);
+  $("count-india").textContent = String(india);
+  $("count-global").textContent = String(global);
+}
+
+function download(filename, text, type) {
+  const blob = new Blob([text], { type });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename;
+  link.click();
+  URL.revokeObjectURL(url);
+}
+
+function savedRecords() {
+  return state.items.filter((item) => state.saved.has(keyOf(item)));
+}
+
+function openLicense() {
+  $("license").showModal();
+}
+
+function openDesk() {
+  $("desk").hidden = false;
+  $("backdrop").hidden = false;
+  $("close-desk").focus();
+}
+
+function closeDesk() {
+  $("desk").hidden = true;
+  $("backdrop").hidden = true;
+  $("open-desk").focus();
+}
+
+function applyTheme(mode) {
+  if (mode === "sandhya") document.documentElement.dataset.theme = "sandhya";
+  else delete document.documentElement.dataset.theme;
+  localStorage.setItem(THEME_KEY, mode);
+  $("theme").textContent = mode === "sandhya" ? "Pratah" : "Sandhya";
+  document.querySelector('meta[name="theme-color"]').setAttribute("content", mode === "sandhya" ? "#141210" : "#FAF6EE");
+}
+
+document.addEventListener("click", (event) => {
+  const realm = event.target.closest("[data-realm]");
+  const exam = event.target.closest("[data-exam]");
+  const lic = event.target.closest("[data-lic]");
+  const view = event.target.closest("[data-view]");
+  const pageBtn = event.target.closest("[data-page]");
+  const copyBtn = event.target.closest("[data-copy]");
+  const saveBtn = event.target.closest("[data-save]");
+
+  if (realm) {
+    state.realm = realm.dataset.realm;
+    state.page = 1;
+    document.querySelectorAll("[data-realm]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn === realm)));
+    render();
+  } else if (exam) {
+    const id = exam.dataset.exam;
+    if (state.exams.has(id)) state.exams.delete(id);
+    else state.exams.add(id);
+    exam.setAttribute("aria-pressed", String(state.exams.has(id)));
+    state.page = 1;
+    render();
+  } else if (lic) {
+    state.license = lic.dataset.lic;
+    state.page = 1;
+    document.querySelectorAll("[data-lic]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn === lic)));
+    render();
+  } else if (view) {
+    state.view = view.dataset.view;
+    document.querySelectorAll("[data-view]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn === view)));
+    render();
+  } else if (pageBtn && !pageBtn.disabled) {
+    const list = filteredItems();
+    const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    if (pageBtn.dataset.page === "prev") state.page = Math.max(1, state.page - 1);
+    else if (pageBtn.dataset.page === "next") state.page = Math.min(pages, state.page + 1);
+    else state.page = Number(pageBtn.dataset.page);
+    render();
+    $("results").scrollIntoView({ behavior: "smooth", block: "start" });
+  } else if (copyBtn) {
+    const item = state.items.find((row) => keyOf(row) === copyBtn.dataset.copy);
+    if (!item) return;
+    copyText(item.url).then((ok) => toast(ok ? "Link copied" : "Could not copy this link"));
+  } else if (saveBtn) {
+    const key = saveBtn.dataset.save;
+    if (state.saved.has(key)) state.saved.delete(key);
+    else state.saved.add(key);
+    writeSaved();
+    render();
+  }
+});
+
+$("q").addEventListener("input", (event) => {
+  state.q = event.target.value;
+  state.page = 1;
+  render();
+});
+
+$("section").addEventListener("change", (event) => {
+  state.section = event.target.value;
+  state.page = 1;
+  render();
+});
+
+$("clear").addEventListener("click", () => {
+  state.q = "";
+  state.section = "";
+  state.license = "all";
+  state.exams.clear();
+  state.realm = "all";
+  state.page = 1;
+  $("q").value = "";
+  $("section").value = "";
+  document.querySelectorAll("[data-realm]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.realm === "all")));
+  document.querySelectorAll("[data-lic]").forEach((btn) => btn.setAttribute("aria-pressed", String(btn.dataset.lic === "all")));
+  document.querySelectorAll("[data-exam]").forEach((btn) => btn.setAttribute("aria-pressed", "false"));
+  render();
+});
+
+$("more-exams").addEventListener("click", () => {
+  const open = $("chips").classList.toggle("is-open");
+  const btn = $("more-exams");
+  btn.setAttribute("aria-expanded", String(open));
+  btn.textContent = open ? "Fewer exams" : "+ More Exams";
+});
+
+$("theme").addEventListener("click", () => {
+  applyTheme(document.documentElement.dataset.theme === "sandhya" ? "pratah" : "sandhya");
+});
+
+$("focus").addEventListener("click", () => {
+  const on = document.body.classList.toggle("is-focus");
+  $("focus").setAttribute("aria-pressed", String(on));
+  $("focus").textContent = on ? "Exit focus" : "Focus";
+});
+
+$("open-license").addEventListener("click", openLicense);
+$("open-license-2").addEventListener("click", openLicense);
+$("close-license").addEventListener("click", () => $("license").close());
+$("open-desk").addEventListener("click", openDesk);
+$("close-desk").addEventListener("click", closeDesk);
+$("backdrop").addEventListener("click", closeDesk);
+
+$("export-json").addEventListener("click", () => {
+  download("shishya-desk.json", JSON.stringify(savedRecords(), null, 2), "application/json");
+});
+
+$("export-text").addEventListener("click", () => {
+  const text = savedRecords().map((item) => `${item.name}\n${item.url}`).join("\n\n");
+  download("shishya-desk.txt", text || "No saved portals.", "text/plain");
+});
+
+$("to-top").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+window.addEventListener("scroll", () => {
+  $("to-top").hidden = window.scrollY < 480;
+}, { passive: true });
+
+window.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    if (!$("desk").hidden) closeDesk();
+    if ($("license").open) $("license").close();
+  }
+  if (event.key === "/" && !event.metaKey && !event.ctrlKey && !event.altKey) {
+    const tag = document.activeElement?.tagName || "";
+    if (/input|textarea|select/i.test(tag)) return;
+    event.preventDefault();
+    $("q").focus();
+  }
+});
+
+applyTheme(localStorage.getItem(THEME_KEY) === "sandhya" ? "sandhya" : "pratah");
+
+Promise.all([
+  fetch("https://raw.githubusercontent.com/indus-aicode/indian-competitive-exams-library/425ab2a/granthalaya/data/links.json"),
+  fetch("https://raw.githubusercontent.com/indus-aicode/indian-competitive-exams-library/425ab2a/granthalaya/data/global_links.json"),
+])
+  .then(async ([indiaRes, globalRes]) => {
+    if (!indiaRes.ok || !globalRes.ok) throw new Error("catalog");
+    const [india, globalLinks] = await Promise.all([indiaRes.json(), globalRes.json()]);
+    state.items = [
+      ...india.map((item) => ({ ...item, source: "india" })),
+      ...globalLinks.map((item) => ({ ...item, source: "global" })),
     ];
-    const SHORT = {
-      "1. National OER, NCERT, Digital Libraries & Free Coaching":"1 · National OER & NCERT",
-      "2. Vocational, ITI & Group D / Technical Skill Portals":"2 · ITI & Group D skills",
-      "3. State SCERT & State Board Open Textbook Portals":"3 · State textbooks",
-      "4. Open-Source GitHub Repositories & Machine-Readable Datasets":"4 · GitHub datasets",
-      "5. UPSC, Current Affairs, Policy, Law & Government Data Portals":"5 · UPSC, policy & law",
-      "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)":"6 · SSC & Railways",
-      "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary":"7 · Banking & defence",
-      "8. All 29 Indian State Public Service Commissions (State PSCs)":"8 · State PSCs",
-      "9. State Subordinate Services (Group C & D) & State Police Boards":"9 · Group C/D & police",
-      "10. National Entrance, Engineering, Medical, Research & Teaching Portals":"10 · Entrance & teaching"
-    };
-    const state = { q:"", section:"", license:"all", exams:new Set(), savedOnly:false, scope:"all", shown:24, saved:new Set(JSON.parse(localStorage.getItem("adhyayan-saved")||"[]")), items:[] };
-    const $ = (id) => document.getElementById(id);
-    function esc(s){ return String(s).replace(/[&<>"']/g,(c)=>({"&":"&"+"amp;","<":"&"+"lt;",">":"&"+"gt;",'"':"&"+"quot;","'":"&#"+"39;"}[c])); }
-    function hostOf(url){ try { return new URL(url).host.replace(/^www\./,""); } catch { return url; } }
-    function region(section){ return String(section).startsWith("Global:") ? "global" : "india"; }
-    function label(section){ return SHORT[section] || String(section).replace(/^Global:\s*/,""); }
-    function hay(item){ return item.name+" "+item.content+" "+item.tier; }
-    function matches(item){
-      if (state.scope !== "all" && region(item.section) !== state.scope) return false;
-      if (state.section && item.section !== state.section) return false;
-      if (state.license === "mirror" && !item.mirrorable) return false;
-      if (state.license === "official" && item.mirrorable) return false;
-      if (state.savedOnly && !state.saved.has(item.id)) return false;
-      if (state.exams.size) {
-        const text = hay(item);
-        let ok = false;
-        for (const [id,,re] of CHIPS) if (state.exams.has(id) && re.test(text)) ok = true;
-        if (!ok) return false;
-      }
-      const terms = state.q.trim().toLowerCase().split(/\s+/).filter((t) => t.length > 1);
-      if (!terms.length) return true;
-      const blob = (item.name+" "+item.content+" "+item.tier+" "+item.url+" "+item.license).toLowerCase();
-      return terms.every((term) => blob.includes(term));
-    }
-    function toast(msg){ const el=$("toast"); el.textContent=msg; el.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>{ el.hidden=true; },1600); }
-    async function copy(url){ try { await navigator.clipboard.writeText(url); toast("Link copied"); } catch { toast("Could not copy this link"); } }
-    function card(item){
-      const badge = item.mirrorable ? '<span class="badge">Safe to mirror</span>' : '<span class="badge warn">Link only</span>';
-      const where = region(item.section) === "global" ? "Global" : "India";
-      return '<article class="card"><p class="tier">'+esc(where+" · "+item.tier)+'</p><h3>'+esc(item.name)+'</h3><p>'+esc(item.content)+'</p><p class="host">'+esc(label(item.section))+" · "+esc(hostOf(item.url))+'</p><div>'+badge+'</div><div class="actions"><a class="primary" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">Open portal</a><button type="button" data-copy="'+item.id+'">Copy</button><button type="button" data-save="'+item.id+'">'+(state.saved.has(item.id)?"Saved":"Save")+'</button></div></article>';
-    }
-    function render(){
-      const list = state.items.filter(matches);
-      const page = list.slice(0, state.shown);
-      $("count").textContent = "Showing "+page.length+" of "+list.length+(list.length===state.items.length?" resources":" matches");
-      $("results").innerHTML = page.length ? '<div class="grid">'+page.map(card).join("")+'</div>' : '<p class="empty">No portals match these filters.</p>';
-      const more = $("more");
-      more.hidden = page.length >= list.length;
-      more.textContent = "Show "+Math.min(24, list.length-page.length)+" more";
-    }
-    function sections(){
-      const india=[], global=[];
-      const seen=new Set();
-      for (const item of state.items) {
-        if (seen.has(item.section)) continue;
-        seen.add(item.section);
-        (region(item.section)==="global"?global:india).push(item.section);
-      }
-      $("section").innerHTML = '<option value="">All sections</option><optgroup label="India">'+india.map((s)=>'<option value="'+esc(s)+'">'+esc(label(s))+'</option>').join("")+'</optgroup><optgroup label="Global">'+global.map((s)=>'<option value="'+esc(s)+'">'+esc(label(s))+'</option>').join("")+'</optgroup>';
-    }
-    function boot(items){
-      state.items = items;
-      $("total").textContent = items.length;
-      $("sections").textContent = new Set(items.map((i)=>i.section)).size;
-      $("mirrors").textContent = items.filter((i)=>i.mirrorable).length;
-      $("scopes").innerHTML = [["all","All catalogs"],["india","India exams"],["global","Global library"]].map(([id,label])=>'<button class="scope" type="button" data-scope="'+id+'" aria-pressed="'+(id==="all")+'">'+label+'</button>').join("");
-      $("chips").innerHTML = CHIPS.map(([id,label])=>'<button class="chip" type="button" data-exam="'+id+'" aria-pressed="false">'+label+'</button>').join("");
-      sections();
-      const theme = localStorage.getItem("adhyayan-theme");
-      if (theme === "light") { delete document.documentElement.dataset.theme; $("theme").textContent = "Night"; }
-      else { document.documentElement.dataset.theme = "dark"; $("theme").textContent = "Day"; }
-      render();
-    }
-    document.addEventListener("click",(event)=>{
-      const t = event.target.closest("button");
-      if (!t) return;
-      if (t.dataset.scope) {
-        state.scope = t.dataset.scope; state.shown = 24;
-        if (state.section && state.scope!=="all" && region(state.section)!==state.scope) { state.section=""; $("section").value=""; }
-        document.querySelectorAll("[data-scope]").forEach((b)=>b.setAttribute("aria-pressed", String(b===t)));
-        render();
-      } else if (t.dataset.lic) {
-        state.license=t.dataset.lic; state.shown=24;
-        document.querySelectorAll("[data-lic]").forEach((b)=>b.setAttribute("aria-pressed", String(b===t)));
-        render();
-      } else if (t.dataset.exam) {
-        state.exams.has(t.dataset.exam)?state.exams.delete(t.dataset.exam):state.exams.add(t.dataset.exam);
-        state.shown=24;
-        t.setAttribute("aria-pressed", String(state.exams.has(t.dataset.exam)));
-        render();
-      } else if (t.id==="savedOnly") {
-        state.savedOnly=!state.savedOnly; state.shown=24; t.setAttribute("aria-pressed", String(state.savedOnly)); render();
-      } else if (t.id==="more") { state.shown += 24; render(); }
-      else if (t.dataset.copy) { const item=state.items.find((i)=>i.id===Number(t.dataset.copy)); if (item) copy(item.url); }
-      else if (t.dataset.save) {
-        const id=Number(t.dataset.save);
-        state.saved.has(id)?state.saved.delete(id):state.saved.add(id);
-        localStorage.setItem("adhyayan-saved", JSON.stringify([...state.saved]));
-        render();
-      } else if (t.id==="theme") {
-        const dark=document.documentElement.dataset.theme==="dark";
-        if (dark) { delete document.documentElement.dataset.theme; localStorage.setItem("adhyayan-theme","light"); t.textContent="Night"; }
-        else { document.documentElement.dataset.theme="dark"; localStorage.setItem("adhyayan-theme","dark"); t.textContent="Day"; }
-      }
-    });
-    $("q").addEventListener("input",(e)=>{ state.q=e.target.value; state.shown=24; render(); });
-    $("section").addEventListener("change",(e)=>{ state.section=e.target.value; state.shown=24; render(); });
-    window.addEventListener("keydown",(e)=>{ if (e.key==="/" && !/input|textarea|select/i.test(document.activeElement?.tagName||"")) { e.preventDefault(); $("q").focus(); } });
-    fetch("https://raw.githubusercontent.com/indus-aicode/indian-competitive-exams-library/main/src/data/links.json").then((r)=>r.json()).then(boot).catch(()=>{ $("results").innerHTML='<p class="empty">The catalog could not be loaded.</p>'; });
-  </script>
+    fillSections();
+    setRealmCounts();
+    render();
+  })
+  .catch(() => {
+    $("results").innerHTML = '<p class="empty">The catalogs could not be opened. Check data/links.json and data/global_links.json.</p>';
+    $("count").textContent = "Catalog unavailable";
+  });
+
+</script>
 </body>
 </html>
