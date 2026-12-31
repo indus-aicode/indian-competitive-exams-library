@@ -14,11 +14,14 @@ import {
 } from "lucide-react";
 import {
   EXAM_CHIPS,
+  GLOBAL_SECTIONS,
+  INDIA_SECTIONS,
   SECTIONS,
-  SECTION_SHORT,
   hostOf,
   matchesExam,
+  regionOf,
   resources,
+  sectionShort,
   type ExamId,
   type Resource,
 } from "@/data/resources";
@@ -38,6 +41,8 @@ export function LibraryApp() {
   const [license, setLicense] = useState<LicenseFilter>("all");
   const [exams, setExams] = useState<ExamId[]>([]);
   const [savedOnly, setSavedOnly] = useState(false);
+  const [scope, setScope] = useState<"all" | "india" | "global">("all");
+  const [shown, setShown] = useState(24);
   const [view, setView] = useState<ViewMode>("cards");
   const [saved, setSaved] = useState<number[]>([]);
   const [ready, setReady] = useState(false);
@@ -75,6 +80,8 @@ export function LibraryApp() {
       );
     }
     if (params.get("saved") === "1") setSavedOnly(true);
+    const scopeParam = params.get("scope");
+    if (scopeParam === "india" || scopeParam === "global" || scopeParam === "all") setScope(scopeParam);
     setReady(true);
   }, []);
 
@@ -91,10 +98,11 @@ export function LibraryApp() {
     if (license !== "all") params.set("license", license);
     if (exams.length) params.set("exams", exams.join(","));
     if (savedOnly) params.set("saved", "1");
+    if (scope !== "all") params.set("scope", scope);
     const next = params.toString();
     const path = `${window.location.pathname}${next ? `?${next}` : ""}`;
     window.history.replaceState(null, "", path);
-  }, [query, section, license, exams, savedOnly, ready]);
+  }, [query, section, license, exams, savedOnly, scope, ready]);
 
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
@@ -119,6 +127,7 @@ export function LibraryApp() {
       .split(/\s+/)
       .filter((term) => term.length > 1);
     return resources.filter((item) => {
+      if (scope !== "all" && regionOf(item.section) !== scope) return false;
       if (section && item.section !== section) return false;
       if (license === "mirror" && !item.mirrorable) return false;
       if (license === "official" && item.mirrorable) return false;
@@ -127,7 +136,7 @@ export function LibraryApp() {
       if (!terms.length) return true;
       return terms.every((term) => termMatches(item, term));
     });
-  }, [query, section, license, exams, savedOnly, savedSet]);
+  }, [query, section, license, exams, savedOnly, scope, savedSet]);
 
   function toggleTheme() {
     const next = theme === "dark" ? "light" : "dark";
@@ -160,15 +169,26 @@ export function LibraryApp() {
     localStorage.setItem(VIEW_KEY, next);
   }
 
+  function chooseScope(next: "all" | "india" | "global") {
+    setScope(next);
+    if (section && next !== "all" && regionOf(section) !== next) setSection("");
+  }
+
   function clearFilters() {
     setQuery("");
     setSection("");
     setLicense("all");
     setExams([]);
     setSavedOnly(false);
+    setScope("all");
   }
 
-  const filtersActive = Boolean(query.trim() || section || license !== "all" || exams.length || savedOnly);
+  const filtersActive = Boolean(query.trim() || section || license !== "all" || exams.length || savedOnly || scope !== "all");
+  const visible = filtered.slice(0, shown);
+
+  useEffect(() => {
+    setShown(24);
+  }, [query, section, license, exams, savedOnly, scope]);
 
   return (
     <div className="min-h-screen bg-paper text-ink">
@@ -200,7 +220,8 @@ export function LibraryApp() {
             Indian Competitive Exams Digital Library
           </h1>
           <p className="mt-2 max-w-2xl text-base text-muted">
-            291 verified portals, UPSC to Group D. Search, then open the official site. Nothing is re-hosted.
+            {resources.length} verified portals. Indian exams from UPSC to Group D, plus global open textbooks,
+            courses, research, and olympiads. Nothing is re-hosted.
           </p>
           <p className="mt-3 text-sm font-semibold text-ink">
             <span className="text-indigo">{resources.length} links</span>
@@ -275,7 +296,31 @@ export function LibraryApp() {
             ) : null}
           </div>
 
-          <div className="grid grid-cols-2 gap-2">
+          <div className="flex gap-2 overflow-x-auto pb-1" role="group" aria-label="Catalog">
+            {(
+              [
+                ["all", "All catalogs"],
+                ["india", "India exams"],
+                ["global", "Global library"],
+              ] as const
+            ).map(([id, label]) => (
+              <button
+                key={id}
+                type="button"
+                aria-pressed={scope === id}
+                onClick={() => chooseScope(id)}
+                className={
+                  scope === id
+                    ? "inline-flex h-11 shrink-0 items-center rounded-full bg-ink px-4 text-sm font-semibold text-paper"
+                    : "inline-flex h-11 shrink-0 items-center rounded-full border border-line bg-sheet px-4 text-sm font-semibold text-ink"
+                }
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
             <label className="block text-xs font-semibold uppercase tracking-wide text-muted">
               Section
               <select
@@ -283,12 +328,21 @@ export function LibraryApp() {
                 onChange={(event) => setSection(event.target.value)}
                 className="mt-1 h-11 w-full rounded-lg border border-line bg-sheet px-3 text-sm font-medium normal-case tracking-normal text-ink"
               >
-                <option value="">All 10 sections</option>
-                {SECTIONS.map((item, index) => (
-                  <option key={item} value={item}>
-                    {SECTION_SHORT[index]}
-                  </option>
-                ))}
+                <option value="">All sections</option>
+                <optgroup label="India">
+                  {INDIA_SECTIONS.map((item) => (
+                    <option key={item} value={item}>
+                      {sectionShort(item)}
+                    </option>
+                  ))}
+                </optgroup>
+                <optgroup label="Global">
+                  {GLOBAL_SECTIONS.map((item) => (
+                    <option key={item} value={item}>
+                      {sectionShort(item)}
+                    </option>
+                  ))}
+                </optgroup>
               </select>
             </label>
             <label className="block text-xs font-semibold uppercase tracking-wide text-muted">
@@ -305,7 +359,7 @@ export function LibraryApp() {
             </label>
           </div>
 
-          <div className="flex flex-wrap gap-2" role="group" aria-label="Exam filters">
+          <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Topic filters">
             {EXAM_CHIPS.map((chip) => {
               const on = exams.includes(chip.id);
               return (
@@ -316,8 +370,8 @@ export function LibraryApp() {
                   onClick={() => toggleExam(chip.id)}
                   className={
                     on
-                      ? "inline-flex h-11 items-center rounded-full bg-indigo px-3 text-sm font-semibold text-on-indigo"
-                      : "inline-flex h-11 items-center rounded-full border border-line bg-sheet px-3 text-sm font-semibold text-ink"
+                      ? "inline-flex h-11 shrink-0 items-center rounded-full bg-indigo px-3 text-sm font-semibold text-on-indigo"
+                      : "inline-flex h-11 shrink-0 items-center rounded-full border border-line bg-sheet px-3 text-sm font-semibold text-ink"
                   }
                 >
                   {chip.label}
@@ -375,7 +429,8 @@ export function LibraryApp() {
               </button>
             ) : null}
             <p className="ml-auto text-sm text-muted" aria-live="polite">
-              Showing {filtered.length} of {resources.length} verified resources
+              Showing {Math.min(shown, filtered.length)} of {filtered.length}
+              {filtered.length === resources.length ? " verified resources" : ` matches · ${resources.length} total`}
             </p>
           </div>
         </div>
@@ -396,16 +451,19 @@ export function LibraryApp() {
               onClick={clearFilters}
               className="mt-4 inline-flex h-11 items-center rounded-full bg-indigo px-4 text-sm font-semibold text-on-indigo"
             >
-              Show all 291
+              Show the full catalog
             </button>
           </div>
         ) : view === "cards" ? (
           <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
-            {filtered.map((item) => (
+            {visible.map((item) => (
               <li key={item.id} className="min-w-0">
                 <article className="flex h-full flex-col gap-3 rounded-card border border-line bg-sheet p-4">
                   <div className="flex items-start justify-between gap-3">
-                    <p className="text-xs font-semibold uppercase tracking-wide text-amber">{item.tier}</p>
+                    <p className="text-xs font-semibold uppercase tracking-wide text-amber">
+                      {regionOf(item.section) === "global" ? "Global · " : "India · "}
+                      {item.tier}
+                    </p>
                     <SaveButton saved={savedSet.has(item.id)} onToggle={() => toggleSaved(item.id)} name={item.name} />
                   </div>
                   <div className="min-w-0">
@@ -457,7 +515,7 @@ export function LibraryApp() {
                 </tr>
               </thead>
               <tbody>
-                {filtered.map((item) => (
+                {visible.map((item) => (
                   <tr key={item.id} className="border-t border-line bg-sheet align-top">
                     <td className="px-3 py-3 tabular-nums text-muted">{item.id}</td>
                     <td className="max-w-xs px-3 py-3">
@@ -501,13 +559,23 @@ export function LibraryApp() {
             </table>
           </div>
         )}
+        {filtered.length > shown ? (
+          <div className="mt-5 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShown((count) => count + 24)}
+              className="inline-flex h-11 items-center rounded-full border border-line bg-sheet px-5 text-sm font-semibold"
+            >
+              Show {Math.min(24, filtered.length - shown)} more
+            </button>
+          </div>
+        ) : null}
       </main>
 
       <footer className="border-t border-line">
         <p className="mx-auto max-w-6xl px-4 py-6 text-sm text-muted">
-          URLs are reproduced from the December 2026 verified directory and are not rewritten. Mega-repositories
-          such as NDLI, NCERT, NPTEL, eGyanKosh, and Shodhganga unlock far more material than the 291 portal rows.
-          Press / to search.
+          URLs are reproduced as verified and are not rewritten. Mega-repositories unlock far more material than
+          these {resources.length} portal rows. Press / to search. Cards load 24 at a time.
         </p>
       </footer>
 
@@ -549,8 +617,7 @@ async function writeClipboard(value: string): Promise<boolean> {
 }
 
 function sectionShortLabel(section: string): string {
-  const index = SECTIONS.indexOf(section);
-  return index >= 0 ? (SECTION_SHORT[index] ?? section) : section;
+  return sectionShort(section);
 }
 
 function termMatches(item: Resource, term: string): boolean {

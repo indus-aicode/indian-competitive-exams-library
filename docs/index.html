@@ -4,184 +4,153 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Indian Competitive Exams Digital Library</title>
-  <meta name="description" content="291 live-verified official and open-source portals for UPSC, SSC, Railways, banking, state PSCs, and entrance exams." />
+  <meta name="description" content="Verified portals for Indian competitive exams and global open textbooks, courses, research, and olympiads." />
   <meta name="theme-color" content="#2a3278" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --paper: #f6f3ec;
-      --sheet: #fffdf8;
-      --ink: #1c1a16;
-      --muted: #5e584e;
-      --line: #e4dccb;
-      --indigo: #2a3278;
-      --indigo-soft: #e7e9f6;
-      --amber: #9a5b12;
-      --amber-soft: #f8ead4;
-      color-scheme: light;
-    }
-    html[data-theme="dark"] {
-      --paper: #14151c;
-      --sheet: #1c1e28;
-      --ink: #f4efe6;
-      --muted: #b7b0a4;
-      --line: #323544;
-      --indigo: #c5caf5;
-      --indigo-soft: #2a3158;
-      --amber: #f0c27a;
-      --amber-soft: #3a2c18;
-      color-scheme: dark;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Source Sans 3", "Segoe UI", sans-serif;
-      line-height: 1.45;
-    }
-    button, select, a { font: inherit; }
-    button, [role="button"] { cursor: pointer; }
-    .wrap { max-width: 72rem; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
-    .top { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; }
-    .kicker { margin: 0; font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); }
-    h1 { font-family: Fraunces, Georgia, serif; font-weight: 560; font-size: clamp(1.8rem, 4vw, 3.1rem); line-height: 1.05; margin: .4rem 0 .5rem; max-width: 18ch; }
-    .lede { margin: 0; max-width: 40rem; color: var(--muted); }
-    .stats { margin: .75rem 0 0; font-weight: 700; }
-    .stats span { color: var(--indigo); }
-    .stats em { color: var(--amber); font-style: normal; }
-    .ghost { height: 2.75rem; border-radius: 999px; border: 1px solid var(--line); background: var(--sheet); color: var(--ink); padding: 0 .9rem; font-weight: 700; }
-    details { margin-top: 1rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--sheet); }
-    summary { min-height: 2.75rem; padding: .8rem 1rem; font-weight: 700; list-style: none; }
-    summary::-webkit-details-marker { display: none; }
-    .guide { display: grid; gap: 1rem; border-top: 1px solid var(--line); padding: 1rem; }
-    @media (min-width: 800px) { .guide { grid-template-columns: 1fr 1fr 1fr; } }
-    .guide h2 { font-family: Fraunces, Georgia, serif; font-size: 1.15rem; margin: 0 0 .25rem; }
-    .guide p, .guide li { margin: 0; color: var(--muted); }
-    .guide ul { margin: .25rem 0 0; padding-left: 1.1rem; }
-    .bar { position: sticky; top: 0; z-index: 5; margin: 1rem -1rem 0; padding: .75rem 1rem; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(8px); }
-    .search { width: 100%; height: 2.9rem; border-radius: .9rem; border: 1px solid var(--line); background: var(--sheet); color: var(--ink); padding: 0 .9rem; }
-    .row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
-    select.searchish, .seg button { height: 2.75rem; border-radius: .8rem; border: 1px solid var(--line); background: var(--sheet); color: var(--ink); padding: 0 .75rem; }
-    select.searchish { max-width: 100%; }
-    .seg { display: inline-flex; border: 1px solid var(--line); border-radius: .8rem; overflow: hidden; background: var(--sheet); }
-    .seg button { border: 0; border-right: 1px solid var(--line); border-radius: 0; }
-    .seg button:last-child { border-right: 0; }
-    .seg button[aria-pressed="true"], .chip[aria-pressed="true"], .viewbtn[aria-pressed="true"] { background: var(--indigo); color: #fff; }
-    html[data-theme="dark"] .seg button[aria-pressed="true"],
-    html[data-theme="dark"] .chip[aria-pressed="true"],
-    html[data-theme="dark"] .viewbtn[aria-pressed="true"] { color: #14151c; }
-    .chips { display: flex; gap: .4rem; overflow-x: auto; padding-bottom: .2rem; }
-    .chip { flex: 0 0 auto; min-height: 2.5rem; border-radius: 999px; border: 1px solid var(--line); background: var(--sheet); padding: 0 .8rem; font-weight: 700; }
-    .meta { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin: .8rem 0; }
-    .count { font-weight: 700; }
-    .grid { display: grid; gap: .75rem; }
-    @media (min-width: 800px) { .grid { grid-template-columns: 1fr 1fr; } }
-    .card, table { background: var(--sheet); border: 1px solid var(--line); border-radius: 1rem; }
-    .card { padding: .9rem 1rem 1rem; }
-    .tier { margin: 0; font-size: .75rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--amber); }
-    .card h3 { margin: .2rem 0 .35rem; font-size: 1.15rem; }
-    .card p { margin: 0; color: var(--muted); }
-    .host { margin-top: .45rem !important; font-size: .8rem; }
-    .actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .8rem; }
-    .actions a, .actions button { min-height: 2.6rem; border-radius: .7rem; border: 1px solid var(--line); background: var(--sheet); color: var(--ink); padding: 0 .7rem; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; }
-    .actions a.primary { background: var(--indigo); color: #fff; border-color: transparent; }
-    html[data-theme="dark"] .actions a.primary { color: #14151c; }
-    .badge { display: inline-block; margin-top: .45rem; font-size: .75rem; font-weight: 700; border-radius: 999px; padding: .15rem .5rem; background: var(--indigo-soft); color: var(--indigo); }
-    .badge.warn { background: var(--amber-soft); color: var(--amber); }
-    .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 1rem; background: var(--sheet); }
-    table { width: 100%; border-collapse: collapse; min-width: 42rem; border: 0; }
-    th, td { text-align: left; padding: .7rem .8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
-    th { font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-    .toast { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); background: var(--ink); color: var(--paper); padding: .6rem 1rem; border-radius: 999px; font-weight: 700; }
-    .empty { padding: 2rem 1rem; text-align: center; color: var(--muted); }
+    :root { --paper:#f3efe6; --sheet:#fbf8f2; --ink:#1c1b2e; --muted:#4e4a62; --line:#e0d6c6; --indigo:#2a3278; --on:#f7f4ec; --amber:#8a4e0f; --amber-soft:#f6e6cf; --indigo-soft:#e4e7f6; color-scheme:light; }
+    html[data-theme="dark"] { --paper:#101118; --sheet:#191b26; --ink:#f4efe6; --muted:#c4bed0; --line:#34374c; --indigo:#d5d9ff; --on:#15182b; --amber:#f0c56a; --amber-soft:#3c2f1c; --indigo-soft:#262a46; color-scheme:dark; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Source Sans 3","Segoe UI",sans-serif; line-height:1.45; }
+    button, select, a { font:inherit; }
+    button { cursor:pointer; }
+    .wrap { max-width:72rem; margin:0 auto; padding:1.25rem 1rem 3rem; }
+    .top { display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; }
+    .kicker { margin:0; font-size:.75rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--amber); }
+    h1 { font-family:Fraunces,Georgia,serif; font-weight:560; font-size:clamp(1.8rem,4vw,3.1rem); line-height:1.05; margin:.4rem 0 .5rem; max-width:18ch; }
+    .lede, .host, .card p, .guide p, .guide li { color:var(--muted); }
+    .lede { margin:0; max-width:42rem; }
+    .stats { margin:.75rem 0 0; font-weight:700; }
+    .stats b { color:var(--indigo); font-weight:700; }
+    .stats em { color:var(--amber); font-style:normal; }
+    .ghost, .scope, .chip, .seg button, select { min-height:2.75rem; border-radius:999px; border:1px solid var(--line); background:var(--sheet); color:var(--ink); font-weight:700; }
+    .ghost { padding:0 .9rem; }
+    details { margin-top:1rem; border:1px solid var(--line); border-radius:1rem; background:var(--sheet); }
+    summary { min-height:2.75rem; padding:.8rem 1rem; font-weight:700; cursor:pointer; }
+    .guide { display:grid; gap:1rem; border-top:1px solid var(--line); padding:1rem; }
+    @media (min-width:800px) { .guide { grid-template-columns:1fr 1fr 1fr; } }
+    .guide h2 { font-family:Fraunces,Georgia,serif; font-size:1.15rem; margin:0 0 .25rem; color:var(--ink); }
+    .bar { position:sticky; top:0; z-index:5; margin:1rem -1rem 0; padding:.75rem 1rem 0; background:color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter:blur(8px); }
+    .search { width:100%; height:3rem; border-radius:999px; border:1px solid var(--line); background:var(--sheet); color:var(--ink); padding:0 1rem; }
+    .row, .scroll { display:flex; gap:.45rem; margin-top:.6rem; }
+    .scroll { overflow-x:auto; padding-bottom:.35rem; }
+    .scope, .chip, .seg button { flex:0 0 auto; padding:0 .85rem; }
+    select { border-radius:.8rem; padding:0 .75rem; max-width:100%; }
+    .seg { display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; background:var(--sheet); }
+    .seg button { border:0; border-radius:0; }
+    [aria-pressed="true"] { background:var(--indigo); color:var(--on); border-color:transparent; }
+    .scope[aria-pressed="true"] { background:var(--ink); color:var(--paper); }
+    .meta { display:flex; justify-content:space-between; align-items:center; gap:.75rem; margin:.7rem 0 .9rem; flex-wrap:wrap; }
+    .grid { display:grid; gap:.75rem; }
+    @media (min-width:800px) { .grid { grid-template-columns:1fr 1fr; } }
+    @media (min-width:1100px) { .grid { grid-template-columns:1fr 1fr 1fr; } }
+    .card { background:var(--sheet); border:1px solid var(--line); border-radius:1rem; padding:.95rem 1rem 1rem; display:flex; flex-direction:column; gap:.45rem; }
+    .tier { margin:0; font-size:.72rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--amber); }
+    .card h3 { margin:0; font-family:Fraunces,Georgia,serif; font-size:1.15rem; font-weight:560; }
+    .card p { margin:0; }
+    .host { font-size:.8rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:auto; padding-top:.35rem; }
+    .actions a, .actions button, .more { min-height:2.6rem; border-radius:999px; border:1px solid var(--line); background:var(--sheet); color:var(--ink); padding:0 .75rem; text-decoration:none; font-weight:700; display:inline-flex; align-items:center; }
+    .actions a.primary { background:var(--indigo); color:var(--on); border-color:transparent; flex:1; justify-content:center; }
+    .badge { font-size:.72rem; font-weight:700; border-radius:999px; padding:.15rem .5rem; background:var(--indigo-soft); color:var(--indigo); }
+    .badge.warn { background:var(--amber-soft); color:var(--amber); }
+    .morewrap { display:flex; justify-content:center; margin-top:1rem; }
+    .toast { position:fixed; left:50%; bottom:1rem; transform:translateX(-50%); background:var(--ink); color:var(--paper); padding:.6rem 1rem; border-radius:999px; font-weight:700; }
+    .empty { padding:2rem 1rem; text-align:center; color:var(--muted); }
+    :focus-visible { outline:2px solid var(--indigo); outline-offset:2px; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <div class="top">
-        <p class="kicker">Open-access directory · Verified December 2026</p>
+        <p class="kicker">Open-access directory · India and global</p>
         <button class="ghost" id="theme" type="button">Dark</button>
       </div>
       <h1>Indian Competitive Exams Digital Library</h1>
-      <p class="lede">291 verified portals, UPSC to Group D. Search, then open the official site. Nothing is re-hosted.</p>
-      <p class="stats"><span id="total">291</span> links · 10 sections · <em id="mirrors">0</em> safe to mirror</p>
+      <p class="lede">Verified portals for Indian exams, from UPSC to Group D, plus global open textbooks, courses, research, and olympiads. Search, then open the official site.</p>
+      <p class="stats"><b id="total">541</b> links · <span id="sections">18</span> sections · <em id="mirrors">0</em> safe to mirror</p>
       <details>
-        <summary>Licensing & 2026 domain migrations</summary>
+        <summary>Licensing and how to use this</summary>
         <div class="guide">
           <div>
             <h2>Safe to mirror</h2>
-            <p>With attribution: NPTEL (CC BY-NC-SA), Shodhganga (CC BY-NC-SA 4.0), data.gov.in (GODL), CC BY BharatSkills PDFs, and CC BY 4.0 GitHub datasets.</p>
+            <p>Only when the license says so: CC BY, CC BY-SA, CC BY-NC-SA, GODL, public domain, or a permissive code license. Keep the attribution.</p>
           </div>
           <div>
             <h2>Link only</h2>
-            <p>Do not re-host NCERT textbooks, IGNOU eGyanKosh unless a unit is CC-tagged, NDLI (scraping is banned), Balbharati, or NIMI manuals.</p>
+            <p>Do not re-host NCERT textbooks, NDLI, Balbharati, NIMI manuals, or paid-audit course platforms. Open the official page instead.</p>
           </div>
           <div>
-            <h2>Domain shifts</h2>
-            <ul>
-              <li>SSC HQ → ssc.gov.in</li>
-              <li>Railways → rrb.indianrailways.gov.in and rrbapply.gov.in</li>
-              <li>SBI → sbi.bank.in</li>
-              <li>Telangana → tgpsc.gov.in and tgprb.in</li>
-              <li>NTA exams → nta.gov.in and examinationservices.nic.in</li>
-            </ul>
+            <h2>Two catalogs</h2>
+            <p>India exams covers the December 2026 verified directory. Global library adds open textbooks, OCW, research archives, civil-service data, CS curricula, and olympiads.</p>
           </div>
         </div>
       </details>
     </header>
     <div class="bar">
-      <input class="search" id="q" type="search" placeholder="Search name, exam, or site" aria-label="Search resources" />
+      <input class="search" id="q" type="search" placeholder="Search UPSC, OpenStax, arXiv, olympiad, or a site" aria-label="Search resources" />
+      <div class="scroll" id="scopes" role="group" aria-label="Catalog"></div>
       <div class="row">
-        <select class="searchish" id="section" aria-label="Section"></select>
+        <select id="section" aria-label="Section"></select>
         <div class="seg" role="group" aria-label="License">
           <button type="button" data-lic="all" aria-pressed="true">All</button>
           <button type="button" data-lic="mirror">Safe to mirror</button>
-          <button type="button" data-lic="official">Official link only</button>
+          <button type="button" data-lic="official">Link only</button>
         </div>
       </div>
-      <div class="chips" id="chips" role="group" aria-label="Exams"></div>
+      <div class="scroll" id="chips" role="group" aria-label="Topics"></div>
       <div class="meta">
-        <p class="count" id="count" aria-live="polite">Showing 291 of 291</p>
-        <div class="seg" role="group" aria-label="View">
-          <button class="viewbtn" type="button" data-view="cards" aria-pressed="true">Cards</button>
-          <button class="viewbtn" type="button" data-view="table">Table</button>
+        <p id="count" aria-live="polite">Loading catalog</p>
+        <div class="seg">
           <button type="button" id="savedOnly" aria-pressed="false">Saved</button>
         </div>
       </div>
     </div>
     <div id="results"></div>
+    <div class="morewrap"><button class="more" id="more" type="button" hidden>Show more</button></div>
   </div>
   <div class="toast" id="toast" hidden>Link copied</div>
   <script>
     const CHIPS = [
-      ["upsc", "UPSC", /\bUPSC\b|\bCSE\b|\bCDS\b|\bNDA\b|\bCAPF\b|\bIFoS\b|\bEPFO\b/i],
-      ["ssc", "SSC", /\bSSC\b/i],
-      ["rail", "Railways / Group D", /\bRRB\b|\bRRC\b|Group D|Railways|\bALP\b/i],
-      ["bank", "Banking", /\bBank|\bIBPS\b|\bRBI\b|\bSBI\b|\bSEBI\b|\bNABARD\b|\bLIC\b|Insurance|\bSIDBI\b|\bEXIM\b|\bGIC\b/i],
-      ["psc", "State PSC", /State PSC|State PCS|Public Service Commission|\bPSCs\b|UPPSC|BPSC|MPPSC|RPSC|TNPSC|\bKPSC\b|GPSC|WBPSC|OPSC|\bAPSC\b|HPSC|JPSC|CGPSC|\bPPSC\b|JKPSC|UKPSC|TGPSC|HPPSC|Kerala PSC|Goa PSC/i],
-      ["gate", "GATE / Engineering", /\bGATE\b|\bESE\b|\bIES\b|Engineering|\bNPTEL\b|\bBARC\b|\bISRO\b/i],
-      ["neet", "NEET / JEE", /\bNEET\b|\bJEE\b/i],
-      ["ncert", "NCERT / SCERT", /NCERT|SCERT|ePathshala|DIKSHA|textbook|Samacheer|Balbharati/i]
+      ["upsc","UPSC",/\bUPSC\b|\bCSE\b|\bCDS\b|\bNDA\b|\bCAPF\b|\bIFoS\b|\bEPFO\b/i],
+      ["ssc","SSC",/\bSSC\b/i],
+      ["rail","Railways / Group D",/\bRRB\b|\bRRC\b|Group D|Railways|\bALP\b/i],
+      ["bank","Banking",/\bBank|\bIBPS\b|\bRBI\b|\bSBI\b|\bSEBI\b|\bNABARD\b|\bLIC\b|Insurance|\bSIDBI\b|\bEXIM\b|\bGIC\b/i],
+      ["psc","State PSC",/State PSC|UPPSC|BPSC|MPPSC|RPSC|TNPSC|GPSC|WBPSC|OPSC|HPSC|JPSC|Kerala PSC|TGPSC/i],
+      ["gate","GATE / Engineering",/\bGATE\b|\bESE\b|\bIES\b|Engineering|\bNPTEL\b|\bISRO\b/i],
+      ["neet","NEET / JEE",/\bNEET\b|\bJEE\b/i],
+      ["ncert","NCERT / SCERT",/NCERT|SCERT|ePathshala|DIKSHA|Samacheer|Balbharati/i],
+      ["texts","Open textbooks",/OpenStax|LibreTexts|Open Textbook|Wikibooks|CK-12|Pressbooks/i],
+      ["mooc","MOOCs / OCW",/\bOCW\b|\bMOOC\b|Coursera|\bedX\b|OpenLearn|Khan Academy|Class Central|Saylor/i],
+      ["research","Research",/arXiv|bioRxiv|medRxiv|PubMed|preprint|\bDOAJ\b|\bCORE\b|Semantic Scholar/i],
+      ["cs","CS / AI",/\bCS50\b|Machine Learning|freeCodeCamp|Hugging Face|Deep Learning|Python/i],
+      ["olymp","Olympiads",/Olympiad|\bIMO\b|\bIOI\b|\bICPC\b|\bUSACO\b|\bIPhO\b|\bIChO\b/i],
+      ["odata","Open data",/World Bank|UNESCO|\bOECD\b|Gapminder|Our World in Data|Open Data/i]
     ];
-    const SHORT = ["1 · National OER & NCERT","2 · ITI & Group D skills","3 · State textbooks","4 · GitHub datasets","5 · UPSC, policy & law","6 · SSC & Railways","7 · Banking & defence","8 · State PSCs","9 · Group C/D & police","10 · Entrance & teaching"];
-    const state = { q: "", section: "", license: "all", exams: new Set(), savedOnly: false, view: localStorage.getItem("adhyayan-view") || "cards", saved: new Set(JSON.parse(localStorage.getItem("adhyayan-saved") || "[]")), items: [] };
+    const SHORT = {
+      "1. National OER, NCERT, Digital Libraries & Free Coaching":"1 · National OER & NCERT",
+      "2. Vocational, ITI & Group D / Technical Skill Portals":"2 · ITI & Group D skills",
+      "3. State SCERT & State Board Open Textbook Portals":"3 · State textbooks",
+      "4. Open-Source GitHub Repositories & Machine-Readable Datasets":"4 · GitHub datasets",
+      "5. UPSC, Current Affairs, Policy, Law & Government Data Portals":"5 · UPSC, policy & law",
+      "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)":"6 · SSC & Railways",
+      "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary":"7 · Banking & defence",
+      "8. All 29 Indian State Public Service Commissions (State PSCs)":"8 · State PSCs",
+      "9. State Subordinate Services (Group C & D) & State Police Boards":"9 · Group C/D & police",
+      "10. National Entrance, Engineering, Medical, Research & Teaching Portals":"10 · Entrance & teaching"
+    };
+    const state = { q:"", section:"", license:"all", exams:new Set(), savedOnly:false, scope:"all", shown:24, saved:new Set(JSON.parse(localStorage.getItem("adhyayan-saved")||"[]")), items:[] };
     const $ = (id) => document.getElementById(id);
-    function esc(s) {
-      return String(s).replace(/[&<>"']/g, (c) => ({
-        "&": "&" + "amp;",
-        "<": "&" + "lt;",
-        ">": "&" + "gt;",
-        '"': "&" + "quot;",
-        "'": "&#" + "39;"
-      }[c]));
-    }
-    function hostOf(url) { try { return new URL(url).host.replace(/^www\./, ""); } catch { return url; } }
-    function hay(item) { return `${item.name} ${item.content} ${item.tier}`; }
-    function matches(item) {
+    function esc(s){ return String(s).replace(/[&<>"']/g,(c)=>({"&":"&"+"amp;","<":"&"+"lt;",">":"&"+"gt;",'"':"&"+"quot;","'":"&#"+"39;"}[c])); }
+    function hostOf(url){ try { return new URL(url).host.replace(/^www\./,""); } catch { return url; } }
+    function region(section){ return String(section).startsWith("Global:") ? "global" : "india"; }
+    function label(section){ return SHORT[section] || String(section).replace(/^Global:\s*/,""); }
+    function hay(item){ return item.name+" "+item.content+" "+item.tier; }
+    function matches(item){
+      if (state.scope !== "all" && region(item.section) !== state.scope) return false;
       if (state.section && item.section !== state.section) return false;
       if (state.license === "mirror" && !item.mirrorable) return false;
       if (state.license === "official" && item.mirrorable) return false;
@@ -194,85 +163,83 @@
       }
       const terms = state.q.trim().toLowerCase().split(/\s+/).filter((t) => t.length > 1);
       if (!terms.length) return true;
-      const blob = `${item.name} ${item.content} ${item.tier} ${item.url} ${item.license}`.toLowerCase();
-      return terms.every((term) => blob.includes(term) || CHIPS.some((chip) => chip[1].toLowerCase().includes(term) && chip[2].test(hay(item))));
+      const blob = (item.name+" "+item.content+" "+item.tier+" "+item.url+" "+item.license).toLowerCase();
+      return terms.every((term) => blob.includes(term));
     }
-    function toast(msg) { const el = $("toast"); el.textContent = msg; el.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => { el.hidden = true; }, 1600); }
-    async function copy(url) {
-      try { await navigator.clipboard.writeText(url); toast("Link copied"); }
-      catch { toast("Could not copy this link"); }
+    function toast(msg){ const el=$("toast"); el.textContent=msg; el.hidden=false; clearTimeout(toast._t); toast._t=setTimeout(()=>{ el.hidden=true; },1600); }
+    async function copy(url){ try { await navigator.clipboard.writeText(url); toast("Link copied"); } catch { toast("Could not copy this link"); } }
+    function card(item){
+      const badge = item.mirrorable ? '<span class="badge">Safe to mirror</span>' : '<span class="badge warn">Link only</span>';
+      const where = region(item.section) === "global" ? "Global" : "India";
+      return '<article class="card"><p class="tier">'+esc(where+" · "+item.tier)+'</p><h3>'+esc(item.name)+'</h3><p>'+esc(item.content)+'</p><p class="host">'+esc(label(item.section))+" · "+esc(hostOf(item.url))+'</p><div>'+badge+'</div><div class="actions"><a class="primary" href="'+esc(item.url)+'" target="_blank" rel="noopener noreferrer">Open portal</a><button type="button" data-copy="'+item.id+'">Copy</button><button type="button" data-save="'+item.id+'">'+(state.saved.has(item.id)?"Saved":"Save")+'</button></div></article>';
     }
-    function persist() { localStorage.setItem("adhyayan-saved", JSON.stringify([...state.saved])); }
-    function card(item) {
-      const badge = item.mirrorable ? `<span class="badge">Safe to mirror</span>` : `<span class="badge warn">Official link only</span>`;
-      return `<article class="card"><p class="tier">${esc(item.tier)}</p><h3>${esc(item.name)}</h3><p>${esc(item.content)}</p><p class="host">${esc(hostOf(item.url))}</p>${badge}<div class="actions"><a class="primary" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">Open portal</a><button type="button" data-copy="${item.id}">Copy link</button><button type="button" data-save="${item.id}">${state.saved.has(item.id) ? "Saved" : "Save"}</button></div></article>`;
-    }
-    function render() {
+    function render(){
       const list = state.items.filter(matches);
-      $("count").textContent = `Showing ${list.length} of ${state.items.length} verified resources`;
-      if (!list.length) { $("results").innerHTML = `<p class="empty">No portals match these filters.</p>`; return; }
-      if (state.view === "table") {
-        $("results").innerHTML = `<div class="tablewrap"><table><thead><tr><th>Portal</th><th>Best for</th><th>Access</th><th></th></tr></thead><tbody>${list.map((item) => `<tr><td><strong>${esc(item.name)}</strong><div class="host">${esc(hostOf(item.url))}</div></td><td>${esc(item.content)}</td><td>${item.mirrorable ? "Safe to mirror" : "Link only"}</td><td><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">Open</a> · <button type="button" data-copy="${item.id}">Copy</button></td></tr>`).join("")}</tbody></table></div>`;
-      } else {
-        $("results").className = "";
-        $("results").innerHTML = `<div class="grid">${list.map(card).join("")}</div>`;
-      }
+      const page = list.slice(0, state.shown);
+      $("count").textContent = "Showing "+page.length+" of "+list.length+(list.length===state.items.length?" resources":" matches");
+      $("results").innerHTML = page.length ? '<div class="grid">'+page.map(card).join("")+'</div>' : '<p class="empty">No portals match these filters.</p>';
+      const more = $("more");
+      more.hidden = page.length >= list.length;
+      more.textContent = "Show "+Math.min(24, list.length-page.length)+" more";
     }
-    function boot(items) {
+    function sections(){
+      const india=[], global=[];
+      const seen=new Set();
+      for (const item of state.items) {
+        if (seen.has(item.section)) continue;
+        seen.add(item.section);
+        (region(item.section)==="global"?global:india).push(item.section);
+      }
+      $("section").innerHTML = '<option value="">All sections</option><optgroup label="India">'+india.map((s)=>'<option value="'+esc(s)+'">'+esc(label(s))+'</option>').join("")+'</optgroup><optgroup label="Global">'+global.map((s)=>'<option value="'+esc(s)+'">'+esc(label(s))+'</option>').join("")+'</optgroup>';
+    }
+    function boot(items){
       state.items = items;
       $("total").textContent = items.length;
-      $("mirrors").textContent = items.filter((i) => i.mirrorable).length;
-      const sections = [...new Set(items.map((i) => i.section))];
-      $("section").innerHTML = `<option value="">All sections</option>` + sections.map((s, i) => `<option value="${esc(s)}">${esc(SHORT[i] || s)}</option>`).join("");
-      $("chips").innerHTML = CHIPS.map(([id, label]) => `<button class="chip" type="button" data-exam="${id}" aria-pressed="false">${label}</button>`).join("");
-      if (state.view === "table") document.querySelector('[data-view="table"]').setAttribute("aria-pressed", "true"), document.querySelector('[data-view="cards"]').setAttribute("aria-pressed", "false");
+      $("sections").textContent = new Set(items.map((i)=>i.section)).size;
+      $("mirrors").textContent = items.filter((i)=>i.mirrorable).length;
+      $("scopes").innerHTML = [["all","All catalogs"],["india","India exams"],["global","Global library"]].map(([id,label])=>'<button class="scope" type="button" data-scope="'+id+'" aria-pressed="'+(id==="all")+'">'+label+'</button>').join("");
+      $("chips").innerHTML = CHIPS.map(([id,label])=>'<button class="chip" type="button" data-exam="'+id+'" aria-pressed="false">'+label+'</button>').join("");
+      sections();
       const theme = localStorage.getItem("adhyayan-theme");
-      if (theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
-        document.documentElement.dataset.theme = "dark";
-        $("theme").textContent = "Light";
-      }
+      if (theme==="dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches)) { document.documentElement.dataset.theme="dark"; $("theme").textContent="Light"; }
       render();
     }
-    document.addEventListener("click", (event) => {
+    document.addEventListener("click",(event)=>{
       const t = event.target.closest("button");
       if (!t) return;
-      if (t.dataset.lic) {
-        state.license = t.dataset.lic;
-        document.querySelectorAll("[data-lic]").forEach((b) => b.setAttribute("aria-pressed", String(b === t)));
+      if (t.dataset.scope) {
+        state.scope = t.dataset.scope; state.shown = 24;
+        if (state.section && state.scope!=="all" && region(state.section)!==state.scope) { state.section=""; $("section").value=""; }
+        document.querySelectorAll("[data-scope]").forEach((b)=>b.setAttribute("aria-pressed", String(b===t)));
+        render();
+      } else if (t.dataset.lic) {
+        state.license=t.dataset.lic; state.shown=24;
+        document.querySelectorAll("[data-lic]").forEach((b)=>b.setAttribute("aria-pressed", String(b===t)));
         render();
       } else if (t.dataset.exam) {
-        state.exams.has(t.dataset.exam) ? state.exams.delete(t.dataset.exam) : state.exams.add(t.dataset.exam);
+        state.exams.has(t.dataset.exam)?state.exams.delete(t.dataset.exam):state.exams.add(t.dataset.exam);
+        state.shown=24;
         t.setAttribute("aria-pressed", String(state.exams.has(t.dataset.exam)));
         render();
-      } else if (t.dataset.view) {
-        state.view = t.dataset.view;
-        localStorage.setItem("adhyayan-view", state.view);
-        document.querySelectorAll("[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b === t)));
+      } else if (t.id==="savedOnly") {
+        state.savedOnly=!state.savedOnly; state.shown=24; t.setAttribute("aria-pressed", String(state.savedOnly)); render();
+      } else if (t.id==="more") { state.shown += 24; render(); }
+      else if (t.dataset.copy) { const item=state.items.find((i)=>i.id===Number(t.dataset.copy)); if (item) copy(item.url); }
+      else if (t.dataset.save) {
+        const id=Number(t.dataset.save);
+        state.saved.has(id)?state.saved.delete(id):state.saved.add(id);
+        localStorage.setItem("adhyayan-saved", JSON.stringify([...state.saved]));
         render();
-      } else if (t.id === "savedOnly") {
-        state.savedOnly = !state.savedOnly;
-        t.setAttribute("aria-pressed", String(state.savedOnly));
-        render();
-      } else if (t.dataset.copy) {
-        const item = state.items.find((i) => i.id === Number(t.dataset.copy));
-        if (item) copy(item.url);
-      } else if (t.dataset.save) {
-        const id = Number(t.dataset.save);
-        state.saved.has(id) ? state.saved.delete(id) : state.saved.add(id);
-        persist();
-        render();
-      } else if (t.id === "theme") {
-        const dark = document.documentElement.dataset.theme === "dark";
-        if (dark) { delete document.documentElement.dataset.theme; localStorage.setItem("adhyayan-theme", "light"); t.textContent = "Dark"; }
-        else { document.documentElement.dataset.theme = "dark"; localStorage.setItem("adhyayan-theme", "dark"); t.textContent = "Light"; }
+      } else if (t.id==="theme") {
+        const dark=document.documentElement.dataset.theme==="dark";
+        if (dark) { delete document.documentElement.dataset.theme; localStorage.setItem("adhyayan-theme","light"); t.textContent="Dark"; }
+        else { document.documentElement.dataset.theme="dark"; localStorage.setItem("adhyayan-theme","dark"); t.textContent="Light"; }
       }
     });
-    $("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
-    $("section").addEventListener("change", (e) => { state.section = e.target.value; render(); });
-    window.addEventListener("keydown", (e) => {
-      if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement?.tagName || "")) { e.preventDefault(); $("q").focus(); }
-    });
-    fetch("https://raw.githubusercontent.com/indus-aicode/indian-competitive-exams-library/main/src/data/links.json").then((r) => r.json()).then(boot).catch(() => { $("results").innerHTML = `<p class="empty">The catalog could not be loaded.</p>`; });
+    $("q").addEventListener("input",(e)=>{ state.q=e.target.value; state.shown=24; render(); });
+    $("section").addEventListener("change",(e)=>{ state.section=e.target.value; state.shown=24; render(); });
+    window.addEventListener("keydown",(e)=>{ if (e.key==="/" && !/input|textarea|select/i.test(document.activeElement?.tagName||"")) { e.preventDefault(); $("q").focus(); } });
+    fetch("https://raw.githubusercontent.com/indus-aicode/indian-competitive-exams-library/main/src/data/links.json").then((r)=>r.json()).then(boot).catch(()=>{ $("results").innerHTML='<p class="empty">The catalog could not be loaded.</p>'; });
   </script>
 </body>
 </html>

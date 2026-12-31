@@ -15,22 +15,36 @@ export const resources = links as Resource[];
 
 export const SECTIONS = [...new Set(resources.map((item) => item.section))];
 
-export const SECTION_SHORT = [
-  "1 · National OER & NCERT",
-  "2 · ITI & Group D skills",
-  "3 · State textbooks",
-  "4 · GitHub datasets",
-  "5 · UPSC, policy & law",
-  "6 · SSC & Railways",
-  "7 · Banking & defence",
-  "8 · State PSCs",
-  "9 · Group C/D & police",
-  "10 · Entrance & teaching",
-];
+export function regionOf(section: string): "india" | "global" {
+  return section.startsWith("Global:") ? "global" : "india";
+}
+
+export const INDIA_SECTIONS = SECTIONS.filter((section) => regionOf(section) === "india");
+export const GLOBAL_SECTIONS = SECTIONS.filter((section) => regionOf(section) === "global");
+
+const SECTION_LABELS: Record<string, string> = {
+  "1. National OER, NCERT, Digital Libraries & Free Coaching": "1 · National OER & NCERT",
+  "2. Vocational, ITI & Group D / Technical Skill Portals": "2 · ITI & Group D skills",
+  "3. State SCERT & State Board Open Textbook Portals": "3 · State textbooks",
+  "4. Open-Source GitHub Repositories & Machine-Readable Datasets": "4 · GitHub datasets",
+  "5. UPSC, Current Affairs, Policy, Law & Government Data Portals": "5 · UPSC, policy & law",
+  "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)": "6 · SSC & Railways",
+  "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary": "7 · Banking & defence",
+  "8. All 29 Indian State Public Service Commissions (State PSCs)": "8 · State PSCs",
+  "9. State Subordinate Services (Group C & D) & State Police Boards": "9 · Group C/D & police",
+  "10. National Entrance, Engineering, Medical, Research & Teaching Portals": "10 · Entrance & teaching",
+  "Global: Open Textbooks & OER": "Open textbooks & OER",
+  "Global: Digital Libraries & Archives": "Digital libraries",
+  "Global: University OCW & MOOCs": "University OCW & MOOCs",
+  "Global: Research & Preprint Archives": "Research & preprints",
+  "Global: Standardized & Professional Exams": "Standardized exams",
+  "Global: Civil Service & Policy Data": "Civil service & data",
+  "Global: CS, AI/ML & Tech Curricula": "CS, AI & tech",
+  "Global: Olympiads & Open GitHub Repos": "Olympiads & GitHub",
+};
 
 export function sectionShort(section: string): string {
-  const index = SECTIONS.indexOf(section);
-  return index >= 0 ? (SECTION_SHORT[index] ?? section) : section;
+  return SECTION_LABELS[section] ?? section.replace(/^Global:\s*/, "");
 }
 
 export const EXAM_CHIPS = [
@@ -62,6 +76,12 @@ export const EXAM_CHIPS = [
     label: "NCERT / SCERT",
     re: /NCERT|SCERT|ePathshala|DIKSHA|textbook|Samacheer|Balbharati/i,
   },
+  { id: "texts", label: "Open textbooks", re: /OpenStax|LibreTexts|Open Textbook|Wikibooks|CK-12|Pressbooks/i },
+  { id: "mooc", label: "MOOCs / OCW", re: /\bOCW\b|\bMOOC\b|Coursera|\bedX\b|OpenLearn|Khan Academy|Class Central|Saylor/i },
+  { id: "research", label: "Research", re: /arXiv|bioRxiv|medRxiv|PubMed|preprint|\bDOAJ\b|\bCORE\b|Semantic Scholar/i },
+  { id: "cs", label: "CS / AI", re: /\bCS50\b|Machine Learning|freeCodeCamp|Hugging Face|Deep Learning|algorithm|Python/i },
+  { id: "olymp", label: "Olympiads", re: /Olympiad|\bIMO\b|\bIOI\b|\bICPC\b|\bUSACO\b|\bIPhO\b|\bIChO\b/i },
+  { id: "odata", label: "Open data", re: /World Bank|UNESCO|\bOECD\b|Gapminder|Our World in Data|Open Data/i },
 ] as const;
 
 export type ExamId = (typeof EXAM_CHIPS)[number]["id"];

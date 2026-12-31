@@ -2908,5 +2908,2505 @@
     "content": "APH Handbook, Schemes & Approved Technical Colleges",
     "license": "Free / Govt Public Access",
     "mirrorable": false
+  },
+  {
+    "id": 292,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "OpenStax (Main Portal)",
+    "url": "https://openstax.org/",
+    "content": "80+ peer-reviewed college & K-12/AP textbooks across Math, Science, CS, Business, Nursing & Humanities",
+    "license": "CC BY-NC-SA (non-commercial mirrorable w/ attribution)",
+    "mirrorable": true
+  },
+  {
+    "id": 293,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "OpenStax Subjects Catalog",
+    "url": "https://openstax.org/subjects",
+    "content": "Browse free peer-reviewed OpenStax textbooks by discipline (online reader + PDFs)",
+    "license": "CC BY-NC-SA (non-commercial mirrorable)",
+    "mirrorable": true
+  },
+  {
+    "id": 294,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks (Policy)",
+    "name": "OpenStax Licensing Update",
+    "url": "https://openstax.org/blog/openstax-licensing",
+    "content": "Official announcement confirming library-wide CC BY-NC-SA license policy",
+    "license": "Free Reference / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 295,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "LibreTexts (Main Portal)",
+    "url": "https://www.libretexts.org/",
+    "content": "17 subject libraries, 2,000+ remixable OER textbooks, Jupyter notebooks & 3D visualizations",
+    "license": "Mixed per book (CC BY / CC BY-NC-SA / PD; check page license)",
+    "mirrorable": true
+  },
+  {
+    "id": 296,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Mathematics LibreTexts",
+    "url": "https://math.libretexts.org/",
+    "content": "College & university open-access mathematics textbooks and course remixes",
+    "license": "Mixed CC / Public Domain (verify per book)",
+    "mirrorable": true
+  },
+  {
+    "id": 297,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Physics LibreTexts",
+    "url": "https://phys.libretexts.org/",
+    "content": "Open-access physics textbooks, lab manuals, and course remixes",
+    "license": "Mixed CC / Public Domain (verify per book)",
+    "mirrorable": true
+  },
+  {
+    "id": 298,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Chemistry LibreTexts",
+    "url": "https://chem.libretexts.org/",
+    "content": "Open-access general, organic, inorganic, physical & biochemistry textbooks",
+    "license": "Mixed CC / Public Domain (verify per book)",
+    "mirrorable": true
+  },
+  {
+    "id": 299,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Biology LibreTexts",
+    "url": "https://bio.libretexts.org/",
+    "content": "Open-access biology, microbiology, genetics & life sciences textbooks",
+    "license": "Mixed CC / Public Domain (verify per book)",
+    "mirrorable": true
+  },
+  {
+    "id": 300,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Biology LibreTexts — Intro & General Biology",
+    "url": "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology",
+    "content": "Curated bookshelf including remixed OpenStax Biology 2e and lab assignments",
+    "license": "Mixed CC (check chapter-level attribution)",
+    "mirrorable": true
+  },
+  {
+    "id": 301,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Engineering LibreTexts",
+    "url": "https://eng.libretexts.org/",
+    "content": "Open-access engineering textbooks covering core & applied disciplines",
+    "license": "Mixed CC / Public Domain (verify per book)",
+    "mirrorable": true
+  },
+  {
+    "id": 302,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Engineering LibreTexts — Chemical Engineering",
+    "url": "https://eng.libretexts.org/Bookshelves/Chemical_Engineering",
+    "content": "Curated bookshelf for separations, distillation, reservoir & chemical engineering",
+    "license": "Mixed CC (check chapter-level attribution)",
+    "mirrorable": true
+  },
+  {
+    "id": 303,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "OER Repository",
+    "name": "OER Commons — Open Textbooks Hub",
+    "url": "https://www.oercommons.org/hubs/open-textbooks",
+    "content": "Adaptable open textbooks aggregated from OpenStax, BCcampus, LibreTexts & TU Delft OCW",
+    "license": "Mixed per item (CC / Public Domain)",
+    "mirrorable": true
+  },
+  {
+    "id": 304,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "OER Repository",
+    "name": "OER Commons (About / Directory)",
+    "url": "https://oercommons.org/about",
+    "content": "50,000+ OER items including full university courses, K-12 lesson plans & climate education",
+    "license": "Mixed per item (CC / Public Domain)",
+    "mirrorable": true
+  },
+  {
+    "id": 305,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "OER Repository",
+    "name": "OER Commons — OER 101 & Remote Learning",
+    "url": "https://oercommons.org/oer-101",
+    "content": "K-12 and higher-ed curated hubs and educator onboarding for OER adoption",
+    "license": "Mixed per item (CC / Public Domain)",
+    "mirrorable": true
+  },
+  {
+    "id": 306,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Open Textbook Library (UMN)",
+    "url": "https://open.umn.edu/opentextbooks",
+    "content": "1,932+ peer-reviewed, faculty-authored higher-ed open textbooks (Open Education Network)",
+    "license": "Openly licensed per title (typically CC BY / CC BY-NC-SA)",
+    "mirrorable": true
+  },
+  {
+    "id": 307,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbooks",
+    "name": "Open Textbook Library — Subjects",
+    "url": "https://open.umn.edu/opentextbooks/subjects",
+    "content": "Browse UMN Open Textbook Library catalog by academic subject",
+    "license": "Openly licensed per title",
+    "mirrorable": true
+  },
+  {
+    "id": 308,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "OER Organization",
+    "name": "Center for Open Education (UMN)",
+    "url": "https://open.umn.edu/",
+    "content": "Hub for Open Textbook Library and Open Education Network",
+    "license": "Free Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 309,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "OER Repository",
+    "name": "MERLOT",
+    "url": "https://www.merlot.org/merlot/",
+    "content": "112,441+ curated online learning resources, peer reviews & SkillsCommons links",
+    "license": "Link-Only Directory (item licenses vary)",
+    "mirrorable": false
+  },
+  {
+    "id": 310,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "OER Repository",
+    "name": "MERLOT OpenCourseWare Portal",
+    "url": "https://www.merlot.org/merlot/OpenCourseware.htm",
+    "content": "Curated directory of college/university OpenCourseWare materials",
+    "license": "Link-Only Directory",
+    "mirrorable": false
+  },
+  {
+    "id": 311,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "K-12 STEM Textbooks",
+    "name": "CK-12 Foundation",
+    "url": "https://www.ck12.org/",
+    "content": "Free online textbooks, videos, adaptive practice & flashcards for 5,000+ K-12 concepts",
+    "license": "Free Access / CC BY-NC (platform link-only)",
+    "mirrorable": false
+  },
+  {
+    "id": 312,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Courses / OER",
+    "name": "Saylor Academy — Computer Science Catalog",
+    "url": "https://learn.saylor.org/course/category/9/computer+science",
+    "content": "Free self-paced CS courses (Python, ML, Cryptography, Databases)",
+    "license": "Mixed CC licenses per course asset",
+    "mirrorable": true
+  },
+  {
+    "id": 313,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Courses (Policy)",
+    "name": "Saylor Academy — CS107 Terms of Use",
+    "url": "https://learn.saylor.org/mod/page/view.php?id=9932",
+    "content": "Course-level third-party attribution & CC licensing breakdown",
+    "license": "Free Reference / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 314,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Collaborative Textbooks",
+    "name": "Wikibooks",
+    "url": "https://en.wikibooks.org/wiki/Main_Page",
+    "content": "3,294+ open-content textbooks (99,381+ pages) covering CS, Engineering, Languages, Math & Science",
+    "license": "CC BY-SA 3.0 / 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 315,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Collaborative Learning",
+    "name": "Wikiversity (Learning Projects)",
+    "url": "https://en.wikiversity.org/wiki/Wikiversity:Learning_projects",
+    "content": "Multi-page open learning projects, quizzes & courses across Engineering, Sciences & Humanities",
+    "license": "CC BY-SA 3.0 / 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 316,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Access Books",
+    "name": "Directory of Open Access Books (DOAB)",
+    "url": "https://doabooks.org/",
+    "content": "113,000+ peer-reviewed scholarly open access books; open metadata & discovery",
+    "license": "Open Access (often CC BY per title)",
+    "mirrorable": true
+  },
+  {
+    "id": 317,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Access Journals",
+    "name": "Directory of Open Access Journals (DOAJ)",
+    "url": "https://doaj.org/",
+    "content": "24,082 OA journals (14,737 no-fee), 14.2M+ article records; bulk CSV download",
+    "license": "Site CC BY-SA 4.0; Metadata CC0 1.0 Public Domain",
+    "mirrorable": true
+  },
+  {
+    "id": 318,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Access Books",
+    "name": "OAPEN Library",
+    "url": "https://oapen.org/",
+    "content": "50,000+ peer-reviewed open access scholarly books from 530+ publishers in 80+ languages",
+    "license": "Open Access (mostly CC licenses per title)",
+    "mirrorable": true
+  },
+  {
+    "id": 319,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Access Books",
+    "name": "OpenEdition Books",
+    "url": "https://books.openedition.org/?lang=en",
+    "content": "Scholarly Social Sciences & Humanities books (>50% open access)",
+    "license": "Mixed OA & subscribing-library extras",
+    "mirrorable": false
+  },
+  {
+    "id": 320,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Open Textbook Directory",
+    "name": "Pressbooks Directory",
+    "url": "https://pressbooks.directory/",
+    "content": "Searchable catalog of 9,775+ open access books published across Pressbooks networks",
+    "license": "Mixed CC licenses per book",
+    "mirrorable": true
+  },
+  {
+    "id": 321,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Math Textbooks",
+    "name": "AIM Open Textbook Initiative",
+    "url": "https://textbooks.aimath.org/",
+    "content": "Peer-evaluated list of approved open math textbooks (pre-calculus to upper-division analysis)",
+    "license": "Free Directory (individual books typically CC/GFDL)",
+    "mirrorable": false
+  },
+  {
+    "id": 322,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "OER Search Index",
+    "name": "OERSI (OER Search Index)",
+    "url": "https://oersi.org/",
+    "content": "Federated OER search across 560+ higher-ed institutions in 35+ countries",
+    "license": "Link-Only Search Directory",
+    "mirrorable": false
+  },
+  {
+    "id": 323,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "OER Search Index",
+    "name": "OERSI Resource Search",
+    "url": "https://oersi.org/resources/",
+    "content": "Faceted search interface for university OER videos, lesson plans, textbooks & courses",
+    "license": "Link-Only Search Directory",
+    "mirrorable": false
+  },
+  {
+    "id": 324,
+    "section": "Global: Open Textbooks & OER",
+    "tier": "Cataloging Metadata",
+    "name": "B.C. Open Collection MARC Records (BC ELN)",
+    "url": "https://mail.bceln.ca/services/resource-sharing/bc-open-collection-marc-records",
+    "content": "Quarterly RDA/MARC record sets for the BCcampus B.C. Open Collection",
+    "license": "Free Download / Open Cataloging Metadata",
+    "mirrorable": true
+  },
+  {
+    "id": 325,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Public Domain eBooks",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/",
+    "content": "79,824+ free eBooks (literature, history, science, philosophy); no registration required",
+    "license": "Public Domain (U.S.) / Project Gutenberg License",
+    "mirrorable": true
+  },
+  {
+    "id": 326,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Licensing Policy",
+    "name": "Project Gutenberg License",
+    "url": "https://www.gutenberg.org/policy/license.html",
+    "content": "Official legal terms for redistribution, reformatting, and trademark use",
+    "license": "Reference / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 327,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Open Book Catalog",
+    "name": "Open Library",
+    "url": "https://openlibrary.org/",
+    "content": "Open, editable catalog of millions of books; free online reading & controlled digital lending",
+    "license": "Mixed (Public Domain + Controlled Lending)",
+    "mirrorable": false
+  },
+  {
+    "id": 328,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Open Library Subject",
+    "name": "Open Library — Textbooks",
+    "url": "https://openlibrary.org/subjects/textbooks",
+    "content": "Searchable textbook collection (public domain + borrowable modern textbooks)",
+    "license": "Mixed (Public Domain / Controlled Lending)",
+    "mirrorable": false
+  },
+  {
+    "id": 329,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Open Library Discovery",
+    "name": "Open Library — Trending Now",
+    "url": "https://openlibrary.org/trending/now",
+    "content": "Real-time discovery of popular free/borrowable books (3M+ accessible)",
+    "license": "Mixed (Public Domain / Controlled Lending)",
+    "mirrorable": false
+  },
+  {
+    "id": 330,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Primary Source Texts",
+    "name": "Wikisource",
+    "url": "https://en.wikisource.org/wiki/Main_Page",
+    "content": "647,153+ English source texts, translations, laws, historical documents & classics",
+    "license": "CC BY-SA 4.0 / Public Domain",
+    "mirrorable": true
+  },
+  {
+    "id": 331,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Digital Library",
+    "name": "Library of Congress — Digital Collections",
+    "url": "https://www.loc.gov/research-centers/main/collections/digital-collections/",
+    "content": "Digitized rare books, historical narratives, local histories & primary sources",
+    "license": "Mostly Public Domain (verify item rights)",
+    "mirrorable": true
+  },
+  {
+    "id": 332,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "World Cultural Heritage",
+    "name": "Library of Congress — World Digital Library",
+    "url": "https://www.loc.gov/collections/world-digital-library/about-this-collection/",
+    "content": "Global historical manuscripts, maps, codices & rare books from international libraries",
+    "license": "Mostly Public Domain (verify item rights)",
+    "mirrorable": true
+  },
+  {
+    "id": 333,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Prints & Photos",
+    "name": "Library of Congress — Photos, Prints, Drawings",
+    "url": "https://www.loc.gov/photos/collections/",
+    "content": "High-resolution historical photography, architectural prints & visual archives",
+    "license": "Mostly Public Domain (verify rights advisory)",
+    "mirrorable": true
+  },
+  {
+    "id": 334,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Historical Film",
+    "name": "Library of Congress — Film & Video Collections",
+    "url": "https://www.loc.gov/film-and-videos/collections/",
+    "content": "Early motion pictures, National Film Registry selections & oral history recordings",
+    "license": "Mixed / Rights Vary per item",
+    "mirrorable": false
+  },
+  {
+    "id": 335,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Cultural Heritage",
+    "name": "Europeana",
+    "url": "https://www.europeana.eu/en",
+    "content": "Aggregated European digital cultural heritage (artworks, manuscripts, audio, texts)",
+    "license": "Mixed per item (many Public Domain / CC0 / CC BY)",
+    "mirrorable": true
+  },
+  {
+    "id": 336,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Scholarly Library",
+    "name": "HathiTrust Digital Library",
+    "url": "https://www.hathitrust.org/",
+    "content": "18M+ digitized volumes from research libraries (Public Domain full view)",
+    "license": "Mixed (Public Domain full view / in-copyright search)",
+    "mirrorable": false
+  },
+  {
+    "id": 337,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Curated PD eBooks",
+    "name": "Standard Ebooks",
+    "url": "https://standardebooks.org/",
+    "content": "Professionally proofread, typographically formatted public domain classic eBooks",
+    "license": "Public Domain / CC0-style liberated editions",
+    "mirrorable": true
+  },
+  {
+    "id": 338,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Curated Free Media",
+    "name": "Open Culture (Main Portal)",
+    "url": "https://www.openculture.com/",
+    "content": "Meta-directory of free courses, audiobooks, textbooks, eBooks, movies & languages",
+    "license": "Free Aggregator / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 339,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Free Textbooks Index",
+    "name": "Open Culture — 200 Free Textbooks",
+    "url": "https://www.openculture.com/free_textbooks",
+    "content": "Curated list of free/open college textbooks across disciplines",
+    "license": "Free Aggregator / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 340,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Free Courses Index",
+    "name": "Open Culture — 1,700 Free Online Courses",
+    "url": "https://www.openculture.com/freeonlinecourses",
+    "content": "Curated catalog of free university courses from Yale, MIT, Harvard, Oxford & more",
+    "license": "Free Aggregator / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 341,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "Free CS Courses Index",
+    "name": "Open Culture — Free Online CS Courses",
+    "url": "https://www.openculture.com/computer_science_free_courses",
+    "content": "Curated computer science audio/video courses from top universities",
+    "license": "Free Aggregator / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 342,
+    "section": "Global: Digital Libraries & Archives",
+    "tier": "International Reports",
+    "name": "UNESCO Digital Library (UNESDOC)",
+    "url": "https://unesdoc.unesco.org/",
+    "content": "Official UNESCO reports, education guides, Courier archives & open access resources",
+    "license": "Open Access / UNESCO Copyright terms (verify per doc)",
+    "mirrorable": true
+  },
+  {
+    "id": 343,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "University OCW",
+    "name": "MIT OpenCourseWare (OCW)",
+    "url": "https://ocw.mit.edu/",
+    "content": "Virtually all MIT course materials, syllabi, problem sets, exams & lecture videos; no signup",
+    "license": "CC BY-NC-SA 4.0 (non-commercial mirrorable)",
+    "mirrorable": true
+  },
+  {
+    "id": 344,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Self-Study Courses",
+    "name": "MIT OCW Scholar",
+    "url": "https://ocw.mit.edu/collections/ocw-scholar/",
+    "content": "Self-contained introductory courses designed for independent learners with full video",
+    "license": "CC BY-NC-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 345,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Self-Study Course List",
+    "name": "MIT OCW Scholar Courses List",
+    "url": "https://ocw.mit.edu/course-lists/scholar-courses/",
+    "content": "Direct list of OCW Scholar courses (Calculus, Linear Algebra, Mechanics, CS, Chem)",
+    "license": "CC BY-NC-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 346,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "OCW Guide",
+    "name": "MIT OCW — Get Started",
+    "url": "https://ocw.mit.edu/pages/get-started/",
+    "content": "Official usage, sharing, downloading & non-commercial remixing guide",
+    "license": "CC BY-NC-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 347,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "High School STEM",
+    "name": "MIT BLOSSOMS",
+    "url": "https://web.mit.edu/blossoms/",
+    "content": "Open-source blended math & science video lessons (Biology, Chem, Eng, Math, Physics)",
+    "license": "Open Source / Free Access (verify per lesson)",
+    "mirrorable": true
+  },
+  {
+    "id": 348,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Free University Courses",
+    "name": "OpenLearn (The Open University, UK)",
+    "url": "https://www.open.edu/openlearn/",
+    "content": "Hundreds of free courses, articles & interactives with free digital badges",
+    "license": "CC BY-NC-SA (OU standard)",
+    "mirrorable": true
+  },
+  {
+    "id": 349,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Open Course Authoring",
+    "name": "OpenLearn Create (OU UK)",
+    "url": "https://www.open.edu/openlearncreate/",
+    "content": "Moodle-based open platform for creating, remixing & publishing free partner courses",
+    "license": "Mixed CC / Public Domain per course",
+    "mirrorable": true
+  },
+  {
+    "id": 350,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Open Courses Directory",
+    "name": "OpenLearn Create — All Free Courses",
+    "url": "https://www.open.edu/openlearncreate/local/ocwfreecourses/freecourse.php",
+    "content": "Filterable catalog of partner free courses (CERN, OXFAM, universities, NGOs)",
+    "license": "Mixed CC per course",
+    "mirrorable": true
+  },
+  {
+    "id": 351,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "University Online",
+    "name": "Harvard Professional & Lifelong Learning (PLL)",
+    "url": "https://pll.harvard.edu/",
+    "content": "Hub for Harvard free & paid online courses across AI, CS, Data Science, Math & Humanities",
+    "license": "Free Audit / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 352,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Flagship CS Course",
+    "name": "Harvard CS50x (PLL Portal)",
+    "url": "https://pll.harvard.edu/course/cs50-introduction-computer-science",
+    "content": "Intro to CS (C, Python, SQL, JS, HTML, CSS); free self-paced audit",
+    "license": "Free Audit / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 353,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Flagship CS Course",
+    "name": "Harvard Online — CS50x",
+    "url": "https://harvardonline.harvard.edu/course/cs50-introduction-computer-science",
+    "content": "Harvard Online listing for CS50: Introduction to Computer Science (12 weeks self-paced)",
+    "license": "Free Audit / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 354,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "University OCW",
+    "name": "Open Yale Courses",
+    "url": "https://oyc.yale.edu/courses",
+    "content": "Full video/audio lectures, syllabi & course materials from Yale undergraduate courses",
+    "license": "CC BY-NC-SA (most materials)",
+    "mirrorable": true
+  },
+  {
+    "id": 355,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Free University Courses",
+    "name": "Stanford Online — Free Courses",
+    "url": "https://online.stanford.edu/free-courses",
+    "content": "Free online Stanford courses in Health, Education, Engineering & Humanities",
+    "license": "Free Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 356,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Open Engineering",
+    "name": "Stanford Engineering Everywhere (SEE)",
+    "url": "https://see.stanford.edu/",
+    "content": "Complete lecture videos, syllabi, homework & exams (Intro CS, AI, Linear Systems, Logic)",
+    "license": "Creative Commons (free reuse/adaptation)",
+    "mirrorable": true
+  },
+  {
+    "id": 357,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "Interactive Courseware",
+    "name": "Carnegie Mellon Open Learning Initiative (OLI)",
+    "url": "https://oli.cmu.edu/",
+    "content": "Research-backed, interactive modular courses & Torus authoring tool",
+    "license": "Free Access / Mixed OER (platform link-only)",
+    "mirrorable": false
+  },
+  {
+    "id": 358,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "MOOC Platform",
+    "name": "Coursera — Free Courses",
+    "url": "https://www.coursera.org/courses?query=free",
+    "content": "Free Coursera courses & guided projects from top global universities",
+    "license": "Free Audit / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 359,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "MOOC Curated List",
+    "name": "Coursera — Popular Free Courses",
+    "url": "https://www.coursera.org/collections/popular-free-courses/",
+    "content": "Hand-picked free courses (Yale, Princeton, Stanford, UMichigan, DeepLearning.AI)",
+    "license": "Free Audit / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 360,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "MOOC Platform",
+    "name": "edX — Free Online Courses",
+    "url": "https://www.edx.org/courses?q=free+online+courses",
+    "content": "Free-to-audit MOOCs from Harvard, UC Berkeley, Oxford, Stanford, EPFL & World Bank",
+    "license": "Free Audit / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 361,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "MOOC Provider",
+    "name": "edX — Official School Courses",
+    "url": "https://www.edx.org/school/edx",
+    "content": "Introductory courses on Python, SQL, HTML/CSS & AI prompt engineering",
+    "license": "Free Audit / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 362,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "MOOC Aggregator",
+    "name": "Class Central",
+    "url": "https://www.classcentral.com/",
+    "content": "Search engine & reviews aggregator for free university, Ivy League & tech-giant courses",
+    "license": "Free Aggregator / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 363,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "MOOC Aggregator",
+    "name": "Class Central — edX Catalog",
+    "url": "https://www.classcentral.com/provider/edx",
+    "content": "Aggregated listing of 8,800+ edX courses including free audit tags",
+    "license": "Free Aggregator / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 364,
+    "section": "Global: University OCW & MOOCs",
+    "tier": "K-12 & Foundation",
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org/",
+    "content": "Free mastery-based math, science, computing, economics & test prep in 50+ languages",
+    "license": "Free Access / CC BY-NC-SA (platform link-only)",
+    "mirrorable": false
+  },
+  {
+    "id": 365,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Preprint Archive",
+    "name": "arXiv",
+    "url": "https://arxiv.org/",
+    "content": "Open e-print archive for Physics, Math, CS, Quantitative Biology, Finance, Stats & Economics",
+    "license": "Mixed per paper (arXiv / CC BY / CC BY-NC-SA)",
+    "mirrorable": true
+  },
+  {
+    "id": 366,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Preprint Archive",
+    "name": "bioRxiv",
+    "url": "https://www.biorxiv.org/",
+    "content": "Nonprofit preprint server for Biology (operated by openRxiv)",
+    "license": "Mixed per paper (author-chosen CC or ARR)",
+    "mirrorable": false
+  },
+  {
+    "id": 367,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Preprint Archive",
+    "name": "medRxiv",
+    "url": "https://www.medrxiv.org/",
+    "content": "Nonprofit preprint server for Health Sciences & clinical research",
+    "license": "Mixed per paper (author-chosen CC or ARR)",
+    "mirrorable": false
+  },
+  {
+    "id": 368,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Preprint Archive",
+    "name": "ChemRxiv",
+    "url": "https://chemrxiv.org/",
+    "content": "Free submission, distribution & archive for Chemistry preprints",
+    "license": "Mixed per paper (author-chosen CC)",
+    "mirrorable": false
+  },
+  {
+    "id": 369,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Preprint Aggregator",
+    "name": "OSF Preprints",
+    "url": "https://osf.io/preprints",
+    "content": "Multidisciplinary preprint discovery across Humanities, Education, Business & STEM",
+    "license": "Mixed per paper (often CC BY)",
+    "mirrorable": false
+  },
+  {
+    "id": 370,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Biomedical Archive",
+    "name": "PubMed Central (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/",
+    "content": "12.7M+ free full-text biomedical & life sciences journal articles archived by NIH/NLM",
+    "license": "Free Full-Text / OA Subset CC & US Gov PD",
+    "mirrorable": true
+  },
+  {
+    "id": 371,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Biomedical Index",
+    "name": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/",
+    "content": "40M+ biomedical citations & abstracts linking to PMC full text and publishers",
+    "license": "Public Domain metadata (US Gov / NLM)",
+    "mirrorable": true
+  },
+  {
+    "id": 372,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "OA Aggregator",
+    "name": "CORE",
+    "url": "https://core.ac.uk/",
+    "content": "World's largest aggregator of open access research papers from repositories (APIs & datasets)",
+    "license": "Open Access / Metadata & APIs",
+    "mirrorable": true
+  },
+  {
+    "id": 373,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Research Discovery",
+    "name": "Semantic Scholar",
+    "url": "https://www.semanticscholar.org/",
+    "content": "AI-powered search over 243M+ scientific papers with citation graphs, TLDRs & free API",
+    "license": "Free Access / API (link-only for papers)",
+    "mirrorable": false
+  },
+  {
+    "id": 374,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Open Scholarly Catalog",
+    "name": "OpenAlex",
+    "url": "https://openalex.org/",
+    "content": "517M+ work records, 5.8B relationships & 66M fulltext OA PDF links; quarterly snapshot",
+    "license": "CC0 Public Domain (data & OSS code)",
+    "mirrorable": true
+  },
+  {
+    "id": 375,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Research Repository",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/",
+    "content": "CERN/OpenAIRE multidisciplinary archive for papers, datasets, software & research outputs",
+    "license": "Mixed per record (heavily CC BY / MIT / CC0)",
+    "mirrorable": true
+  },
+  {
+    "id": 376,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "National Open Archive",
+    "name": "HAL Open Archive (France)",
+    "url": "https://about.hal.science/en/",
+    "content": "Multidisciplinary open archive covering 150+ university/research repositories & theses",
+    "license": "Free Access / Mixed CC per deposit",
+    "mirrorable": false
+  },
+  {
+    "id": 377,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "OA Publisher",
+    "name": "PLOS (Public Library of Science)",
+    "url": "https://plos.org/",
+    "content": "Nonprofit open-science publisher (PLOS One, PLOS Biology) with open data & code",
+    "license": "CC BY",
+    "mirrorable": true
+  },
+  {
+    "id": 378,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "OA Publisher",
+    "name": "eLife",
+    "url": "https://elifesciences.org/",
+    "content": "Open-access peer-reviewed preprints & research articles in life sciences & biomedicine",
+    "license": "CC BY",
+    "mirrorable": true
+  },
+  {
+    "id": 379,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Regional OA Index",
+    "name": "SciELO Social Sciences (English)",
+    "url": "https://socialsciences.scielo.org/",
+    "content": "Open-access scholarly journals network (Latin America & global collaborations)",
+    "license": "CC BY",
+    "mirrorable": true
+  },
+  {
+    "id": 380,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Aerospace Archive",
+    "name": "NASA Technical Reports Server (NTRS) Open Data",
+    "url": "https://data.nasa.gov/dataset/nasa-technical-reports-server-ntrs",
+    "content": "Official NASA catalog entry for NTRS conference papers, reports, patents & videos",
+    "license": "Public Domain (U.S. Gov works)",
+    "mirrorable": true
+  },
+  {
+    "id": 381,
+    "section": "Global: Research & Preprint Archives",
+    "tier": "Space & STEM",
+    "name": "NASA Learning Resources",
+    "url": "https://www.nasa.gov/learning-resources/",
+    "content": "Official NASA educational resources for educators, students & parents",
+    "license": "Public Domain / NASA Media Guidelines",
+    "mirrorable": true
+  },
+  {
+    "id": 382,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "ETS TOEFL iBT Test Preparation",
+    "url": "https://www.ets.org/toefl/test-takers/ibt/prepare.html",
+    "content": "Official prep hub: free interactive sample, two full-length free practice tests & scoring",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 383,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "ETS TOEFL iBT Free Listening Practice",
+    "url": "https://www.ets.org/s/toefl/free-practice/listening.html",
+    "content": "Interactive official listening practice questions mirroring test interface",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 384,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "ETS TOEFL Sample Test Jan 2026",
+    "url": "https://www.ets.org/toefl/test-takers/ibt/prepare/sample-test-jan-2026-1.html",
+    "content": "Official full-length TOEFL iBT sample test experience (2026 format)",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 385,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Graduate / Business",
+    "name": "GMAC GMAT Exam Official Hub",
+    "url": "https://www.mba.com/exams/gmat-exam",
+    "content": "Official GMAT exam overview, structure, registration, and score info",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 386,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Graduate / Business",
+    "name": "GMAC GMAT Official Starter Kit",
+    "url": "https://www.mba.com/exam-prep/gmat-official-starter-kit",
+    "content": "Free official kit: 2 full-length adaptive practice exams and 70+ real questions",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 387,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Undergraduate",
+    "name": "College Board Digital SAT Bluebook Practice",
+    "url": "https://satsuite.collegeboard.org/practice/practice-tests/bluebook",
+    "content": "Official full-length scored digital SAT practice tests and untimed test preview",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 388,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Undergraduate",
+    "name": "Khan Academy Official Digital SAT Math Prep",
+    "url": "https://www.khanacademy.org/test-prep/v2-sat-math",
+    "content": "Free structured SAT Math units synced with Bluebook",
+    "license": "Free Educational Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 389,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Undergraduate",
+    "name": "Khan Academy About the Digital SAT",
+    "url": "https://www.khanacademy.org/test-prep/v2-sat-math/x0fcc98a58ba3bea7:about-the-digital-sat",
+    "content": "Official SAT structure, prep planning, and PSAT/NMSQT overview",
+    "license": "Free Educational Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 390,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Undergraduate / AP",
+    "name": "College Board AP Central Home",
+    "url": "https://apcentral.collegeboard.org/",
+    "content": "Official AP hub for exam dates, fees, course audits, and free AP resources",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 391,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Undergraduate / AP",
+    "name": "College Board AP Courses and Exams",
+    "url": "https://apcentral.collegeboard.org/courses",
+    "content": "Complete index of 43 AP subjects with course descriptions and exam info",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 392,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Undergraduate / AP",
+    "name": "College Board AP Past Exam Questions (FRQs)",
+    "url": "https://apcentral.collegeboard.org/courses/past-exam-questions",
+    "content": "Official archive of past Free-Response Questions, scoring guidelines & student samples",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 393,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Undergraduate",
+    "name": "ACT Free Practice Tests and Prep",
+    "url": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html",
+    "content": "Official free full-length digital ACT tests, PDF booklets, and scoring keys",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 394,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Undergraduate",
+    "name": "ACT Registration & Dates",
+    "url": "https://www.act.org/content/act/en/products-and-services/the-act/registration.html",
+    "content": "Official ACT test dates, registration steps, deadlines, and fees",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 395,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Law Admissions",
+    "name": "LSAC Official LSAT Practice Tests",
+    "url": "https://www.lsac.org/lsat/prepare/official-lsat-practice-tests",
+    "content": "Four free full four-section LSAT PrepTests on LawHub plus historical references",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 396,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Law Admissions",
+    "name": "LSAC LawHub",
+    "url": "https://www.lsac.org/lawhub",
+    "content": "Official LSAT authentic test interface, free webinars & law school tools",
+    "license": "Free Tier / Account Required",
+    "mirrorable": false
+  },
+  {
+    "id": 397,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Medical Admissions",
+    "name": "AAMC Take the MCAT Exam",
+    "url": "https://students-residents.aamc.org/taking-mcat-exam/take-mcat-exam",
+    "content": "Official MCAT exam registration, test day, accommodations & score hub",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 398,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Medical Admissions",
+    "name": "AAMC MCAT Official Prep Free Practice Exam",
+    "url": "https://offers.aamc.org/free-practice-exam",
+    "content": "Free scored Practice Exam, Free Sample Test & content outline",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 399,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Medical Admissions (UK)",
+    "name": "UCAT Official Practice Tests & Question Banks",
+    "url": "https://www.ucat.ac.uk/prepare/practice-tests/",
+    "content": "Free official question banks (VR, DM, QR, SJT) and full timed/untimed mock tests",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 400,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Medical Admissions (UK)",
+    "name": "UCAT Official Preparation Resources",
+    "url": "https://www.ucat.ac.uk/prepare/preparation-resources/",
+    "content": "Official tour tutorial, question tutorials, checklists & webinar recordings",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 401,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Medical Licensing (US)",
+    "name": "USMLE Exam Resources",
+    "url": "https://www.usmle.org/exam-resources",
+    "content": "Official Step 1, Step 2 CK & Step 3 content outlines, sample questions & software",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 402,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Medical Licensing (US)",
+    "name": "USMLE Step 1 Materials",
+    "url": "https://www.usmle.org/exam-resources/step-1-materials",
+    "content": "Dedicated Step 1 content outline, question format strategies & interactive practice",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 403,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "IELTS Official Sample Test Questions",
+    "url": "https://ielts.org/take-a-test/preparation-resources/sample-test-questions",
+    "content": "Official free Academic, General Training, and UKVI Life Skills sample papers",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 404,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "British Council Free IELTS Practice & Mock Tests",
+    "url": "https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests",
+    "content": "Free IELTS Academic & General Training mock tests with answer keys across all 4 skills",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 405,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "Cambridge English Exam Preparation",
+    "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/preparation/",
+    "content": "Official sample tests, worksheets, vocab lists & guides (Pre A1 to C2)",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 406,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "Cambridge English Free Level Check",
+    "url": "https://www.cambridgeenglish.org/test-your-english/",
+    "content": "Quick free online English level check",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 407,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "Duolingo English Test Prepare",
+    "url": "https://englishtest.duolingo.com/prepare",
+    "content": "Official Duolingo English Test free practice test portal",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 408,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "Pearson PTE Preparation Hub",
+    "url": "https://www.pearsonpte.com/preparation/",
+    "content": "Official prep overview for PTE Academic, PTE Core, UKVI & Home",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 409,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "English Language",
+    "name": "Pearson PTE Core Free Smart Prep",
+    "url": "https://www.pearsonpte.com/pte-core/preparation/",
+    "content": "Official free Smart Prep access (short scored practice test & study plan)",
+    "license": "Free Official Access / Account Required",
+    "mirrorable": false
+  },
+  {
+    "id": 410,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Finance",
+    "name": "CFA Program Overview",
+    "url": "https://www.cfainstitute.org/programs/cfa-program",
+    "content": "Official Levels I–III structure, eligibility, scholarships & membership requirements",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 411,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Finance",
+    "name": "CFA Program Curriculum Overview",
+    "url": "https://www.cfainstitute.org/programs/cfa-program/curriculum",
+    "content": "Topic weights, exam outlines & Practical Skills Modules across Levels I–III",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 412,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Risk Management",
+    "name": "GARP FRM Certification Overview",
+    "url": "https://www.garp.org/frm",
+    "content": "Official FRM Part I & II structure, fees, curriculum overview & exam windows",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 413,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Risk Management",
+    "name": "GARP FRM Study Materials",
+    "url": "https://www.garp.org/frm/study-materials",
+    "content": "Free downloadable Candidate Guide, Learning Objectives & Study Guide",
+    "license": "Free Guides / Registered Exam Access",
+    "mirrorable": false
+  },
+  {
+    "id": 414,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Risk Management",
+    "name": "GARP 2027 FRM Study Guide Download",
+    "url": "https://www.garp.org/landing/frm-study-guide",
+    "content": "Official 2027 FRM Exam Study Guide listing primary topics and required readings",
+    "license": "Free Official Download",
+    "mirrorable": false
+  },
+  {
+    "id": 415,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Accounting",
+    "name": "ACCA Study Hub",
+    "url": "https://www.accaglobal.com/gb/en/student/your-study-options/studyhub.html",
+    "content": "Free digital syllabus content, chapter quizzes, revision questions & flashcards",
+    "license": "Free Student Access / Account Required",
+    "mirrorable": false
+  },
+  {
+    "id": 416,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Accounting",
+    "name": "ACCA Study Support Resources",
+    "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources.html",
+    "content": "Exam-by-exam resources for ACCA Qualification, Foundations & Diplomas",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 417,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Accounting",
+    "name": "ACCA Past Exams & CBE Question Practice",
+    "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p7/cbe-question-practice.html",
+    "content": "ACCA Practice Platform guide for specimen, practice & recent past exams",
+    "license": "Free Official Access / Account Required",
+    "mirrorable": false
+  },
+  {
+    "id": 418,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Accounting (US)",
+    "name": "AICPA CPA Exam Blueprints (2026 & 2027)",
+    "url": "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam",
+    "content": "Free official PDF downloads: 2026/2027 Blueprints & retired FAR/AUD TBSs",
+    "license": "Free Official Download",
+    "mirrorable": false
+  },
+  {
+    "id": 419,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Accounting (US)",
+    "name": "AICPA CPA Exam Sample Tests",
+    "url": "https://www.aicpa-cima.com/resources/video/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests",
+    "content": "Free 2-hour sample tests covering AUD, FAR, REG, ISC, BAR & TCP",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 420,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Accounting (US)",
+    "name": "NASBA CPA Exam Hub",
+    "url": "https://nasba.org/exams/cpaexam/",
+    "content": "Official CPA Examination Services guide, eligibility quiz & jurisdiction links",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 421,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Actuarial",
+    "name": "SOA Past Exams and Solutions",
+    "url": "https://www.soa.org/education/exam-req/syllabus-study-materials/edu-multiple-choice-exam/",
+    "content": "Official archive of past FSA/specialty exams, Excel files, case studies & solutions",
+    "license": "Free Official Download / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 422,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Actuarial (P&C)",
+    "name": "CAS Syllabus Archives & Past Exams",
+    "url": "https://www.casact.org/exams-admissions/resources/syllabus-archives",
+    "content": "Official archive of past CAS exams, pass marks, examiners' reports & syllabi",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 423,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Actuarial (UK)",
+    "name": "IFoA Past Exam Papers & Examiners' Reports",
+    "url": "https://actuaries.org.uk/past-exam-papers-and-examiners-reports/",
+    "content": "Guide to VLE past papers and reports (guest access for public exams CM1 & CS1)",
+    "license": "Free Guest Access (CM1/CS1) / Member VLE",
+    "mirrorable": false
+  },
+  {
+    "id": 424,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Project Management",
+    "name": "PMI PMP Certification Hub",
+    "url": "https://www.pmi.org/certifications/project-management-pmp",
+    "content": "Official PMP format (180 Qs, 4 hrs), free 60-min intro course & sample questions",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 425,
+    "section": "Global: Standardized & Professional Exams",
+    "tier": "Project Management",
+    "name": "PMI PMP Exam Content Outline (July 2026 PDF)",
+    "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf",
+    "content": "Official 2026 PMP ECO PDF (People 33%, Process 41%, Business Environment 26%)",
+    "license": "Free Official Download / Copyrighted",
+    "mirrorable": false
+  },
+  {
+    "id": 426,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "US Federal",
+    "name": "USAJOBS Official Employment Portal",
+    "url": "https://www.usajobs.gov/",
+    "content": "Official US federal government job board, hiring paths & application guide",
+    "license": "US Gov Public Domain / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 427,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "US Federal",
+    "name": "US Office of Personnel Management (OPM)",
+    "url": "https://www.opm.gov/",
+    "content": "Official federal HR policy, pay tables, hiring authorities & guidance memos",
+    "license": "US Gov Public Domain",
+    "mirrorable": true
+  },
+  {
+    "id": 428,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "UK Civil Service",
+    "name": "UK Civil Service Careers",
+    "url": "https://www.civil-service-careers.gov.uk/",
+    "content": "Official UK civil service professions, job search gateway & guidance",
+    "license": "Open Government Licence / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 429,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "UK Civil Service",
+    "name": "UK Civil Service Fast Stream",
+    "url": "https://www.civil-service-careers.gov.uk/fast-stream/",
+    "content": "Flagship UK graduate leadership programme (18 specialist schemes)",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 430,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "UK Civil Service",
+    "name": "GOV.UK Civil Service Fast Stream Org Page",
+    "url": "https://www.gov.uk/government/organisations/civil-service-fast-stream",
+    "content": "Official GOV.UK page with transparency releases, news & annual reports",
+    "license": "Open Government Licence v3.0",
+    "mirrorable": true
+  },
+  {
+    "id": 431,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "European Union",
+    "name": "EU EPSO Selection Homepage",
+    "url": "https://selection.eu-careers.europa.eu/en",
+    "content": "Official European Personnel Selection Office portal for competitions & staff",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 432,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "European Union",
+    "name": "EU Careers Portal",
+    "url": "https://eu-careers.europa.eu/index_en",
+    "content": "Official EU institutions careers portal covering vacancies, pay & selection",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 433,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "United Nations",
+    "name": "UN Careers Main Portal",
+    "url": "https://careers.un.org/",
+    "content": "Official UN Secretariat jobs portal searchable by location and expertise",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 434,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "United Nations",
+    "name": "UN Young Professionals Programme (YPP)",
+    "url": "https://careers.un.org/young-professionals-programme",
+    "content": "Official UN entry exam portal for un-/under-represented Member States",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 435,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "International Orgs",
+    "name": "OECD Careers",
+    "url": "https://www.oecd.org/en/about/careers.html",
+    "content": "Official OECD job openings and professional pathways",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 436,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Multilateral Banks",
+    "name": "World Bank Group Careers",
+    "url": "https://www.worldbank.org/ext/en/careers",
+    "content": "Official World Bank Group open positions across 170+ countries",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 437,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Multilateral Banks",
+    "name": "World Bank Talent Programs & YPP",
+    "url": "https://www.worldbank.org/ext/en/careers/talent-programs",
+    "content": "Official World Bank Young Professionals Program (YPP) & internships",
+    "license": "Free Official Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 438,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Economics / Dev",
+    "name": "World Bank Open Data",
+    "url": "https://data.worldbank.org/",
+    "content": "Free global development indicators by country, profile & theme",
+    "license": "CC BY 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 439,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Economics / Dev",
+    "name": "World Bank DataBank",
+    "url": "https://databank.worldbank.org/",
+    "content": "Time-series query tool for WDI, GEM, Education, Gender & Health data",
+    "license": "Open Data / Free Access",
+    "mirrorable": true
+  },
+  {
+    "id": 440,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Economics / Dev",
+    "name": "World Bank Microdata Library",
+    "url": "https://microdata.worldbank.org/home",
+    "content": "Survey microdata catalog (HFPS, Global Findex, LSMS, IPUMS) with API",
+    "license": "Free Access / Variable Dataset Terms",
+    "mirrorable": false
+  },
+  {
+    "id": 441,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Research Repository",
+    "name": "World Bank Open Knowledge Repository (OKR)",
+    "url": "https://openknowledge.worldbank.org/",
+    "content": "Official open-access DSpace repository (41,000+ publications, OAI-PMH)",
+    "license": "Open Access (CC BY 3.0 IGO typical)",
+    "mirrorable": true
+  },
+  {
+    "id": 442,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Macroeconomics",
+    "name": "IMF Data Home",
+    "url": "https://data.imf.org/",
+    "content": "Authoritative macro data: WEO, Fiscal Monitor, CPI, FX reserves & AI Economy Hub",
+    "license": "Free Official Access (check IMF terms)",
+    "mirrorable": false
+  },
+  {
+    "id": 443,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Macroeconomics",
+    "name": "IMF eLibrary",
+    "url": "https://www.elibrary.imf.org/",
+    "content": "IMF digital publications, working papers, and statistical books",
+    "license": "Free Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 444,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Macroeconomics",
+    "name": "IMF World Economic Outlook (WEO)",
+    "url": "https://www.imf.org/en/publications/weo",
+    "content": "Flagship global growth, inflation & fiscal outlook reports (incl. Oct 2026)",
+    "license": "Free Official Download / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 445,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Economics / Policy",
+    "name": "OECD Data Hub",
+    "url": "https://www.oecd.org/en/data.html",
+    "content": "Headline indicators, ODA flows, GDP/unemployment & tax/policy dashboards",
+    "license": "Free Official Access (check OECD terms)",
+    "mirrorable": false
+  },
+  {
+    "id": 446,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Economics / Policy",
+    "name": "OECD Data Explorer",
+    "url": "https://data-explorer.oecd.org/",
+    "content": "Interactive SDMX data portal across economy, health, education, tax & climate",
+    "license": "Free Official Access (check OECD terms)",
+    "mirrorable": false
+  },
+  {
+    "id": 447,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Global Health",
+    "name": "WHO Global Health Observatory (GHO)",
+    "url": "https://www.who.int/data/gho",
+    "content": "Health statistics gateway for 194 Member States with 1,000+ indicators",
+    "license": "Free Official Open Data (WHO CC BY-NC-SA)",
+    "mirrorable": true
+  },
+  {
+    "id": 448,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Global Health",
+    "name": "WHO GHO OData API",
+    "url": "https://www.who.int/data/gho/info/gho-odata-api",
+    "content": "Programmatic OData API for querying WHO health indicators & dimensions",
+    "license": "Free Official API",
+    "mirrorable": true
+  },
+  {
+    "id": 449,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Global Health",
+    "name": "WHO World Health Statistics Reports",
+    "url": "https://www.who.int/data/gho/publications/world-health-statistics",
+    "content": "Annual flagship PDF/Excel health-SDG reports (2011–2026 editions)",
+    "license": "Free Official Download",
+    "mirrorable": true
+  },
+  {
+    "id": 450,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Global Health",
+    "name": "WHO IRIS Repository",
+    "url": "https://iris.who.int/about",
+    "content": "Institutional Repository for Information Sharing with free WHO technical docs",
+    "license": "Free Official Open Access",
+    "mirrorable": true
+  },
+  {
+    "id": 451,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Multilateral Stats",
+    "name": "UN System Data Commons (UN Data)",
+    "url": "https://data.un.org/",
+    "content": "Integrated authoritative SDG and UN-system statistics repository",
+    "license": "Free Official Open Data",
+    "mirrorable": true
+  },
+  {
+    "id": 452,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Multilateral Stats",
+    "name": "UN SDG Indicators Database",
+    "url": "https://unstats.un.org/sdgs/dataportal/database",
+    "content": "Official 713+ SDG data series with Data Extraction API & SDMX metadata",
+    "license": "Free Official Open Data",
+    "mirrorable": true
+  },
+  {
+    "id": 453,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Education / Science",
+    "name": "UNESCO Institute for Statistics (UIS)",
+    "url": "https://www.uis.unesco.org/en",
+    "content": "Official global statistics on education, literacy, STI & culture",
+    "license": "Free Official Open Data",
+    "mirrorable": true
+  },
+  {
+    "id": 454,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Education / Science",
+    "name": "UIS Data Browser",
+    "url": "https://databrowser.uis.unesco.org/",
+    "content": "Interactive explorer for 9.7M+ education data points & SDG 4 indicators (CSV/JSON)",
+    "license": "Free Official Open Data",
+    "mirrorable": true
+  },
+  {
+    "id": 455,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Labor / Economics",
+    "name": "ILOSTAT",
+    "url": "https://ilostat.ilo.org/",
+    "content": "ILO's leading global reference for international labor statistics & databases",
+    "license": "Free Official Open Data",
+    "mirrorable": true
+  },
+  {
+    "id": 456,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Trade / Economics",
+    "name": "WTO Stats Portal",
+    "url": "https://stats.wto.org/",
+    "content": "Official merchandise trade, services trade & tariff time-series database with API",
+    "license": "Free Official Open Data",
+    "mirrorable": true
+  },
+  {
+    "id": 457,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Open Synthesis",
+    "name": "Our World in Data",
+    "url": "https://ourworldindata.org/",
+    "content": "Oxford-affiliated research & 14,000+ interactive charts on poverty, health, energy & climate",
+    "license": "CC BY (OWID content/charts)",
+    "mirrorable": true
+  },
+  {
+    "id": 458,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Open Synthesis",
+    "name": "Our World in Data Explorers",
+    "url": "https://ourworldindata.org/explorers",
+    "content": "Multi-indicator data explorers (air pollution, conflict, democracy, global health)",
+    "license": "CC BY (OWID content)",
+    "mirrorable": true
+  },
+  {
+    "id": 459,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Open Synthesis",
+    "name": "Gapminder Data Downloads",
+    "url": "https://www.gapminder.org/data/",
+    "content": "Free CSV/XLSX downloads + GitHub bulk repos (Systema Globalis, WDI mirror)",
+    "license": "Open License (free to copy/redistribute)",
+    "mirrorable": true
+  },
+  {
+    "id": 460,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Open Synthesis",
+    "name": "Gapminder Tools Interactive",
+    "url": "https://www.gapminder.org/tools/",
+    "content": "Free bubble charts, ranks, maps & offline desktop visualization tools",
+    "license": "Open License",
+    "mirrorable": true
+  },
+  {
+    "id": 461,
+    "section": "Global: Civil Service & Policy Data",
+    "tier": "Security / Defense",
+    "name": "SIPRI Databases Hub",
+    "url": "https://www.sipri.org/databases",
+    "content": "Arms industry, arms transfers, military expenditure, peace operations & embargoes",
+    "license": "Non-commercial open use",
+    "mirrorable": false
+  },
+  {
+    "id": 462,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Web Dev & Full-Stack",
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/",
+    "content": "Free project-based coding curriculum & verifiable certifications (Web, Python, DB, InfoSec, ML)",
+    "license": "BSD 3-Clause (codebase); free public access",
+    "mirrorable": true
+  },
+  {
+    "id": 463,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Web Dev & Full-Stack",
+    "name": "The Odin Project",
+    "url": "https://www.theodinproject.com/",
+    "content": "Open-source full-stack web dev curriculum (HTML/CSS, JS, Node, Ruby on Rails, DBs)",
+    "license": "CC BY-NC-SA",
+    "mirrorable": true
+  },
+  {
+    "id": 464,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Web Dev & Full-Stack",
+    "name": "The Odin Project Curriculum (GitHub)",
+    "url": "https://github.com/theodinproject/curriculum",
+    "content": "Markdown lesson source files for The Odin Project full-stack tracks",
+    "license": "CC BY-NC-SA",
+    "mirrorable": true
+  },
+  {
+    "id": 465,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Web Dev & Full-Stack",
+    "name": "Full Stack Open (Univ. of Helsinki)",
+    "url": "https://www.helsinki.fi/en/admissions-and-education/open-university/multidisciplinary-themed-modules/full-stack",
+    "content": "Free MOOC covering React, Node.js, REST, GraphQL, React Native, Containers & CI",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 466,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Core CS Foundations",
+    "name": "Teach Yourself Computer Science",
+    "url": "https://teachyourselfcs.com/",
+    "content": "Curated self-study guide for 9 core CS subjects (Architecture, Algorithms, OS, DBs, Distributed)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 467,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Core CS Foundations",
+    "name": "MIT Missing Semester",
+    "url": "https://missing.csail.mit.edu/license/",
+    "content": "MIT course covering shell, Vim, Git, debugging, profiling, security & CS tooling",
+    "license": "CC BY-NC-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 468,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Core CS Foundations",
+    "name": "Harvard CS50x (OCW License)",
+    "url": "https://cs50.harvard.edu/x/license/",
+    "content": "Harvard's flagship intro CS course (C, Python, SQL, HTML/CSS/JS, Flask) OCW",
+    "license": "CC BY-NC-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 469,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Core CS Foundations",
+    "name": "roadmap.sh (About & Terms)",
+    "url": "https://roadmap.sh/about",
+    "content": "Community-driven interactive developer roadmaps (Frontend, Backend, DevOps, AI, CS, DSA)",
+    "license": "Custom / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 470,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Developer Reference",
+    "name": "MDN Web Docs (Licensing)",
+    "url": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "content": "Canonical web platform reference (HTML, CSS, JS, Web APIs, HTTP)",
+    "license": "CC BY-SA 2.5+",
+    "mirrorable": true
+  },
+  {
+    "id": 471,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Developer Reference",
+    "name": "DevDocs",
+    "url": "https://devdocs.io/",
+    "content": "Fast, offline-capable unified API documentation browser covering 100+ languages/frameworks",
+    "license": "MPL 2.0 (app code)",
+    "mirrorable": true
+  },
+  {
+    "id": 472,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Developer Reference",
+    "name": "DevDocs Web APIs",
+    "url": "https://devdocs.io/dom/",
+    "content": "Unified searchable DOM & Web APIs documentation set inside DevDocs",
+    "license": "Upstream MDN / CC BY-SA",
+    "mirrorable": true
+  },
+  {
+    "id": 473,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Developer Reference",
+    "name": "DevDocs (GitHub)",
+    "url": "https://github.com/freecodecamp/devdocs",
+    "content": "Open-source DevDocs web app and documentation scraper operated by freeCodeCamp",
+    "license": "MPL 2.0",
+    "mirrorable": true
+  },
+  {
+    "id": 474,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Competitive Programming",
+    "name": "CP-Algorithms",
+    "url": "https://cp-algorithms.com/",
+    "content": "Definitive reference for competitive programming algorithms & data structures (1,200+ articles)",
+    "license": "CC BY-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 475,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Competitive Programming",
+    "name": "USACO Guide",
+    "url": "https://usaco.guide/",
+    "content": "Free structured roadmap from Bronze to Platinum for USACO & algorithmic CP",
+    "license": "Custom Non-Commercial / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 476,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Programming Practice",
+    "name": "Exercism",
+    "url": "https://exercism.org/",
+    "content": "100% free coding practice & volunteer mentorship across 89 programming languages (9,449+ exercises)",
+    "license": "Free Non-Profit / Platform Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 477,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Programming Practice",
+    "name": "Exercism (GitHub Org)",
+    "url": "https://github.com/exercism",
+    "content": "Open-source language tracks, CLI, problem specs & test runners behind Exercism",
+    "license": "Mixed MIT / AGPL-3.0 per repo",
+    "mirrorable": true
+  },
+  {
+    "id": 478,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn",
+    "content": "Free hands-on micro-courses & certificates (Python, ML, Pandas, NLP, AI Agents)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 479,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Kaggle Datasets",
+    "url": "https://www.kaggle.com/datasets",
+    "content": "Open repository of hundreds of thousands of community datasets for ML & EDA",
+    "license": "Per-dataset license (CC0, CC BY, Apache)",
+    "mirrorable": false
+  },
+  {
+    "id": 480,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Hugging Face Docs",
+    "url": "https://huggingface.co/docs",
+    "content": "Central documentation for Transformers, Diffusers, Datasets, PEFT, TRL & smolagents",
+    "license": "Apache 2.0 / Open-Source Docs",
+    "mirrorable": true
+  },
+  {
+    "id": 481,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Hugging Face Learn",
+    "url": "https://huggingface.co/learn",
+    "content": "Free open courses: LLM Course, Agents Course, Deep RL, Audio, Diffusion & Robotics",
+    "license": "Free Public Access / Open Courseware",
+    "mirrorable": false
+  },
+  {
+    "id": 482,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML Dataset",
+    "name": "Hugging Face Dataset: open-r1/codeforces",
+    "url": "https://huggingface.co/datasets/open-r1/codeforces",
+    "content": "10k+ Codeforces problems (8,760 verifiable) with generated tests for code-eval research",
+    "license": "ODC-By 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 483,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Fast.ai: Practical Deep Learning",
+    "url": "https://course.fast.ai/",
+    "content": "Free top-down deep learning course (CV, NLP, tabular) using PyTorch & fastai",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 484,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Dive into Deep Learning (d2l.ai)",
+    "url": "https://d2l.ai/",
+    "content": "Interactive deep learning textbook (PyTorch, JAX, TF) adopted by 500+ universities",
+    "license": "CC BY-SA 4.0 (text) / MIT (code)",
+    "mirrorable": true
+  },
+  {
+    "id": 485,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Dive into Deep Learning (GitHub)",
+    "url": "https://github.com/d2l-ai/d2l-en",
+    "content": "Full source repo for d2l.ai interactive book chapters, math appendices & notebooks",
+    "license": "CC BY-SA 4.0 (text) / MIT (code)",
+    "mirrorable": true
+  },
+  {
+    "id": 486,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Stanford CS229: Machine Learning",
+    "url": "https://cs229.stanford.edu/",
+    "content": "Stanford's foundational graduate ML course portal (syllabus & prior offerings 2020–2026)",
+    "license": "Free Academic Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 487,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Stanford CS231n Course Notes",
+    "url": "https://cs231n.github.io/",
+    "content": "Open lecture notes & assignments for Deep Learning for Computer Vision",
+    "license": "Free Academic Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 488,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Stanford CS224N: NLP with Deep Learning",
+    "url": "https://web.stanford.edu/class/cs224n/",
+    "content": "Open course site with lecture video archives, student reports & LLM/RAG reading lists",
+    "license": "Free Academic Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 489,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Google ML Crash Course",
+    "url": "https://developers.google.com/machine-learning/crash-course",
+    "content": "Interactive free ML course covering neural nets, embeddings, LLMs & AutoML",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 490,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "AI/ML & Data Science",
+    "name": "Deep Learning Book (Goodfellow et al.)",
+    "url": "https://www.deeplearningbook.org/",
+    "content": "Canonical MIT Press deep learning textbook free to read online in HTML",
+    "license": "Free Online Read / All Rights Reserved",
+    "mirrorable": false
+  },
+  {
+    "id": 491,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Official Languages",
+    "name": "Official Python Documentation",
+    "url": "https://docs.python.org/",
+    "content": "Authoritative Python 3.x language reference, tutorial, stdlib docs & offline bundles",
+    "license": "PSF License v2",
+    "mirrorable": true
+  },
+  {
+    "id": 492,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Official Languages",
+    "name": "Python.org Documentation Hub",
+    "url": "https://www.python.org/doc/",
+    "content": "Portal linking Beginner's Guide, PEPs, FAQs, Packaging Guide & version archives",
+    "license": "PSF License v2",
+    "mirrorable": true
+  },
+  {
+    "id": 493,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Official Languages",
+    "name": "The Rust Programming Language Book",
+    "url": "https://doc.rust-lang.org/book/",
+    "content": "Official 'TRPL' Rust book available online and offline",
+    "license": "MIT OR Apache 2.0",
+    "mirrorable": true
+  },
+  {
+    "id": 494,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Compilers / Books",
+    "name": "Crafting Interpreters (Robert Nystrom)",
+    "url": "https://craftinginterpreters.com/introduction.html",
+    "content": "Free complete online book on building a tree-walk interpreter (Java) and bytecode VM (C)",
+    "license": "Free Online Read / Copyrighted",
+    "mirrorable": false
+  },
+  {
+    "id": 495,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Systems & Linux",
+    "name": "Linux Journey (via LabEx)",
+    "url": "https://labex.io/linuxjourney",
+    "content": "Free interactive Linux curriculum (CLI, Filesystem, Kernel, Networking, Docker, Git)",
+    "license": "Free Public Access / Platform Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 496,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Systems & Linux",
+    "name": "The Linux Documentation Project (TLDP)",
+    "url": "https://tldp.org/",
+    "content": "Classic archive of Linux HOWTOs, in-depth Guides, FAQs & man pages",
+    "license": "Mixed OSS docs licenses",
+    "mirrorable": true
+  },
+  {
+    "id": 497,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Version Control",
+    "name": "Pro Git Book (2nd Edition)",
+    "url": "https://git-scm.com/book/en/v2",
+    "content": "Official comprehensive Git book (branching, distributed workflows, Git internals)",
+    "license": "CC BY-NC-SA 3.0",
+    "mirrorable": true
+  },
+  {
+    "id": 498,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Version Control",
+    "name": "Pro Git 3rd Edition (History / WIP)",
+    "url": "https://progit3.com/history/",
+    "content": "Ongoing open revision for Git 3.0 defaults (main branch, SHA-256, reftable)",
+    "license": "CC BY-NC-SA 3.0",
+    "mirrorable": true
+  },
+  {
+    "id": 499,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Databases",
+    "name": "PostgreSQL Documentation",
+    "url": "https://www.postgresql.org/docs/current/intro-whatis.html",
+    "content": "Official reference manual for PostgreSQL ORDBMS (SQL, indexing, MVCC, admin)",
+    "license": "PostgreSQL License (permissive)",
+    "mirrorable": true
+  },
+  {
+    "id": 500,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Cloud Native",
+    "name": "Kubernetes Documentation",
+    "url": "https://kubernetes.io/docs/reference/",
+    "content": "Official Kubernetes reference, API docs & cloud-native orchestration guides",
+    "license": "CC BY 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 501,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Cybersecurity",
+    "name": "OverTheWire Wargames",
+    "url": "https://overthewire.org/",
+    "content": "Free SSH-based security wargames (Bandit, Natas, Krypton, Leviathan, Narnia)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 502,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Cybersecurity",
+    "name": "TryHackMe",
+    "url": "https://tryhackme.com/",
+    "content": "Freemium browser-based hands-on cybersecurity training labs and learning paths",
+    "license": "Freemium / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 503,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Cybersecurity",
+    "name": "PortSwigger Web Security Academy",
+    "url": "https://portswigger.net/web-security",
+    "content": "100% free interactive web security labs (SQLi, XSS, API testing, LLM attacks)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 504,
+    "section": "Global: CS, AI/ML & Tech Curricula",
+    "tier": "Cybersecurity",
+    "name": "picoCTF (CTFtime Profile)",
+    "url": "https://ctftime.org/ctf/194/",
+    "content": "Directory record for Carnegie Mellon's beginner-friendly year-round CTF gym",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 505,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Math Olympiads",
+    "name": "IMO Official Problems Archive",
+    "url": "https://www.imo-official.org/problems/",
+    "content": "Official International Mathematical Olympiad papers (1959–2026) in multiple languages",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 506,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Math Olympiads",
+    "name": "IMO Past Papers & Outlines (2016–2026)",
+    "url": "https://gonit.app/imo-past-papers/",
+    "content": "Structured topic breakdown (A/C/G/N) and solution-outline PDFs for recent IMO papers",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 507,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Math Olympiads",
+    "name": "EGMO (European Girls' Math Olympiad)",
+    "url": "https://www.egmo.org/",
+    "content": "Official portal for European Girls' Mathematical Olympiad editions (2012–2028)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 508,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Physics Olympiads",
+    "name": "IPhO Official Secretariat",
+    "url": "https://www.ipho-new.org/",
+    "content": "Official International Physics Olympiad secretariat portal, statutes & syllabus",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 509,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Physics Olympiads",
+    "name": "IPhO Official Documentation",
+    "url": "https://www.ipho-new.org/documentations/",
+    "content": "Official IPhO history, statistics & past problem/solution documentation index",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 510,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Physics Olympiads",
+    "name": "IPhO Unofficial Archive",
+    "url": "https://ipho-unofficial.org/",
+    "content": "Open-source database of past IPhO editions, country records & problems",
+    "license": "Open-Source Site / Problem Rights Organizers",
+    "mirrorable": false
+  },
+  {
+    "id": 511,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Physics Olympiads",
+    "name": "IPhO Problems Archive (Olimpicos)",
+    "url": "https://olimpicos.net/ipho/",
+    "content": "PDF collection of past IPhO problems and solutions from 1967 to 2026",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 512,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Chemistry Olympiads",
+    "name": "IChO Official Competition Problems",
+    "url": "https://icho.sk/competition-problems/",
+    "content": "Official compiled IChO volumes 1–5 covering 1st–55th IChO (1968–2023)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 513,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Biology Olympiads",
+    "name": "IBO Official Papers Archive",
+    "url": "https://www.ibo-info.org/en/info/papers.html",
+    "content": "Official archive of IBO theoretical & practical exam PDFs and answer keys",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 514,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Astronomy Olympiads",
+    "name": "IOAA Problems & Solutions (Olimpicos)",
+    "url": "https://olimpicos.net/ioaa/",
+    "content": "Curated archive of IOAA theory, data analysis & observation tasks (2007+)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 515,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Informatics Olympiads",
+    "name": "IOI Official Portal",
+    "url": "https://ioinformatics.org/",
+    "content": "Official International Olympiad in Informatics regulations, editions (1989–2030) & journal",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 516,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Informatics Olympiads",
+    "name": "IOI Previous Contest Tasks",
+    "url": "https://ioi.te.lv/contest/prev.shtml",
+    "content": "Official historical index of past IOI competition tasks (1989–2024)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 517,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Informatics Olympiads",
+    "name": "oj.uz IOI Problem Archive",
+    "url": "https://oj.uz/problems/source/ioi",
+    "content": "Interactive online judge hosting official past IOI tasks for live submission",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 518,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Collegiate Contests",
+    "name": "ICPC Official Portal",
+    "url": "https://icpc.global/",
+    "content": "International Collegiate Programming Contest global portal (regionals & World Finals)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 519,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Collegiate Contests",
+    "name": "ICPC World Finals 2025 Solutions PDF",
+    "url": "https://icpc.global/worldfinals/problems/2025-ICPC-World-Finals/2025-ICPC-Solutions.pdf",
+    "content": "Official solution sketches PDF for the ICPC World Finals 2025 problemset",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 520,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Computing Olympiad",
+    "name": "USACO Official Site",
+    "url": "https://usaco.org/",
+    "content": "USA Computing Olympiad official contest platform (Bronze–Platinum) & past archive",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 521,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Algorithmic Contests",
+    "name": "AtCoder Official Contests Info",
+    "url": "https://info.atcoder.jp/more/contents/official-contests",
+    "content": "Official guide to AtCoder's global algorithm & heuristic contest formats",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 522,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Math & Algorithms",
+    "name": "Project Euler",
+    "url": "https://projecteuler.net/",
+    "content": "1,000+ computational math & programming problems requiring mathematical insight",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 523,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Collegiate Math",
+    "name": "The Putnam Archive (Kiran Kedlaya)",
+    "url": "https://kskedlaya.org/putnam-archive/",
+    "content": "Definitive archive of past William Lowell Putnam Mathematical Competition exams & solutions",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 524,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Math & Computing",
+    "name": "Waterloo CEMC Past Contests",
+    "url": "https://cemc.uwaterloo.ca/resources/past-contests",
+    "content": "Past math & computing contests & PDF solutions (Gauss, Pascal, Cayley, Fermat, Euclid, CCC)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 525,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Math Contests",
+    "name": "UKMT Competition Papers",
+    "url": "https://ukmt.org.uk/competition-papers",
+    "content": "Free downloadable UK Mathematics Trust past papers, solutions & investigations",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 526,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Competitive Programming",
+    "name": "CSES Problem Set",
+    "url": "https://cses.fi/problemset/",
+    "content": "Curated benchmark set of core competitive programming tasks (DP, Graphs, Trees, Math)",
+    "license": "Free Public Access / Link Only",
+    "mirrorable": false
+  },
+  {
+    "id": 527,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Competitive Programming",
+    "name": "Competitive Programmer's Handbook (GitHub)",
+    "url": "https://github.com/pllk/cphb/",
+    "content": "Source repo for Antti Laaksonen's classic CP textbook paired with CSES",
+    "license": "CC BY-NC-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 528,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Math Reference",
+    "name": "OEIS Classic Sequences",
+    "url": "https://oeis.org/classic.html",
+    "content": "On-Line Encyclopedia of Integer Sequences for math/CS olympiads & combinatorics",
+    "license": "CC BY-SA (for OEIS entries)",
+    "mirrorable": true
+  },
+  {
+    "id": 529,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Open-Source Judge",
+    "name": "DMOJ Online Judge (GitHub)",
+    "url": "https://github.com/DMOJ/online-judge",
+    "content": "Modern open-source online judge platform supporting ICPC/IOI/AtCoder & 60+ languages",
+    "license": "AGPL-3.0",
+    "mirrorable": true
+  },
+  {
+    "id": 530,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Mega GitHub Library",
+    "name": "EbookFoundation/free-programming-books",
+    "url": "https://github.com/ebookfoundation/free-programming-books",
+    "content": "Massive multilingual index of free programming books, courses, podcasts & problem sets (405k+ stars)",
+    "license": "CC BY 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 531,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Self-Taught Degree",
+    "name": "ossu/computer-science",
+    "url": "https://github.com/ossu/computer-science",
+    "content": "Complete self-taught undergraduate CS curriculum using free online university courses (214k+ stars)",
+    "license": "MIT License",
+    "mirrorable": true
+  },
+  {
+    "id": 532,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Self-Taught Degree",
+    "name": "ossu/math",
+    "url": "https://github.com/ossu/math",
+    "content": "Self-taught undergraduate mathematics curriculum aligned with CUPM guidelines",
+    "license": "MIT / CC BY-NC-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 533,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Self-Taught Degree",
+    "name": "ossu/data-science",
+    "url": "https://github.com/ossu/data-science",
+    "content": "Self-taught undergraduate data science curriculum (Python, R, SQL, Stats, ML)",
+    "license": "Custom LICENSE.md (check before mirroring)",
+    "mirrorable": false
+  },
+  {
+    "id": 534,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Interview & Systems",
+    "name": "jwasham/coding-interview-university",
+    "url": "https://github.com/jwasham/coding-interview-university",
+    "content": "Multi-month CS study plan for SWE interviews (DSA, OS, Networking, System Design; 366k+ stars)",
+    "license": "CC BY-SA 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 535,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Interview & Systems",
+    "name": "donnemartin/system-design-primer",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "content": "Comprehensive guide to large-scale distributed system design, Anki decks & worked problems",
+    "license": "CC BY 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 536,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Interview & Systems",
+    "name": "yangshun/tech-interview-handbook",
+    "url": "https://github.com/yangshun/tech-interview-handbook",
+    "content": "Condensed coding interview prep from Blind 75 / Grind 75 author (144k+ stars)",
+    "license": "MIT License",
+    "mirrorable": true
+  },
+  {
+    "id": 537,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Developer Roadmaps",
+    "name": "nilbuild/developer-roadmap",
+    "url": "https://github.com/nilbuild/developer-roadmap",
+    "content": "Official repo for roadmap.sh (formerly kamranahmedse/developer-roadmap; 375k+ stars)",
+    "license": "Custom Restrictive (link/fork only)",
+    "mirrorable": false
+  },
+  {
+    "id": 538,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Public APIs",
+    "name": "public-apis/public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "content": "Collective index of free public APIs for software & web development projects (508k+ stars)",
+    "license": "MIT License",
+    "mirrorable": true
+  },
+  {
+    "id": 539,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Meta-Directory",
+    "name": "sindresorhus/awesome",
+    "url": "https://github.com/sindresorhus/awesome",
+    "content": "Meta-index of 'awesome' curated lists covering virtually all CS, engineering & tech topics",
+    "license": "CC0 1.0 Public Domain",
+    "mirrorable": true
+  },
+  {
+    "id": 540,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Python Ecosystem",
+    "name": "vinta/awesome-python",
+    "url": "https://github.com/vinta/awesome-python",
+    "content": "Definitive curated list of Python frameworks, libraries, ML/data tools & web resources",
+    "license": "CC BY 4.0",
+    "mirrorable": true
+  },
+  {
+    "id": 541,
+    "section": "Global: Olympiads & Open GitHub Repos",
+    "tier": "Open Datasets",
+    "name": "awesomedata/awesome-public-datasets",
+    "url": "https://github.com/awesomedata/awesome-public-datasets",
+    "content": "Topic-centric directory of high-quality open public datasets across science, econ & ML (81k+ stars)",
+    "license": "MIT License",
+    "mirrorable": true
   }
 ]

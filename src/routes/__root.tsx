@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "291 live-verified official and open-source portals for UPSC, SSC, Railways, banking, state PSCs, and entrance exams. Search, filter, and save links. December 2026.",
+          "541 live-verified official and open portals for Indian competitive exams and global open textbooks, courses, research, and olympiads.",
       },
       { name: "theme-color", content: "#2a3278" },
     ],
