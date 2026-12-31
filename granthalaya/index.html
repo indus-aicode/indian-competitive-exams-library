@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital Gurukul Granthalaya</title>
+  <meta name="description" content="A calm index of 541 verified portals for Indian competitive exams and global open learning. Search, save, and open the official source. Nothing is re-hosted." />
+  <meta name="theme-color" content="#FAF6EE" />
+  <meta property="og:title" content="Digital Gurukul Granthalaya" />
+  <meta property="og:description" content="विद्या ददाति विनयम् — open knowledge from UPSC to global research." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23FAF6EE' width='32' height='32'/%3E%3Cpath d='M16 5c2 4 2 6 0 8-2-2-2-4 0-8zm0 8c3 1 6 3 6 7 0 4-3 7-6 7s-6-3-6-7c0-4 3-6 6-7z' fill='none' stroke='%23C2591A' stroke-width='1.4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@500;600;700&family=Noto+Sans+Devanagari:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    try {
+      if (localStorage.getItem("gurukul-theme") === "sandhya") {
+        document.documentElement.dataset.theme = "sandhya";
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", "#141210");
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to the index</a>
+  <header class="mast">
+    <div class="mast-bar">
+      <div class="brand">
+        <svg class="emblem" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="26" r="5.5" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M24 8c2.2 4.2 2.2 6.4 0 8.2C21.8 14.4 21.8 12.2 24 8z" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M12 20c4 1.2 6.2 3.2 7.2 6.4-3.4-.2-6-1.6-7.2-6.4zM36 20c-4 1.2-6.2 3.2-7.2 6.4 3.4-.2 6-1.6 7.2-6.4z" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M10 30c3.6 2.4 6.6 2.8 9.2 1.6-2.2 2.6-5.2 3.6-9.2 1.6zM38 30c-3.6 2.4-6.6 2.8-9.2 1.6 2.2 2.6 5.2 3.6 9.2 1.6z" fill="none" stroke="currentColor" stroke-width="1.2" />
+          <path d="M24 31.5v8" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+        <div>
+          <p class="eyebrow">Granthalaya</p>
+          <h1>Digital Gurukul Granthalaya</h1>
+        </div>
+      </div>
+      <div class="utilities">
+        <button type="button" id="focus" class="text-btn" aria-pressed="false">Focus</button>
+        <button type="button" id="theme" class="text-btn">Sandhya</button>
+        <button type="button" id="open-desk" class="text-btn" aria-haspopup="dialog">
+          Desk <span id="desk-count">0</span>
+        </button>
+      </div>
+    </div>
+    <p class="subtitle intro">
+      <span class="sanskrit" lang="sa">विद्या ददाति विनयम्</span>
+      — Open Knowledge from UPSC to Global Research
+    </p>
+    <p class="lede intro">A quiet index of official and open portals. Indian exams from UPSC to Group D, plus global textbooks, courses, research, and olympiads. Nothing is re-hosted.</p>
+    <button type="button" class="license-banner intro" id="open-license">Licensing & 2026 domain shifts</button>
+    <div class="rule" aria-hidden="true"></div>
+  </header>
+
+  <div class="adhyaya">
+    <div class="realms" role="group" aria-label="Realm">
+      <button type="button" data-realm="all" aria-pressed="true">All <span id="count-all">—</span></button>
+      <button type="button" data-realm="india" aria-pressed="false">Bharatiya Pariksha <span id="count-india">—</span></button>
+      <button type="button" data-realm="global" aria-pressed="false">Vishwa Vidya <span class="hint">Global</span> <span id="count-global">—</span></button>
+    </div>
+
+    <label class="search">
+      <span class="sr">Search the granthalaya</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 16.5L20 20.5" stroke="currentColor" stroke-width="1.6"/></svg>
+      <input id="q" type="search" placeholder="Search by exam (UPSC, RRB Group D, GATE, IELTS), textbook, or portal..." autocomplete="off" />
+    </label>
+
+    <div id="chips" class="chips" role="group" aria-label="Exam paths">
+      <button type="button" class="chip" data-exam="upsc" aria-pressed="false">UPSC</button>
+      <button type="button" class="chip" data-exam="ssc" aria-pressed="false">SSC</button>
+      <button type="button" class="chip" data-exam="rail" aria-pressed="false">Railways / Group D</button>
+      <button type="button" class="chip" data-exam="psc" aria-pressed="false">State PSC</button>
+      <button type="button" class="chip" data-exam="bank" aria-pressed="false">Banking & Defence</button>
+      <button type="button" class="chip" data-exam="ncert" aria-pressed="false">NCERT & SCERT</button>
+      <button type="button" class="chip" data-exam="gate" aria-pressed="false">GATE / NEET / JEE</button>
+      <button type="button" class="chip" data-exam="global" aria-pressed="false">Global Exams</button>
+      <button type="button" class="chip" data-exam="cs" aria-pressed="false">CS & AI</button>
+      <button type="button" class="chip" data-exam="olymp" aria-pressed="false">Olympiads & GitHub</button>
+    </div>
+    <button type="button" id="more-exams" class="more-exams" aria-expanded="false">+ More Exams</button>
+
+    <div class="controls">
+      <label class="section-label">
+        <span class="sr">Section</span>
+        <select id="section"></select>
+      </label>
+      <div class="seg" role="group" aria-label="License">
+        <button type="button" data-lic="all" aria-pressed="true">All</button>
+        <button type="button" data-lic="mirror" aria-pressed="false">Safe to Mirror</button>
+        <button type="button" data-lic="official" aria-pressed="false">Link Only</button>
+      </div>
+      <div class="seg" role="group" aria-label="Layout">
+        <button type="button" id="view-cards" data-view="cards" aria-pressed="true">Cards</button>
+        <button type="button" id="view-list" data-view="list" aria-pressed="false">List</button>
+      </div>
+      <button type="button" id="clear" class="text-btn quiet">Clear</button>
+      <p id="count" class="count" aria-live="polite">Opening the granthalaya…</p>
+    </div>
+  </div>
+
+  <main id="results" class="results" tabindex="-1"></main>
+  <nav id="pager" class="pager" aria-label="Pages" hidden></nav>
+
+  <footer class="colophon">
+    <p>URLs are kept as verified. Mega-portals such as NCERT, NDLI, NPTEL, and arXiv hold more than one row can show.</p>
+    <button type="button" class="text-btn quiet" id="open-license-2">Licensing & 2026 domain shifts</button>
+  </footer>
+
+  <button type="button" id="to-top" class="to-top" hidden>Back to top</button>
+  <div id="toast" class="toast" role="status" hidden>Link copied</div>
+
+  <div id="backdrop" class="backdrop" hidden></div>
+  <aside id="desk" class="drawer" role="dialog" aria-modal="true" aria-labelledby="desk-title" hidden>
+    <div class="drawer-head">
+      <h2 id="desk-title">Shishya Desk</h2>
+      <button type="button" id="close-desk" class="text-btn">Close</button>
+    </div>
+    <p class="drawer-note">Saved on this browser. Export before you clear the site data.</p>
+    <div class="drawer-actions">
+      <button type="button" id="export-json">Export JSON</button>
+      <button type="button" id="export-text">Export text</button>
+    </div>
+    <div id="desk-list" class="drawer-body"></div>
+  </aside>
+
+  <dialog id="license" aria-labelledby="license-title">
+    <div class="dialog-head">
+      <h2 id="license-title">Licensing & 2026 domain shifts</h2>
+      <button type="button" id="close-license" class="text-btn">Close</button>
+    </div>
+    <div class="dialog-body">
+      <section>
+        <h3>Safe to mirror</h3>
+        <p>Copy only when the license says so: CC BY, CC BY-SA, CC BY-NC-SA, GODL, public domain, or a permissive code license. Keep the attribution and the non-commercial limit where it applies. NPTEL, Shodhganga, data.gov.in, and many GitHub datasets fall here.</p>
+      </section>
+      <section>
+        <h3>Official link only</h3>
+        <p>Do not re-host NCERT textbooks, NDLI (scraping is banned), Balbharati, NIMI manuals, or IGNOU units that are not marked with a Creative Commons tag. Open the official page instead.</p>
+      </section>
+      <section>
+        <h3>Domain shifts</h3>
+        <ul>
+          <li>SSC headquarters → ssc.gov.in</li>
+          <li>Railways → rrb.indianrailways.gov.in and rrbapply.gov.in</li>
+          <li>SBI → sbi.bank.in</li>
+          <li>Telangana → tgpsc.gov.in and tgprb.in</li>
+          <li>NTA → nta.gov.in and examprepkaro.nta.gov.in</li>
+        </ul>
+      </section>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
