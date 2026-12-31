@@ -1,0 +1,2912 @@
+[
+  {
+    "id": 1,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "School Textbooks (I–XII)",
+    "name": "NCERT Online Textbooks PDF Portal",
+    "url": "https://ncert.nic.in/textbook.php",
+    "content": "Full/chapter PDFs (Classes I–XII; Hindi, English, Urdu) — UPSC, State PSC, SSC, Railways, JEE, NEET, CUET",
+    "license": "NCERT Copyright; free personal use, link only (no re-hosting)",
+    "mirrorable": false
+  },
+  {
+    "id": 2,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "School Problem Sets",
+    "name": "NCERT Exemplar Problems (Class X Maths)",
+    "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classX/mathematics/jeep201.pdf",
+    "content": "Concept & solved problem bank PDF — JEE, NDA, SSC CGL/CHSL, RRB NTPC",
+    "license": "NCERT Copyright; free personal download",
+    "mirrorable": false
+  },
+  {
+    "id": 3,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "School Problem Sets",
+    "name": "NCERT Exemplar Problems (Class XI Maths)",
+    "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/mathematics/keep201.pdf",
+    "content": "Advanced solved problem bank PDF — JEE Main/Adv, NDA, CUET, GATE foundation",
+    "license": "NCERT Copyright; free personal download",
+    "mirrorable": false
+  },
+  {
+    "id": 4,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Copyright Policy",
+    "name": "NCERT Copyright Infringement Press Release (2024)",
+    "url": "https://ncert.nic.in/pdf/announcement/notices/Press_Release_Copyright_Infringement-NCERT.pdf",
+    "content": "Official NCERT legal notice on textbook republication & mirroring",
+    "license": "Public Government Notice",
+    "mirrorable": false
+  },
+  {
+    "id": 5,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "School E-Books",
+    "name": "ePathshala (NCERT)",
+    "url": "https://epathshala.ncert.gov.in/",
+    "content": "504 eTextbooks & 3,886 eResources (audio, video, epub, flipbooks) — UPSC to Group D",
+    "license": "Free public access (NCERT copyright; link only)",
+    "mirrorable": false
+  },
+  {
+    "id": 6,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "QR-Linked Content",
+    "name": "ePathshala QR-Indexed eResources",
+    "url": "https://epathshala.ncert.gov.in/topics.php",
+    "content": "Chapter-wise multimedia resources — CTET/TET, SSC, State PSC, School foundation",
+    "license": "Free public access",
+    "mirrorable": false
+  },
+  {
+    "id": 7,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "National Digital Infra",
+    "name": "DIKSHA (via PM e-Vidya Portal)",
+    "url": "https://pmevidya.education.gov.in/diksha.html",
+    "content": "18-language national portal (PDF, video, H5P, quizzes) — TET, State PSC, SSC, Railways",
+    "license": "Free public access (Sunbird OSS; item licenses vary)",
+    "mirrorable": false
+  },
+  {
+    "id": 8,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "National Digital Infra",
+    "name": "DIKSHA Official Android App",
+    "url": "https://play.google.com/store/apps/details?id=in.gov.diksha.app&hl=en_IN",
+    "content": "Offline textbook downloads, Ask DIKSHA, Read Aloud — K–12, TET, RRB Group D/NTPC",
+    "license": "Free official app",
+    "mirrorable": false
+  },
+  {
+    "id": 9,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "School OER Guide",
+    "name": "CIET-NCERT NROER & DIKSHA Guide PDF",
+    "url": "https://ciet.ncert.gov.in/storage/app/public/files/19/Webinar%20ppt/NROER%20and%20DIKSHA_15%20April_final.pdf",
+    "content": "Official slide deck on NROER (17,670 e-resources) & DIKSHA architecture",
+    "license": "Govt. documentation (NROER CC BY-SA; NCERT excluded)",
+    "mirrorable": true
+  },
+  {
+    "id": 10,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Federated Library",
+    "name": "National Digital Library of India (NDLI)",
+    "url": "https://www.ndl.gov.in/",
+    "content": "5.5L+ nationally licensed items, exam prep, UG/PG, manuscripts — UPSC, GATE, JEE, NEET, SSC",
+    "license": "Free registration; ToS bans scraping/mining (link only)",
+    "mirrorable": false
+  },
+  {
+    "id": 11,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Federated Library",
+    "name": "NDLI for SWAYAM Courses",
+    "url": "https://www.ndl.gov.in/ndl_sd",
+    "content": "Indexed SWAYAM course discovery — GATE, UGC NET, UPSC Optionals, SSC",
+    "license": "Free registration; source-level copyright",
+    "mirrorable": false
+  },
+  {
+    "id": 12,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Legal / Terms",
+    "name": "NDLI Terms & Conditions",
+    "url": "https://www.ndl.gov.in/terms",
+    "content": "Official IIT KGP / NDLI portal legal terms on data harvesting",
+    "license": "Govt./IIT KGP portal policy",
+    "mirrorable": false
+  },
+  {
+    "id": 13,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "National MOOCs",
+    "name": "SWAYAM Portal (MoE)",
+    "url": "https://swayam.gov.in/my-courses",
+    "content": "Free online MOOC courses & credit transfer — UGC NET, GATE, UPSC Optionals, Banking",
+    "license": "Free learning (source-level CC terms)",
+    "mirrorable": false
+  },
+  {
+    "id": 14,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "National MOOCs Exams",
+    "name": "NTA SWAYAM Exam Portal",
+    "url": "https://exams.nta.nic.in/swayam/",
+    "content": "Official SWAYAM exam notifications, admit cards & public notices",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 15,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Engineering & Science",
+    "name": "NPTEL Main Portal (IITs/IISc)",
+    "url": "https://nptel.ac.in/",
+    "content": "3,580+ courses, 16,317+ lecture hours, transcripts — GATE, ESE/IES, ISRO, BARC, SSC JE",
+    "license": "CC BY-NC-SA (free non-commercial mirror w/ attribution)",
+    "mirrorable": true
+  },
+  {
+    "id": 16,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Engineering & Science",
+    "name": "NPTEL Domain Certification",
+    "url": "https://nptel.ac.in/domains/discipline",
+    "content": "Domain-grouped IIT/IISc engineering & science tracks — GATE, PSU, Technical exams",
+    "license": "CC BY-NC-SA",
+    "mirrorable": true
+  },
+  {
+    "id": 17,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "GATE Dedicated",
+    "name": "NPTEL GATE Preparation Portal",
+    "url": "https://gate.nptel.ac.in/",
+    "content": "Topic-mapped NPTEL lectures, GATE PYQ video solutions & Sunday mocks — GATE, ESE, ISRO",
+    "license": "Free Open Educational Resource",
+    "mirrorable": false
+  },
+  {
+    "id": 18,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Educational DTH TV",
+    "name": "SWAYAM Prabha (40 Free 24x7 DTH Channels)",
+    "url": "https://www.swayamprabha.gov.in/program/current_he/1",
+    "content": "Free lecture schedules & archives (CH 01–40) — UPSC, UGC NET, GATE, JEE, NEET",
+    "license": "Free public broadcast/archive",
+    "mirrorable": false
+  },
+  {
+    "id": 19,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Free Govt Coaching",
+    "name": "SATHEE (IIT Kanpur / MoE)",
+    "url": "https://sathee.iitk.ac.in/",
+    "content": "Free coaching, mocks, NCERT notes & quizzes in 12 languages — JEE, NEET, SSC, CUET, RRB Group D",
+    "license": "Free public-access MoE/IIT Kanpur portal",
+    "mirrorable": false
+  },
+  {
+    "id": 20,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Free Govt Coaching",
+    "name": "SATHEE Exam Tracks & App Download",
+    "url": "https://sathee.iitk.ac.in/imp-for-exam/download-app/",
+    "content": "Dedicated tracks for JEE, NEET, SSC, Banking, CLAT, CUET, ICAR, RRB Group D, NDA",
+    "license": "Free public access",
+    "mirrorable": false
+  },
+  {
+    "id": 21,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Distance / ODL",
+    "name": "IGNOU eGyanKosh",
+    "url": "https://egyankosh.ac.in/",
+    "content": "National digital repository of IGNOU SLMs & videos — UPSC CSE/Optionals, State PSC, UGC NET",
+    "license": "IGNOU Copyright (link only unless CC-tagged)",
+    "mirrorable": false
+  },
+  {
+    "id": 22,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Distance / ODL",
+    "name": "IGNOU Self Learning Material (SLM) Community",
+    "url": "https://egyankosh.ac.in/handle/123456789/1",
+    "content": "Structured BA/MA/BSc modules (Polity, History, Sociology, Pub Ad, Eco) — UPSC, State PSC",
+    "license": "IGNOU Copyright",
+    "mirrorable": false
+  },
+  {
+    "id": 23,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "OER Licensing Ref",
+    "name": "IGNOU eGyanKosh — Unit 7: Open Educational Resources",
+    "url": "https://egyankosh.ac.in/bitstream/123456789/46306/1/Unit-7.pdf",
+    "content": "Unit PDF explaining CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA — Digital Library Builders, UGC NET",
+    "license": "IGNOU SLM (educational reading)",
+    "mirrorable": false
+  },
+  {
+    "id": 24,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "OER Licensing Ref",
+    "name": "IGNOU eGyanKosh — Unit 5: New Media & Ethical Issues",
+    "url": "https://egyankosh.ac.in/bitstream/123456789/104371/1/Unit%205.pdf",
+    "content": "Unit PDF on digital rights & open vs. free content — Digital Library Builders, UGC NET",
+    "license": "IGNOU SLM (educational reading)",
+    "mirrorable": false
+  },
+  {
+    "id": 25,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Open Schooling",
+    "name": "NIOS Student Portal & Digital Library",
+    "url": "https://sdmis.nios.ac.in/",
+    "content": "Secondary, Sr. Secondary, Vocational & D.El.Ed courses — UPSC/SSC/RRB foundation, TET",
+    "license": "Free public access (Govt. autonomous org.)",
+    "mirrorable": false
+  },
+  {
+    "id": 26,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Open Schooling PDFs",
+    "name": "NIOS Study Material PDFs (Pune Regional Centre)",
+    "url": "https://rcpune.nios.ac.in/study-material-pdfs.html",
+    "content": "Free Class X/XII, Indian Knowledge Tradition & Vocational PDFs — UPSC, State PSC, SSC, RRB",
+    "license": "Free Open Educational Access",
+    "mirrorable": false
+  },
+  {
+    "id": 27,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Postgraduate OER",
+    "name": "e-PG Pathshala (UGC / INFLIBNET)",
+    "url": "https://epgp.inflibnet.ac.in/",
+    "content": "22,000+ PG e-text/video modules across 70 subjects; e-Adhyayan (700+ eBooks) — UGC NET, UPSC Optionals",
+    "license": "Free OER access (MoE/UGC/INFLIBNET)",
+    "mirrorable": false
+  },
+  {
+    "id": 28,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "UG/PG Media",
+    "name": "Consortium for Educational Communication (CEC)",
+    "url": "https://cec.nic.in/",
+    "content": "Vyas Channel, CEC MOOCs, OER & YouTube lectures — UGC NET, UPSC GS/Optionals, CUET PG",
+    "license": "Free public access (UGC inter-university centre)",
+    "mirrorable": false
+  },
+  {
+    "id": 29,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "UG/PG Media",
+    "name": "UGC — About CEC & 22 EMRCs",
+    "url": "https://www.ugc.gov.in/Aboutus/cec",
+    "content": "Directory of 22 Educational Multimedia Research Centres — Academic discovery",
+    "license": "Free public government info",
+    "mirrorable": false
+  },
+  {
+    "id": 30,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "FOSS / IT Training",
+    "name": "Spoken Tutorial (IIT Bombay)",
+    "url": "https://spoken-tutorial.org/",
+    "content": "Screencast tutorials for FOSS, CS/IT & office tools — SSC Computer Proficiency, Banking IT, GATE CS",
+    "license": "Free online learning (check per-tutorial CC license)",
+    "mirrorable": false
+  },
+  {
+    "id": 31,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Simulation Labs",
+    "name": "Virtual Labs (MoE / IIT Delhi)",
+    "url": "https://www.vlab.co.in/",
+    "content": "Remote simulation labs (CS, ECE, EE, Mech, Civil, Physics, Chem, Bio) — GATE, ESE, SSC JE, JEE",
+    "license": "Free public access (NMEICT/MoE)",
+    "mirrorable": false
+  },
+  {
+    "id": 32,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Ph.D. Theses",
+    "name": "Shodhganga 2.0 Beta (INFLIBNET)",
+    "url": "https://betasg.inflibnet.ac.in/",
+    "content": "6,00,000+ open-access Indian Ph.D. theses — UPSC Mains deep research, UGC NET, Ph.D.",
+    "license": "Open Access (CC BY-NC-SA 4.0 per INFLIBNET brochure)",
+    "mirrorable": true
+  },
+  {
+    "id": 33,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Licensing Ref",
+    "name": "Shodhganga Official Brochure (PDF)",
+    "url": "https://www.inflibnet.ac.in/downloads/brochure/shodhganga.pdf",
+    "content": "Official INFLIBNET brochure confirming CC BY-NC-SA 4.0 license",
+    "license": "Govt./INFLIBNET PDF",
+    "mirrorable": false
+  },
+  {
+    "id": 34,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Ph.D. Synopses",
+    "name": "Shodhgangotri Guide (CU Rajasthan)",
+    "url": "https://curaj.ac.in/library/shodhgangotri",
+    "content": "Guide to Shodhgangotri Ph.D. synopses repository — UGC NET, Research Aptitude",
+    "license": "Free public access info",
+    "mirrorable": false
+  },
+  {
+    "id": 35,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Ministry Portal",
+    "name": "Ministry of Education (GoI)",
+    "url": "https://www.education.gov.in/",
+    "content": "Umbrella portal for DSEL & DoHE digital education schemes — UPSC/State PSC policy",
+    "license": "Free government portal",
+    "mirrorable": false
+  },
+  {
+    "id": 36,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Literature Archive",
+    "name": "Sahitya Akademi E-Books",
+    "url": "https://sahitya-akademi.gov.in/publications/e-books.jsp",
+    "content": "Multilingual Indian literature e-books — UPSC/State PSC Literature Optionals, Art & Culture",
+    "license": "Public govt. academy portal (check title copyright)",
+    "mirrorable": false
+  },
+  {
+    "id": 37,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Literature Catalogue",
+    "name": "Sahitya Akademi Index of Publications",
+    "url": "https://sahitya-akademi.gov.in/publications/index_of_publication.jsp",
+    "content": "Catalogue of monographs, dictionaries & freedom struggle anthologies — UPSC History/Culture",
+    "license": "Public catalogue (mixed free/paid print)",
+    "mirrorable": false
+  },
+  {
+    "id": 38,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "National Books",
+    "name": "National Book Trust (NBT India)",
+    "url": "https://www.nbtindia.gov.in/",
+    "content": "Rashtriya e-Pustakalaya notices & national reading catalogues — UPSC Essay, Culture, History",
+    "license": "Free portal; NBT copyright on books",
+    "mirrorable": false
+  },
+  {
+    "id": 39,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Govt. Journals",
+    "name": "Publications Division (Ministry of I&B)",
+    "url": "https://www.publicationsdivision.nic.in/",
+    "content": "Official publisher of Yojana, Kurukshetra, Ajkal & India Year Book — UPSC CSE, State PSC",
+    "license": "GoI Copyright (low-cost eJournals/books)",
+    "mirrorable": false
+  },
+  {
+    "id": 40,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Govt. Books",
+    "name": "Publications Division — Books Catalogue",
+    "url": "https://www.publicationsdivision.nic.in/index.php?route=product/pbook",
+    "content": "Builders of Modern India, Gandhi works & history catalogues — UPSC Modern History, Ethics",
+    "license": "Subsidized GoI catalogue",
+    "mirrorable": false
+  },
+  {
+    "id": 41,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Digital Governance",
+    "name": "Digital India Corporation (DIC / MeitY)",
+    "url": "https://dic.gov.in/",
+    "content": "Umbrella portal linking DIKSHA, DigiLocker, UMANG, API Setu, OpenForge — UPSC GS-II/III",
+    "license": "Free government portal",
+    "mirrorable": false
+  },
+  {
+    "id": 42,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Govt. Cloud",
+    "name": "NICSI MeghRaj / NGC Cloud Services",
+    "url": "https://nicsi.nic.in/nicsi/nicsi-cloud/",
+    "content": "MeghRaj 2.0 / National Government Cloud overview — UPSC GS-III, NIELIT/IT exams",
+    "license": "Free government info page",
+    "mirrorable": false
+  },
+  {
+    "id": 43,
+    "section": "1. National OER, NCERT, Digital Libraries & Free Coaching",
+    "tier": "Open Data License",
+    "name": "Open Government Data (OGD) Platform India PDF",
+    "url": "https://www.indiapost.gov.in/documents/media/OGD.pdf",
+    "content": "Official booklet on data.gov.in & GODL India license — UPSC Economy, Digital Library builders",
+    "license": "GODL – India (commercial + non-commercial)",
+    "mirrorable": true
+  },
+  {
+    "id": 44,
+    "section": "2. Vocational, ITI & Group D / Technical Skill Portals",
+    "tier": "ITI Central Repo",
+    "name": "Bharat Skills (DGT, MSDE)",
+    "url": "https://bharatskills.gov.in/",
+    "content": "NSQF curriculum, trade e-books, videos, question banks & mock tests — RRB ALP/Tech, Group D, SSC JE, ITI",
+    "license": "Mixed: some PDFs CC BY; others © NIMI (verify per PDF)",
+    "mirrorable": false
+  },
+  {
+    "id": 45,
+    "section": "2. Vocational, ITI & Group D / Technical Skill Portals",
+    "tier": "ITI Open Sample",
+    "name": "BharatSkills CITS Training Methodology PDF",
+    "url": "https://bharatskills.gov.in/pdf/E_Books/CITS/TM/POTFullCombinedEnglish.pdf",
+    "content": "Full CITS textbook PDF (2019 ed.) — CITS, Vocational Trainer, Technical Exams",
+    "license": "CC BY Licence (can mirror with attribution)",
+    "mirrorable": true
+  },
+  {
+    "id": 46,
+    "section": "2. Vocational, ITI & Group D / Technical Skill Portals",
+    "tier": "ITI Restricted Sample",
+    "name": "BharatSkills CITS Computer Software App Vol 2 PDF",
+    "url": "https://bharatskills.gov.in/pdf/E_Books/CITS/164/English/Computer%20Software%20Application%20(Trade%20Practical)%20-%20(Volume%20-%202).pdf",
+    "content": "Full CITS trade practical PDF — RRB ALP/Tech, ITI Trade Exams",
+    "license": "© NIMI (Not to be republished; link only)",
+    "mirrorable": false
+  },
+  {
+    "id": 47,
+    "section": "2. Vocational, ITI & Group D / Technical Skill Portals",
+    "tier": "Instructional Media",
+    "name": "National Instructional Media Institute (NIMI)",
+    "url": "https://nimi.gov.in/",
+    "content": "Nodal agency for ITI instructional materials, QBMS & regional YouTube channels — RRB ALP, DRDO CEPTAM, ISRO Tech",
+    "license": "NIMI Copyright unless CC BY stated",
+    "mirrorable": false
+  },
+  {
+    "id": 48,
+    "section": "2. Vocational, ITI & Group D / Technical Skill Portals",
+    "tier": "Skill Platform",
+    "name": "Skill India Digital Hub (SIDH)",
+    "url": "https://www.skillindiadigital.gov.in/",
+    "content": "Free upskilling courses (IT, AI, vocational schemes) — Group D, SSC, ITI, Apprenticeship",
+    "license": "Free registration/learning (MSDE portal)",
+    "mirrorable": false
+  },
+  {
+    "id": 49,
+    "section": "2. Vocational, ITI & Group D / Technical Skill Portals",
+    "tier": "Vocational Regulator",
+    "name": "Directorate General of Training (DGT)",
+    "url": "https://dgt.gov.in/en",
+    "content": "Official ITI/NSTI stats, CTS/DST exam corner & CITS guidelines — RRB ALP/Tech eligibility",
+    "license": "Free government portal",
+    "mirrorable": false
+  },
+  {
+    "id": 50,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Uttar Pradesh (9–12)",
+    "name": "UPMSP — UP Board Portal",
+    "url": "https://www.upmsp.edu.in/",
+    "content": "Model papers, syllabus, notices & NCERT links — UPPSC, UPSSSC PET/Lekhpal/VDO, UP Police, UPTET",
+    "license": "Free public access (Govt. of UP)",
+    "mirrorable": false
+  },
+  {
+    "id": 51,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Uttar Pradesh (6–8)",
+    "name": "UP SCERT Books Directory (BasicUP Mirror)",
+    "url": "https://upsheedipakariya.basicup.in/upscertbooks/",
+    "content": "UP SCERT Class 6–8 books (History, Civics, etc.) — UPPSC, UPSSSC, UPTET, Super TET",
+    "license": "Free educational access (verify before mirroring)",
+    "mirrorable": false
+  },
+  {
+    "id": 52,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Bihar (1–12)",
+    "name": "Bihar State Textbook Publishing Corp. (BSTBPC)",
+    "url": "https://bstbpc.bihar.gov.in/",
+    "content": "Official Class 1–12 Bihar Board textbook publisher — BPSC, BSSC, Bihar Police/SI, TRE",
+    "license": "Free viewing; Govt. of Bihar copyright",
+    "mirrorable": false
+  },
+  {
+    "id": 53,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Bihar (1–12)",
+    "name": "Bihar e-LOTS (BEPC Digital Library)",
+    "url": "https://bepclots.bihar.gov.in/",
+    "content": "Digital textbooks (Classes 1–12; Hindi, Eng, Urdu, Maithili, Bangla) — BPSC, BSSC, Bihar TRE",
+    "license": "Free public access (Govt. of Bihar / BEPC)",
+    "mirrorable": false
+  },
+  {
+    "id": 54,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Rajasthan (1–12)",
+    "name": "RajSchools — RBSE & NCERT Books Directory",
+    "url": "https://rajschools.org/books.php",
+    "content": "RBSE & NCERT board textbook PDFs (incl. Rajasthan History/Polity) — RPSC RAS, REET, RSSB, Patwar",
+    "license": "Free aggregator linking official PDFs",
+    "mirrorable": false
+  },
+  {
+    "id": 55,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Maharashtra (1–12)",
+    "name": "Maharashtra Balbharati Official PDF Server",
+    "url": "https://books.ebalbharati.in/pdfs/803020012.pdf",
+    "content": "Official Balbharati textbook PDF sample with copyright notice — MPSC, Talathi, MH Police, MH-TET",
+    "license": "All rights reserved (Balbharati; link only)",
+    "mirrorable": false
+  },
+  {
+    "id": 56,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Maharashtra (1–12)",
+    "name": "eBalbharati Official Android App",
+    "url": "https://play.google.com/store/apps/details?id=com.EBalBharati.Student&hl=en_IN",
+    "content": "e-Learning videos, interactive exercises, worksheets & audio — MPSC, Maharashtra State Exams",
+    "license": "Free app; copyright Balbharati",
+    "mirrorable": false
+  },
+  {
+    "id": 57,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Tamil Nadu (1–12)",
+    "name": "TN Textbook & Ed. Services Corp. (TNTB&ESC)",
+    "url": "https://textbookcorp.in/",
+    "content": "Official Samacheer Kalvi portal, rare books & term books — TNPSC Group 1/2/4, TNUSRB, UPSC",
+    "license": "Govt. of Tamil Nadu (free viewing)",
+    "mirrorable": false
+  },
+  {
+    "id": 58,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Tamil Nadu (1–12)",
+    "name": "TNTB&ESC e-Textbooks Portal",
+    "url": "https://www.textbookcorp.tn.gov.in/textbook1.php",
+    "content": "Official Samacheer Kalvi digital textbooks (famous Class 11–12 History) — TNPSC, UPSC, TET",
+    "license": "Owned by TNTB&ESC (public viewing)",
+    "mirrorable": false
+  },
+  {
+    "id": 59,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Kerala (1–12)",
+    "name": "KITE Kerala — SAMAGRA eResource Portal Info",
+    "url": "https://kite.kerala.gov.in/KITE/index.php/welcome/ict/6",
+    "content": "SAMAGRA eTextbooks (Malayalam, English, Tamil, Kannada) — Kerala PSC, KTET, HSA",
+    "license": "Free public access (Govt. of Kerala)",
+    "mirrorable": false
+  },
+  {
+    "id": 60,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Gujarat (1–12)",
+    "name": "Gujarat State School Textbook Board (GSSTB)",
+    "url": "https://gsbstb.online/",
+    "content": "Std 1–12 textbooks (Gujarati, English, Hindi & other mediums) — GPSC, GSSSB, Gujarat Police, TET",
+    "license": "Free public access (Govt. of Gujarat)",
+    "mirrorable": false
+  },
+  {
+    "id": 61,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Gujarat (1–12)",
+    "name": "GCERT Textbooks Directory (RIJADEJA)",
+    "url": "https://www.rijadeja.com/gcert-textbooks/",
+    "content": "Maintained Std 1–12 GCERT PDF links (Gujarati & English) — GPSC, GSSSB, UPSC",
+    "license": "Free aggregator linking official PDFs",
+    "mirrorable": false
+  },
+  {
+    "id": 62,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Madhya Pradesh",
+    "name": "Rajya Shiksha Kendra MP (RSKMP)",
+    "url": "https://rskmp.in/",
+    "content": "Official MP elementary education portal — MPPSC, MPESB, MPTET",
+    "license": "Free govt. portal",
+    "mirrorable": false
+  },
+  {
+    "id": 63,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Madhya Pradesh (1–12)",
+    "name": "M.P. Text Book Corporation (MPTBC)",
+    "url": "https://mptbc.tserver.co.in/",
+    "content": "Official MPTBC textbook catalog (Classes 1–12) — MPPSC, MPESB/Vyapam, MP Police, Patwari",
+    "license": "Free public access (MPTBC)",
+    "mirrorable": false
+  },
+  {
+    "id": 64,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Odisha (1–8)",
+    "name": "OSEPA — Free e-Textbooks Page",
+    "url": "https://osepa.odisha.gov.in/?p=content&page=10",
+    "content": "Official Odisha School Education free textbook info — OPSC, OSSC, OSSSC, OTET",
+    "license": "Free public access (Govt. of Odisha)",
+    "mirrorable": false
+  },
+  {
+    "id": 65,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Punjab (1–12)",
+    "name": "Punjab Educare — PSEB E-Books",
+    "url": "https://www.punjabeducare.org/e-books",
+    "content": "PSEB textbooks (Punjabi, English, Hindi) — PPSC, PSSSB, Punjab Police, PSTET",
+    "license": "Free educational use (no commercial sale)",
+    "mirrorable": false
+  },
+  {
+    "id": 66,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Haryana (1–12)",
+    "name": "Board of School Education Haryana (BSEH) E-Books",
+    "url": "https://bseh.org.in/ebooks",
+    "content": "Official BSEH e-books portal — HPSC, HSSC CET, HTET",
+    "license": "Free public access (BSEH)",
+    "mirrorable": false
+  },
+  {
+    "id": 67,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Haryana (1–12)",
+    "name": "SCERT Haryana — Textbooks 2025 Latest",
+    "url": "https://scertharyana.gov.in/saksham-resource/",
+    "content": "Direct PDFs (Classes 1–12, incl. Itihas Hamara Bharat) — HPSC, HSSC, HTET, State GK",
+    "license": "Free public access (SCERT Haryana)",
+    "mirrorable": false
+  },
+  {
+    "id": 68,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Assam (1–8)",
+    "name": "SCERT Assam Portal",
+    "url": "https://scertassam.in/",
+    "content": "Official SCERT Assam teacher training & state resource portal — APSC, Assam Police, TET",
+    "license": "Copyright SCERT Assam (link only)",
+    "mirrorable": false
+  },
+  {
+    "id": 69,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Assam (9–10)",
+    "name": "SEBA / ASSEB Division-I Textbooks Portal",
+    "url": "https://site.sebaonline.org/textbook",
+    "content": "Searchable Class 9–10 textbooks (Assamese, Bodo, Bengali, Eng, NSQF) — APSC, ADRE, TET",
+    "license": "Free public access (ASSEB/SEBA)",
+    "mirrorable": false
+  },
+  {
+    "id": 70,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Chhattisgarh (1–10)",
+    "name": "SCERT Chhattisgarh English Medium Textbooks",
+    "url": "https://scert.cg.gov.in/pdf/textbook-EM-2024-25/textbook-em-2024-25.htm",
+    "content": "Official SCERT CG textbook directory (2024–25) — CGPSC, CG Vyapam, CGTET",
+    "license": "Free public access (Govt. of CG)",
+    "mirrorable": false
+  },
+  {
+    "id": 71,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Chhattisgarh",
+    "name": "CG SCERT NIC Portal",
+    "url": "https://cgscert.admissions.nic.in/",
+    "content": "NIC-hosted CG SCERT textbooks, handbooks & training — CGPSC, CG Vyapam, D.El.Ed",
+    "license": "Free govt. portal",
+    "mirrorable": false
+  },
+  {
+    "id": 72,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "Pan-India Aggregator",
+    "name": "All-India State Board Books Directory (2026–27)",
+    "url": "https://ncertbookspdf.com/state-board-books/",
+    "content": "Class-wise index linking Assam, CG, Goa, Gujarat, Haryana, Mizoram, Odisha, Punjab, Telangana",
+    "license": "3rd-party free aggregator (verify against official)",
+    "mirrorable": false
+  },
+  {
+    "id": 73,
+    "section": "3. State SCERT & State Board Open Textbook Portals",
+    "tier": "MP Aggregator",
+    "name": "MP Board Books 2026–27 Directory",
+    "url": "https://ncertbookspdf.com/mp-board-books/",
+    "content": "Class 1–12 Hindi/Eng/Urdu index citing MPBSE/MPTBC/Vimarsh — MPPSC, MPESB, MPTET",
+    "license": "3rd-party free aggregator",
+    "mirrorable": false
+  },
+  {
+    "id": 74,
+    "section": "4. Open-Source GitHub Repositories & Machine-Readable Datasets",
+    "tier": "Multi-Exam PYQs",
+    "name": "GitHub — Shabber10/ALL-PYQ-Papers",
+    "url": "https://github.com/Shabber10/ALL-PYQ-Papers",
+    "content": "2,800+ PYQs: 10 State Boards, CBSE/ICSE, JEE, NEET, UPSC CSE/CDS/NDA/CAPF/ESE/IFoS",
+    "license": "Non-commercial compilation (board/NTA/UPSC copyright)",
+    "mirrorable": false
+  },
+  {
+    "id": 75,
+    "section": "4. Open-Source GitHub Repositories & Machine-Readable Datasets",
+    "tier": "UPSC Notes & NCERTs",
+    "name": "GitHub — utsingh/upsc",
+    "url": "https://github.com/utsingh/upsc",
+    "content": "53 NCERT PDFs (6th–12th), handwritten notes, past papers — UPSC CSE Prelims & Mains",
+    "license": "Public GitHub repo (verify item rights)",
+    "mirrorable": false
+  },
+  {
+    "id": 76,
+    "section": "4. Open-Source GitHub Repositories & Machine-Readable Datasets",
+    "tier": "UPSC Syllabus Data",
+    "name": "GitHub — swaadhigam/upsc-syllabus-tree",
+    "url": "https://github.com/swaadhigam/upsc-syllabus-tree",
+    "content": "JSON/CSV syllabus tree (GS, CSAT, Essay, 11 Optionals; 4,780 topics w/ Hindi names)",
+    "license": "CC BY 4.0 (free to mirror/adapt w/ attribution)",
+    "mirrorable": true
+  },
+  {
+    "id": 77,
+    "section": "4. Open-Source GitHub Repositories & Machine-Readable Datasets",
+    "tier": "UPSC Trend Data",
+    "name": "GitHub — swaadhigam/upsc-prelims-subject-trends",
+    "url": "https://github.com/swaadhigam/upsc-prelims-subject-trends",
+    "content": "CSV dataset of UPSC Prelims GS-I subject counts & formats (2015–2026)",
+    "license": "CC BY 4.0 (free to mirror/adapt w/ attribution)",
+    "mirrorable": true
+  },
+  {
+    "id": 78,
+    "section": "4. Open-Source GitHub Repositories & Machine-Readable Datasets",
+    "tier": "UPSC Awesome-List",
+    "name": "GitHub — aks-builds/awesome-upsc-cse",
+    "url": "https://github.com/aks-builds/awesome-upsc-cse/milestones",
+    "content": "Curated awesome-list of verified free UPSC CSE resources mapped to syllabus",
+    "license": "Public GitHub repository",
+    "mirrorable": false
+  },
+  {
+    "id": 79,
+    "section": "4. Open-Source GitHub Repositories & Machine-Readable Datasets",
+    "tier": "UPSC Ecosystem",
+    "name": "GitHub Topic: upsc-cse",
+    "url": "https://github.com/topics/upsc-cse",
+    "content": "Directory of 11+ active open-source UPSC CSE tools, datasets & RAG projects",
+    "license": "Mixed OSS licenses per repo",
+    "mirrorable": false
+  },
+  {
+    "id": 80,
+    "section": "4. Open-Source GitHub Repositories & Machine-Readable Datasets",
+    "tier": "UPSC Ecosystem",
+    "name": "GitHub Topic: upsc",
+    "url": "https://github.com/topics/upsc",
+    "content": "Directory of 106+ public UPSC repos (notes, bots, scrapers, mock test platforms)",
+    "license": "Mixed OSS licenses per repo",
+    "mirrorable": false
+  },
+  {
+    "id": 81,
+    "section": "4. Open-Source GitHub Repositories & Machine-Readable Datasets",
+    "tier": "GATE CSE Notes",
+    "name": "GitHub — Priyanshuu-2109/GATE-CSE-notes",
+    "url": "https://github.com/Priyanshuu-2109/GATE-CSE-notes",
+    "content": "Handwritten PDF notes for all GATE CSE subjects (1.8k+ stars) — GATE CS, ISRO CS, NIELIT",
+    "license": "Public GitHub repo (verify before commercial use)",
+    "mirrorable": false
+  },
+  {
+    "id": 82,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "UPSC Official",
+    "name": "UPSC Previous Year Question Papers",
+    "url": "https://www.upsc.gov.in/exam-documents/question-papers/",
+    "content": "Official PYQ PDFs (CSE, IFoS, CDS, NDA, CAPF, CMS, IES/ISS, Geo-Scientist, LDCE)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 83,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "UPSC Official",
+    "name": "UPSC Previous Exam Details (Keys & Cut-offs)",
+    "url": "https://www.upsc.gov.in/previous-exam-details/",
+    "content": "Official Answer Keys, Cut-off Marks & Final Results — All UPSC Exams",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 84,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "UPSC Official",
+    "name": "UPSC Examination Calendar",
+    "url": "https://www.upsc.gov.in/examination-calendar/",
+    "content": "Annual Exam Calendar PDFs (2025–2027) — UPSC CSE, IFoS, ESE, CDS, NDA",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 85,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "UPSC Official",
+    "name": "UPSC Examination Notifications",
+    "url": "https://www.upsc.gov.in/exam-notification/",
+    "content": "Official Exam Notices & Schedules — All UPSC Exams",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 86,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "UPSC Official",
+    "name": "UPSC Recruitment Advertisements (ORA)",
+    "url": "https://www.upsc.gov.in/advertisements/",
+    "content": "Direct Recruitment Advertisements — UPSC EPFO, APFC, Specialist Posts",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 87,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Current Affairs",
+    "name": "Press Information Bureau (PIB) — Home",
+    "url": "https://www.pib.gov.in/",
+    "content": "Official GoI Press Releases (Hindi, English, Urdu) — UPSC, State PCS, Banking, SSC",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 88,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Current Affairs",
+    "name": "PIB National English Archive (1947+)",
+    "url": "https://www.pib.gov.in/index.aspx?reg=3&lang=1",
+    "content": "Backgrounders, Explainers, Research E-Books, Fact Check, Year-End Reviews",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 89,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Legislative Policy",
+    "name": "PRS Legislative Research — Home",
+    "url": "https://prsindia.org/",
+    "content": "Bill Summaries, Policy Reviews, Committee Reports & Vital Stats — UPSC GS-II, Judiciary",
+    "license": "Free / Open Non-Profit",
+    "mirrorable": false
+  },
+  {
+    "id": 90,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Legislative Policy",
+    "name": "PRS Bills Track (Parliament)",
+    "url": "https://prsindia.org/billtrack",
+    "content": "Searchable Tracker of Parliamentary Bills & Amendments — UPSC GS-II, Law, State PCS",
+    "license": "Free / Open Non-Profit",
+    "mirrorable": false
+  },
+  {
+    "id": 91,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Parliament Library",
+    "name": "Digital Sansad — eLibrary",
+    "url": "https://elibrary.sansad.in/",
+    "content": "Parliamentary Documents, Research Papers, Reports & Digital Archives — UPSC GS-II",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 92,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Parliament Video",
+    "name": "Digital Sansad — Parliament Video Library",
+    "url": "https://videolibrary.sansad.in/",
+    "content": "Lok Sabha & Rajya Sabha Session Videos, Debates & Speeches — UPSC GS-II, Interview",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 93,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Open Govt Data",
+    "name": "Open Government Data (OGD) Platform India — APIs",
+    "url": "https://www.data.gov.in/apis",
+    "content": "Machine-Readable Open Govt Datasets & APIs — UPSC, RBI Grade B, IES, Research",
+    "license": "GODL – India (Open Data)",
+    "mirrorable": true
+  },
+  {
+    "id": 94,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Citizen Portal",
+    "name": "MyGov India",
+    "url": "https://www.mygov.in/",
+    "content": "Policy Consultations, Quizzes, MyGov Pulse & Govt Campaigns — UPSC, SSC, Banking GA",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 95,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Economy & Budget",
+    "name": "India Budget (Ministry of Finance)",
+    "url": "https://www.indiabudget.gov.in/",
+    "content": "Union Budget Documents, Budget at a Glance, Demands for Grants — UPSC GS-III, RBI, SEBI",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 96,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Economy & Budget",
+    "name": "Economic Survey of India Portal",
+    "url": "https://www.indiabudget.gov.in/economicsurvey/",
+    "content": "Annual Economic Survey Chapters, Statistical Appendix & Charts (Hindi/English)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 97,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Economy & Budget",
+    "name": "Economic Survey 2025–26 Highlights PDF",
+    "url": "https://www.indiabudget.gov.in/economicsurvey/doc/Infographics%20English.pdf",
+    "content": "Official 45-page Visual Highlights PDF — UPSC CSE, RBI Grade B, State PCS",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 98,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Policy Think Tank",
+    "name": "NITI Aayog Official Portal",
+    "url": "https://niti.gov.in/",
+    "content": "Policy Reports, NDAP, NITI for States, Frontier Tech Hub, Mission LiFE — UPSC GS-II/III",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 99,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Banking & Economy",
+    "name": "Reserve Bank of India (RBI) — Publications",
+    "url": "https://rbi.org.in/Scripts/publications.aspx",
+    "content": "Annual Reports, Financial Stability Report, Monetary Policy Report, Handbooks — RBI, UPSC",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 100,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Foreign Policy",
+    "name": "Ministry of External Affairs (MEA) — Home",
+    "url": "https://www.mea.gov.in/",
+    "content": "Foreign Policy, Bilateral/Multilateral Updates & Briefings — UPSC GS-II IR, CDS",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 101,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Foreign Policy",
+    "name": "Ministry of External Affairs (MEA) — Divisions",
+    "url": "https://www.mea.gov.in/divisions",
+    "content": "Territorial & Functional Divisions Directory — UPSC GS-II International Relations",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 102,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Law & Constitution",
+    "name": "Constitution of India (Legislative Dept.)",
+    "url": "https://www.legislative.gov.in/documents/constitution-of-india/constitution-of-india-AjN2EjMtQWa?pageTitle=Constitution-of-India",
+    "content": "Official Constitution of India 2026 PDF (English & Diglot Hindi-English) — UPSC, Judiciary, CLAT",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 103,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Law & Statutes",
+    "name": "India Code (Open Mirror by eCourtsIndia)",
+    "url": "https://indiacode.ecourtsindia.com/subject/",
+    "content": "5,288 Central & State Acts indexed by 18 Subjects — UPSC, Judiciary, SEBI/RBI Legal, CLAT",
+    "license": "Free / Open Access (3rd-party mirror)",
+    "mirrorable": false
+  },
+  {
+    "id": 104,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Science & Space",
+    "name": "Indian Space Research Organisation (ISRO)",
+    "url": "https://www.isro.gov.in/",
+    "content": "Mission Updates, Achievements, Launch Data & START Programme — UPSC GS-III, NDA, CDS, SSC",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 105,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Defence Tech",
+    "name": "DRDO Profile (ISTI Portal)",
+    "url": "https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/defence-research-and-development-organisation-drdo",
+    "content": "Overview of DRDO Lab Network & Defence R&D Domains — UPSC, CDS, AFCAT, NDA, SSC",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 106,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Judiciary",
+    "name": "Supreme Court of India — Official Portal",
+    "url": "https://www.sci.gov.in/",
+    "content": "Judgments, Daily Orders, Landmark Summaries & Live Streaming — UPSC GS-II, Judiciary, Law",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 107,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Judiciary",
+    "name": "Supreme Court of India — Reports & Publications",
+    "url": "https://www.sci.gov.in/reports/",
+    "content": "Accessible White Papers, Handbooks & Judiciary Reports — UPSC GS-II/Essay, Judiciary",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 108,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Judiciary",
+    "name": "e-Courts Portal",
+    "url": "https://ecourts.gov.in/ecourts2.0//?p=about_us/screen_recorder",
+    "content": "e-Courts v2.0 Single Sign-On & Portal Info — Judiciary, Law, UPSC CSE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 109,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Environment",
+    "name": "MoEFCC Ministry Portals Directory",
+    "url": "https://moef.gov.in/ministry-portals",
+    "content": "Links to PARIVESH, Mission LiFE, Indian Wetlands, EIACP (ENVIS), NMHS — UPSC GS-III Env, IFoS",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 110,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Art & Culture",
+    "name": "Archaeological Survey of India (ASI)",
+    "url": "https://asi.nic.in/",
+    "content": "Excavation Reports, Monuments, Project Mausam & ASI Publications — UPSC GS-I, State PCS, SSC",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 111,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Art & Culture",
+    "name": "CCRT Overview (Ministry of Culture)",
+    "url": "https://culture.gov.in/centre-cultural-resources-and-training-ccrt",
+    "content": "Official Ministry of Culture CCRT page & Annual Reports — UPSC GS-I Art & Culture",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 112,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Art & Culture",
+    "name": "IGNCA (English Portal)",
+    "url": "https://ignca.gov.in/",
+    "content": "Kalanidhi Digital Repository, ASI Books Database, Tribal Art & Vedic Heritage — UPSC GS-I",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 113,
+    "section": "5. UPSC, Current Affairs, Policy, Law & Government Data Portals",
+    "tier": "Art & Culture",
+    "name": "IGNCA (Hindi Portal)",
+    "url": "https://ignca.gov.in/hi/",
+    "content": "Hindi Portal for IGNCA Cultural Archives & Publications — UPSC Hindi Medium, State PCS",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 114,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC HQ (2024+)",
+    "name": "Staff Selection Commission (SSC) HQ",
+    "url": "https://ssc.gov.in",
+    "content": "Unified HQ Portal (migrated from ssc.nic.in) — SSC CGL, CHSL, MTS, GD, CPO, JE, Steno",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 115,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC Central Region",
+    "name": "SSC Central Region (CR) — Prayagraj (.gov.in)",
+    "url": "https://ssccr.gov.in/",
+    "content": "Official Notices, Selection Post, Admit Cards, Results (UP & Bihar)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 116,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC Central (Legacy)",
+    "name": "SSC CR (Legacy Domain)",
+    "url": "https://www.ssc-cr.org",
+    "content": "Legacy Central Region Portal (UP & Bihar)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 117,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC Northern Region",
+    "name": "SSC Northern Region (NR) — New Delhi",
+    "url": "https://sscnr.nic.in/",
+    "content": "Notices, DV Lists, Results & Admit Cards (Delhi, Rajasthan, Uttarakhand)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 118,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC Directory",
+    "name": "SSC Regional Network Directory (NR)",
+    "url": "https://sscnr.nic.in/newlook/site/other_r_network.html",
+    "content": "Master Table of All 9 SSC Regional/Sub-Regional Offices & URLs",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 119,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC Eastern Region",
+    "name": "SSC Eastern Region (ER) — Kolkata",
+    "url": "https://sscer.org/sscerorg_old/MATTER/regional_network.html",
+    "content": "Regional Portal & Directory (WB, Odisha, Sikkim, Jharkhand, A&N)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 120,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC North Eastern",
+    "name": "SSC North Eastern Region (NER) — Guwahati",
+    "url": "http://www.sscner.org.in/en/regionaloffice.php",
+    "content": "Official NER Regional Portal (7 North-Eastern States)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 121,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC Western Region",
+    "name": "SSC Western Region (WR) — Mumbai",
+    "url": "https://www.sscwr.net",
+    "content": "Regional Portal (Maharashtra, Gujarat, Goa, DNH&DD)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 122,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC Southern Region",
+    "name": "SSC Southern Region (SR) — Chennai",
+    "url": "https://www.sscsr.gov.in",
+    "content": "Regional Portal (AP, Telangana, Tamil Nadu, Puducherry)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 123,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC KKR Region",
+    "name": "SSC Karnataka-Kerala Region (KKR) — Bengaluru",
+    "url": "https://www.ssckkr.kar.nic.in",
+    "content": "Regional Portal (Karnataka, Kerala, Lakshadweep)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 124,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC MPR Region",
+    "name": "SSC Madhya Pradesh Region (MPR) — Raipur",
+    "url": "https://www.sscmpr.org",
+    "content": "Sub-Regional Portal (Madhya Pradesh & Chhattisgarh)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 125,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "SSC NWR Region",
+    "name": "SSC North Western Region (NWR) — Chandigarh",
+    "url": "https://www.sscnwr.org",
+    "content": "Sub-Regional Portal (J&K, Ladakh, Punjab, Haryana, HP, Chandigarh)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 126,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "Railways Unified",
+    "name": "RRB Unified Website (All 21 Zones — 2026)",
+    "url": "https://rrb.indianrailways.gov.in",
+    "content": "New 2026 Centralised Portal merging all 21 RRBs — NTPC, ALP, JE, Tech, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 127,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "Railways Apply",
+    "name": "RRB Centralised Application Portal",
+    "url": "https://www.rrbapply.gov.in/",
+    "content": "Unified Online Registration & Application Portal for all Railway CENs",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 128,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "Railways Master Index",
+    "name": "RRB Prayagraj — Official 21-RRB Links Directory",
+    "url": "https://rrbpryj.gov.in/rrbLinks",
+    "content": "Official Master Table of All 21 Regional RRB Websites & Emails",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 129,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (1/21)",
+    "name": "RRB Ahmedabad",
+    "url": "https://www.rrbahmedabad.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 130,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (2/21)",
+    "name": "RRB Ajmer",
+    "url": "https://www.rrbajmer.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 131,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (3/21)",
+    "name": "RRB Allahabad / Prayagraj (Legacy)",
+    "url": "https://www.rrbald.gov.in",
+    "content": "Legacy Regional Portal (see rrbpryj.gov.in) — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 132,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (4/21)",
+    "name": "RRB Bengaluru",
+    "url": "https://www.rrbbnc.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 133,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (5/21)",
+    "name": "RRB Bhopal",
+    "url": "https://rrbbhopal.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 134,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (6/21)",
+    "name": "RRB Bhubaneswar",
+    "url": "https://rrbbbs.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 135,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (7/21)",
+    "name": "RRB Bilaspur",
+    "url": "https://www.rrbbilaspur.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 136,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (8/21)",
+    "name": "RRB Chandigarh",
+    "url": "https://www.rrbcdg.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 137,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (9/21)",
+    "name": "RRB Chennai",
+    "url": "https://www.rrbchennai.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 138,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (10/21)",
+    "name": "RRB Gorakhpur",
+    "url": "https://www.rrbgkp.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 139,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (11/21)",
+    "name": "RRB Guwahati",
+    "url": "https://www.rrbguwahati.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 140,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (12/21)",
+    "name": "RRB Jammu & Srinagar",
+    "url": "https://www.rrbjammu.nic.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 141,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (13/21)",
+    "name": "RRB Kolkata",
+    "url": "https://www.rrbkolkata.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 142,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (14/21)",
+    "name": "RRB Malda",
+    "url": "https://www.rrbmalda.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 143,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (15/21)",
+    "name": "RRB Mumbai",
+    "url": "https://www.rrbmumbai.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 144,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (16/21)",
+    "name": "RRB Muzaffarpur",
+    "url": "https://www.rrbmuzaffarpur.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 145,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (17/21)",
+    "name": "RRB Patna",
+    "url": "https://www.rrbpatna.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 146,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (18/21)",
+    "name": "RRB Ranchi",
+    "url": "https://www.rrbranchi.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 147,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (19/21)",
+    "name": "RRB Secunderabad",
+    "url": "https://rrbsecunderabad.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 148,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (20/21)",
+    "name": "RRB Siliguri",
+    "url": "https://www.rrbsiliguri.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 149,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRB Zone (21/21)",
+    "name": "RRB Thiruvananthapuram",
+    "url": "https://rrbthiruvananthapuram.gov.in",
+    "content": "Regional Notices, Results, Cut-offs — RRB NTPC, ALP, JE, Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 150,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRC Group D",
+    "name": "RRC Central Railway (Mumbai)",
+    "url": "https://rrccr.com/home/home",
+    "content": "Level-1 (Group D), GDCE, Apprentice & Quota Panels",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 151,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRC Group D",
+    "name": "RRC Eastern Railway (Kolkata)",
+    "url": "https://www.rrcer.org/",
+    "content": "Level-1 (Group D), Apprentice & Quota Notice Board",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 152,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRC Group D",
+    "name": "RRC Western Railway (Mumbai)",
+    "url": "https://www.rrc-wr.com/",
+    "content": "Scorecards, PET Shortlists, Normalised Cut-offs — RRC Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 153,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRC Group D",
+    "name": "RRC Southern Railway (Chennai)",
+    "url": "https://www.rrcmas.in/",
+    "content": "CEN 08/2024 & 09/2025 Level-1, GDCE, Answer Keys & Objection Tracker",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 154,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRC Group D",
+    "name": "RRC North Western Railway (Jaipur)",
+    "url": "https://www.rrcjaipur.in/",
+    "content": "Level-1 (Group D), Apprentice & Quota Notifications & Panels",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 155,
+    "section": "6. SSC (HQ & 9 Regions) & Railways (Unified, 21 RRBs & RRC Group D)",
+    "tier": "RRC Group D",
+    "name": "RRC North Central Railway (Prayagraj) Panel PDF",
+    "url": "https://rrcpryj.org/wp-content/uploads/2026/06/48520981Provisonal-Panel-of-Level-1-Scout-Guide-Quota-for-2025-26.pdf",
+    "content": "Official Level-1 Provisional Panel hosted on rrcpryj.org",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 156,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "IBPS Portal",
+    "name": "IBPS Registration — RBI Grade B 2026",
+    "url": "https://ibpsreg.ibps.in/rbisbmar26/",
+    "content": "IBPS-hosted Application Portal — RBI Grade B (Gen/DEPR/DSIM)",
+    "license": "Free / Govt-Regulator Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 157,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "IBPS Portal",
+    "name": "IBPS Registration — SEBI Grade A",
+    "url": "https://ibpsreg.ibps.in/sebisep25/",
+    "content": "IBPS-hosted Application Portal — SEBI Grade A",
+    "license": "Free / Govt-Regulator Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 158,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "IBPS Portal",
+    "name": "IBPS Registration — Clerical 2026",
+    "url": "https://ibpsreg.ibps.in/gpcbmay26/",
+    "content": "IBPS-hosted Application Portal — Banking Clerical Exams",
+    "license": "Free / Govt-Regulator Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 159,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "PSU Bank",
+    "name": "SBI Careers (New .bank.in Domain)",
+    "url": "https://sbi.bank.in/web/careers/current-openings",
+    "content": "Official Current Openings — SBI PO, SBI Clerk (JA), SBI SO",
+    "license": "Free / PSU Bank Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 160,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Regulator",
+    "name": "SEBI — HR Opportunities",
+    "url": "https://www.sebi.gov.in/department/human-resources-department-37/opportunity.html",
+    "content": "Eligibility, Streams & Exam Pattern — SEBI Grade A (All Streams)",
+    "license": "Free / Govt-Regulator Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 161,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Regulator",
+    "name": "SEBI — Career Detail & Handouts",
+    "url": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=413",
+    "content": "Information Handouts & Recruitment Details — SEBI Grade A",
+    "license": "Free / Govt-Regulator Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 162,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Dev. Bank",
+    "name": "NABARD Official Website",
+    "url": "https://www.nabard.org/",
+    "content": "Career Notices for Grade A/B & Development Assistant",
+    "license": "Free / Statutory Body Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 163,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Dev. Bank",
+    "name": "SIDBI Careers & Recruitment",
+    "url": "https://www.sidbi.in/en/careers",
+    "content": "Official Recruitment Notices — SIDBI Grade A / Specialist",
+    "license": "Free / PSU Financial Inst.",
+    "mirrorable": false
+  },
+  {
+    "id": 164,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Dev. Bank",
+    "name": "EXIM Bank India — Careers",
+    "url": "https://www.eximbankindia.in/careers",
+    "content": "Official Recruitment Advertisements — EXIM Bank MT / DM / CM",
+    "license": "Free / PSU Financial Inst.",
+    "mirrorable": false
+  },
+  {
+    "id": 165,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "PSU Insurance",
+    "name": "LIC of India — Careers",
+    "url": "https://licindia.in/careers",
+    "content": "Official Notifications — LIC AAO, ADO, AE, Assistant",
+    "license": "Free / PSU Insurance Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 166,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "PSU Insurance",
+    "name": "New India Assurance (NIACL) — Recruitment",
+    "url": "https://www.newindia.co.in/recruitment/list;23381=",
+    "content": "AO/Assistant Notices, Handouts, Marksheets & Archives",
+    "license": "Free / PSU Insurance Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 167,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "PSU Insurance",
+    "name": "United India Insurance (UIIC) — Recruitment",
+    "url": "https://uiic.co.in/web/recruitment/details/201",
+    "content": "Official Assistant & Officer Recruitment Notices — UIIC AO/Asst",
+    "license": "Free / PSU Insurance Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 168,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "PSU Insurance",
+    "name": "Oriental Insurance (OICL) — Careers",
+    "url": "https://orientalinsurance.org.in/careers",
+    "content": "Official Careers & Recruitment Notices — OICL AO, Assistant",
+    "license": "Free / PSU Insurance Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 169,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "PSU Reinsurer",
+    "name": "GIC Re — Careers & Cut-offs (2019–2026)",
+    "url": "https://www.gicre.in/en/people-resources/career-en",
+    "content": "Notices, Cut-offs, FAQs & Archives — GIC Re Assistant Manager",
+    "license": "Free / PSU Reinsurer Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 170,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "PSU Insurance",
+    "name": "Agriculture Insurance Company (AIC) — Careers",
+    "url": "https://www.aicofindia.com/career",
+    "content": "Official Career Opportunities & Archives — AIC Management Trainee",
+    "license": "Free / PSU Insurance Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 171,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Indian Navy",
+    "name": "Join Indian Navy — SSC Entry Notice",
+    "url": "https://indiannavy.gov.in/content/join-indian-navy-6",
+    "content": "Official Navy Recruitment Notice — SSC, Agniveer SSR/MR",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 172,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Indian Air Force",
+    "name": "IAF AFCAT Official Portal (EdCIL 2026)",
+    "url": "http://afcat.edcil.co.in/",
+    "content": "AFCAT Officer Entry Notices, Edit Windows & SSB Call Letters",
+    "license": "Free / Govt-EdCIL Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 173,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Indian Air Force",
+    "name": "IAF AFCAT Career Overview",
+    "url": "https://afcat.edcil.co.in/overviewCareer.html",
+    "content": "Branches, Sub-streams & Eligibility — AFCAT",
+    "license": "Free / Govt-EdCIL Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 174,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Indian Air Force",
+    "name": "IAF CASB Agniveervayu Portal (EdCIL 2026)",
+    "url": "http://iafrecruitment.edcil.co.in/agniveervayu/",
+    "content": "Agniveervayu Intakes, PSLs, Objection Portal & Admit Cards",
+    "license": "Free / Govt-EdCIL Portal",
+    "mirrorable": false
+  },
+  {
+    "id": 175,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Coast Guard",
+    "name": "Indian Coast Guard — Recruitments",
+    "url": "https://indiancoastguard.gov.in/recruitment",
+    "content": "Group C Merit Lists, Navik/Yantrik CGEPT Notices (routes to ssc.gov.in)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 176,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "CAPF",
+    "name": "BSF Recruitment Portal",
+    "url": "https://rectt.bsf.gov.in/",
+    "content": "Online Applications & Notices — BSF Tradesman, HC, SI, AC",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 177,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "CAPF",
+    "name": "CRPF Recruitment Portal",
+    "url": "https://crpf.gov.in/recruitment",
+    "content": "Official Recruitment Details — CRPF Constable, Tradesman, HC, SI",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 178,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "CAPF",
+    "name": "CISF Recruitment Info (MHA)",
+    "url": "https://cisf.mha.gov.in/cisf_dbim/recruitment.php",
+    "content": "Eligibility, Physical Standards & Exam Process — CISF SI, HC, Constable",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 179,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "CAPF",
+    "name": "CISF Online Recruitment Portal",
+    "url": "https://recruitment.cisf.gov.in",
+    "content": "Direct Online Application Portal — CISF Recruitment",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 180,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "CAPF",
+    "name": "SSB Recruitment Advertisements",
+    "url": "https://recruitment.ssb.gov.in/advertisementsUrl",
+    "content": "Active & Archived Advertisements — SSB AC, SI, ASI, HC, CT, LDCE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 181,
+    "section": "7. Banking, Insurance, Financial Regulators & Defence / Paramilitary",
+    "tier": "Defence Reserve",
+    "name": "Territorial Army Online Portal (2026)",
+    "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/100459/Index.html",
+    "content": "Official TCS iON DigiALM Application Form — Territorial Army Officer",
+    "license": "Free / Official Exam Host",
+    "mirrorable": false
+  },
+  {
+    "id": 182,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Meta-Directory",
+    "name": "UPSC Official State PSC Directory",
+    "url": "https://www.upsc.gov.in/state-public-service-commissions/",
+    "content": "Official Master Index of All 29 State PSCs",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 183,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Meta-Directory",
+    "name": "UPPSC Official State PSC Directory",
+    "url": "https://uppsc.up.nic.in/OuterPages/Other_PSC.aspx",
+    "content": "Official Cross-Check Table of All 29 State PSCs + UPSC",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 184,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Meta-Directory",
+    "name": "Kerala PSC Related Websites Directory",
+    "url": "https://www.keralapsc.gov.in/related-websites",
+    "content": "Official State PSC & UGC Links Index",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 185,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Uttar Pradesh",
+    "name": "UPPSC Main Portal",
+    "url": "https://uppsc.up.nic.in/",
+    "content": "Notifications, Calendar, OTR & Results — UP PCS, RO/ARO, Judicial, AE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 186,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Uttar Pradesh PYQs",
+    "name": "UPPSC Previous Year Question Papers (Main)",
+    "url": "https://uppsc.up.nic.in/OuterPages/PreQuesPapers.aspx?ID=PrevQues",
+    "content": "Official PYQ PDFs Archive — UP PCS, APO, GIC Lecturer, LT Grade",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 187,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Uttar Pradesh PYQs",
+    "name": "UPPSC PYQs (Pariksha Mirror)",
+    "url": "https://uppsc.pariksha.nic.in/OuterPages/PreQuesPapers.aspx?ID=PrevQues",
+    "content": "Official PYQ PDFs Archive — UP PCS Mains, Asst Teacher",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 188,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Bihar",
+    "name": "BPSC Main Portal",
+    "url": "https://bpsc.bihar.gov.in/",
+    "content": "Notifications, Syllabus & Results — BPSC CCE, TRE, APO, DSO",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 189,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Bihar OTR",
+    "name": "BPSC Online Application & OTR Portal",
+    "url": "https://onlinebpsc.bihar.gov.in/",
+    "content": "OTR & Application Portal — BPSC CCE & Technical/Teaching Posts",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 190,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Madhya Pradesh",
+    "name": "MPPSC Main Portal",
+    "url": "https://mppsc.mp.gov.in/",
+    "content": "Official Commission Portal — MPPSC SSE, Forest, AE, Medical Officer",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 191,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Rajasthan",
+    "name": "RPSC Main Portal",
+    "url": "https://rpsc.rajasthan.gov.in/",
+    "content": "Official Commission Portal — RPSC RAS, SI, Lecturer, APO, AE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 192,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Haryana",
+    "name": "HPSC Main Portal",
+    "url": "http://hpsc.gov.in/",
+    "content": "Official Commission Portal — HPSC HCS, PGT, AE, Judicial",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 193,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Uttarakhand",
+    "name": "UKPSC Main Portal",
+    "url": "https://psc.uk.gov.in/",
+    "content": "Official Commission Portal — UKPSC PCS, Lower Sub, AE, JE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 194,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Uttarakhand Apply",
+    "name": "UKPSC Recruitment & Application Portal",
+    "url": "https://pscuk.net.in/",
+    "content": "Live Applications, Admit Cards & Objections — UKPSC Exams",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 195,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Jharkhand",
+    "name": "JPSC Main Portal",
+    "url": "http://www.jpsc.gov.in/",
+    "content": "Official Commission Portal — JPSC CSE, CDPO, Medical, Forest",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 196,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Chhattisgarh",
+    "name": "CGPSC Main Portal",
+    "url": "http://www.psc.cg.gov.in/",
+    "content": "Official Commission Portal — CGPSC State Service, Forest, Civil Judge",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 197,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Chhattisgarh Apply",
+    "name": "CGPSC Online Application Portal",
+    "url": "https://online.ecgpsconline.in/auth/login",
+    "content": "Candidate Login & Application Portal — CGPSC Online Exams",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 198,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Maharashtra",
+    "name": "MPSC Main Portal",
+    "url": "https://mpsc.gov.in/",
+    "content": "Official Commission Portal — MPSC Rajyaseva, Group B & C, Engg",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 199,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Maharashtra Home",
+    "name": "MPSC Home Portal",
+    "url": "https://mpsc.gov.in/home",
+    "content": "Official Commission Home — MPSC Combined & State Services",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 200,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Gujarat",
+    "name": "GPSC Main Portal",
+    "url": "https://gpsc.gujarat.gov.in/",
+    "content": "Official Commission Portal — GPSC Class 1–2, DySO, Technical",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 201,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "West Bengal",
+    "name": "WBPSC Application Portal",
+    "url": "https://pscwbapplication.in/",
+    "content": "Applications, Answer Keys & Admit Cards — WBCS, Misc, AE, Clerkship",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 202,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "West Bengal",
+    "name": "WBPSC Official Main Domain",
+    "url": "https://www.psc.wb.gov.in",
+    "content": "Official Commission Reference — WBCS, WBA&AS, WBJS, WBFS",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 203,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Tamil Nadu",
+    "name": "TNPSC Main Portal",
+    "url": "https://www.tnpsc.gov.in/",
+    "content": "Official Commission Portal — TNPSC Group 1, 2/2A, 4, VAO, CTS",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 204,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Tamil Nadu Apply",
+    "name": "TNPSC Apply & OTR Portal",
+    "url": "https://apply.tnpscexams.in/",
+    "content": "OTR, Notifications & Applications — TNPSC Direct Exams",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 205,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Karnataka",
+    "name": "KPSC Main Portal",
+    "url": "http://www.kpsc.kar.nic.in/",
+    "content": "Official Commission Portal — KPSC KAS, FDA, SDA, Group C",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 206,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Kerala",
+    "name": "Kerala PSC Home Portal",
+    "url": "http://www.keralapsc.gov.in/home-2",
+    "content": "Official Commission Portal — Kerala PSC KAS, LDC, LGS, Secretariat",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 207,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Kerala Notices",
+    "name": "Kerala PSC Notifications",
+    "url": "https://www.keralapsc.gov.in/notifications",
+    "content": "Live Exam Notifications — All Kerala PSC Cadres",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 208,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Kerala PYQs",
+    "name": "Kerala PSC Previous Question Papers (English)",
+    "url": "https://www.keralapsc.gov.in/previous-question-papers",
+    "content": "Official PYQ PDFs Archive — Kerala PSC LDC, AE, Technical, Degree",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 209,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Kerala PYQs",
+    "name": "Kerala PSC Previous Question Papers (Malayalam)",
+    "url": "https://www.keralapsc.gov.in/ml/previous-question-papers?tid=All&page=27",
+    "content": "Official Malayalam-Medium PYQ PDFs Archive",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 210,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Andhra Pradesh",
+    "name": "APPSC Main Portal",
+    "url": "https://psc.ap.gov.in/",
+    "content": "Official Commission Portal — APPSC Group 1, 2, 3, 4, JL/DL",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 211,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Andhra Pradesh",
+    "name": "APPSC Active Recruitment Portal",
+    "url": "https://portal-psc.ap.gov.in/",
+    "content": "Notifications, Old QPs & Response Sheets — APPSC Group 1/2",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 212,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Telangana",
+    "name": "TGPSC (formerly TSPSC) Main Portal",
+    "url": "https://www.tgpsc.gov.in/",
+    "content": "OTR, Response Sheets & Final Keys — TGPSC Group 1–4, AEE, Technical",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 213,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Odisha",
+    "name": "OPSC Main Portal",
+    "url": "http://www.opsc.gov.in/",
+    "content": "Official Commission Portal — OPSC OCS, OJS, ASO, AEE, Medical",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 214,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Assam",
+    "name": "APSC Main Portal",
+    "url": "http://apsc.nic.in/",
+    "content": "Official Commission Portal — APSC CCE, AE, AAO, Lecturer",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 215,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Assam Apply",
+    "name": "APSC Online Recruitment Portal",
+    "url": "https://apscrecruitment.in/",
+    "content": "Live Applications & Helpdesk — APSC Direct & Grade-IV",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 216,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Punjab",
+    "name": "PPSC Main Portal",
+    "url": "https://www.ppsc.gov.in/",
+    "content": "Official Commission Portal — PPSC PCS, Naib Tehsildar, JE, AE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 217,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Himachal Pradesh",
+    "name": "HPPSC Main Portal",
+    "url": "https://hppsc.hp.gov.in/",
+    "content": "Official Commission Portal — HPPSC HAS, Allied, PGT, AE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 218,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Jammu & Kashmir",
+    "name": "JKPSC Main Portal",
+    "url": "http://jkpsc.nic.in/",
+    "content": "Official Commission Portal — JKPSC JKAS, JKCS, MO, ACF",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 219,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Goa",
+    "name": "Goa PSC Main Portal",
+    "url": "https://gpsc.goa.gov.in/",
+    "content": "Official Commission Portal — Goa Civil Services & Gazetted Posts",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 220,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Goa OTR",
+    "name": "Goa PSC FRVS Apply Portal",
+    "url": "https://frvsgpsc.goa.gov.in/apply",
+    "content": "Biometric OTR, Notifications, Exam Scheme & Admit Cards",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 221,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Manipur",
+    "name": "Manipur PSC Main Portal",
+    "url": "https://mpscmanipur.gov.in/",
+    "content": "Notices, Specimen Booklets & Answer Keys — Manipur MCS, AE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 222,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Meghalaya",
+    "name": "Meghalaya PSC Main Portal",
+    "url": "https://mpsc.meghalaya.gov.in/",
+    "content": "Exam Programmes, Results & Notices — Meghalaya MCS, LDA, CDPO",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 223,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Mizoram",
+    "name": "Mizoram PSC Home Portal",
+    "url": "https://mpsc.mizoram.gov.in/page/home",
+    "content": "Old Question Papers (2025–2027), Results & RTI — Mizoram MCS, MPS",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 224,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Mizoram OTR",
+    "name": "Mizoram PSC Online Portal",
+    "url": "https://mpsconline.mizoram.gov.in/",
+    "content": "OTR & Direct Recruitment — Teachers, Informatics, JE",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 225,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Nagaland",
+    "name": "Nagaland PSC Main Portal",
+    "url": "https://npsc.nagaland.gov.in/",
+    "content": "Notifications, Results, Marks & Downloads — Nagaland CESE, Steno, LDA",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 226,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Sikkim",
+    "name": "Sikkim PSC Main Portal",
+    "url": "https://spsc.sikkim.gov.in/",
+    "content": "Official Commission Portal — Sikkim SPS, GDMO, Asst Professor",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 227,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Sikkim Apply",
+    "name": "Sikkim PSC Online Application (NIC)",
+    "url": "https://spscrecruitment.sikkim.gov.in/",
+    "content": "NIC ORA Registration & Admit Cards — Sikkim PSC Direct Recruitment",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 228,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Tripura",
+    "name": "Tripura PSC Main Portal",
+    "url": "https://tpsc.tripura.gov.in/",
+    "content": "Official Commission Portal — Tripura TCS, TPS, Combined, Medical",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 229,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Tripura Apply",
+    "name": "Tripura PSC Online Application Portal",
+    "url": "https://tpsc.onlinetripura.in/",
+    "content": "Application Form Portal — Tripura PSC Active Recruitments",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 230,
+    "section": "8. All 29 Indian State Public Service Commissions (State PSCs)",
+    "tier": "Arunachal Pradesh",
+    "name": "Arunachal Pradesh PSC Main Portal",
+    "url": "http://www.appsc.gov.in/",
+    "content": "Official Commission Portal — APPSC CCE, AE, Forest, Technical",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 231,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "UP Police",
+    "name": "UPPRPB (UP Police) Main Portal",
+    "url": "https://uppbpb.gov.in/",
+    "content": "Recruitment Notices & Releases — UP Police Constable, SI, ASI, Homeguard",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 232,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "UP Police Notices",
+    "name": "UPPRPB Notice Board Archive",
+    "url": "https://uppbpb.gov.in/home/notice",
+    "content": "Chronological Notice Archive — PET/PST, Final Results & GOs",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 233,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "UP Police OTR",
+    "name": "UPPRPB OTR & Application Portal",
+    "url": "https://www.upprpb.in/",
+    "content": "OTR, FAQs, Video Guides & Apply — UP Police 2026+",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 234,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Bihar Sub.",
+    "name": "BSSC Main Portal",
+    "url": "https://bssc.bihar.gov.in/",
+    "content": "Commission Info, Rules & Advertisements — BSSC Inter Level, CGL, Group C/D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 235,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Bihar Sub.",
+    "name": "BSSC Notice Board",
+    "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+    "content": "Answer Keys, Syllabus & Admit Cards — BSSC Steno, Inter Level",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 236,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Bihar Police SI",
+    "name": "BPSSC Main Portal",
+    "url": "https://bpssc.bihar.gov.in/",
+    "content": "Notices, Admit Cards, Marks & Results — Bihar Police SI, ASI, Sergeant, ESI",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 237,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Bihar Police",
+    "name": "CSBC (Bihar Police) Main Portal",
+    "url": "https://csbc.bihar.gov.in/",
+    "content": "Results, PET Notices & Advertisements — Bihar Police Constable, Driver",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 238,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Haryana Sub.",
+    "name": "HSSC Official Public Notice Endpoint",
+    "url": "https://www.hssc.gov.in/file/ac1f26ae-9859-10f6-8198-8add16c5000a/publicNotice",
+    "content": "Official Notice PDF — HSSC CET, Group C & Group D",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 239,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Uttarakhand Sub.",
+    "name": "UKSSSC Main Portal",
+    "url": "https://sssc.uk.gov.in/",
+    "content": "Syllabus, Notices, Results & Orders — UKSSSC Group C, Forest Guard, VDO, LT",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 240,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Uttarakhand Sub.",
+    "name": "UKSSSC Recruitment Notification Archive",
+    "url": "https://sssc.uk.gov.in/document-category/recuritment-notification/",
+    "content": "Downloadable Notification PDFs — Constable, SI, Accountant, Scaler",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 241,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Uttarakhand Apply",
+    "name": "UKSSSC Application Portal",
+    "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Advertisements.aspx",
+    "content": "Live Advertisements & Apply Links — UKSSSC Group C",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 242,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Jharkhand Sub.",
+    "name": "JSSC Online Registration Sub-portal",
+    "url": "https://jssc.onlinereg.in/param23/faq.html",
+    "content": "Application FAQ & Instructions — JSSC Combined & Municipal Exams",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 243,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "MP Vyapam/ESB",
+    "name": "MPESB (formerly Vyapam/PEB) Application Portal",
+    "url": "https://esb.mponline.gov.in/",
+    "content": "Candidate Profiling, eKYC & Apply — MP Police, Group 2/3/4, Patwari, Sub-Eng",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 244,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Delhi Sub.",
+    "name": "DSSSB Main Portal",
+    "url": "https://dsssb.delhi.gov.in/",
+    "content": "Results, e-Dossiers, Cut-offs & Notices — DSSSB TGT/PGT/PRT, LDC, MTS, JE, AE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 245,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Delhi Sub.",
+    "name": "DSSSB Vacancies Archive",
+    "url": "https://dsssb.delhi.gov.in/dsssb-vacancies",
+    "content": "Vacancy Notices & Corrigenda PDFs — DSSSB Combined Exams",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 246,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "J&K Sub.",
+    "name": "JKSSB Main Portal",
+    "url": "https://jkssb.nic.in/",
+    "content": "Official Board Portal — JKSSB UT/Divisional/District Cadre, SI, Patwari",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 247,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "J&K Sub.",
+    "name": "JKSSB What's New Archive",
+    "url": "https://jkssb.nic.in/whatsnew.html",
+    "content": "Latest Notifications & Edit Windows — JKSSB Active Recruitments",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 248,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Odisha Sub.",
+    "name": "OSSSC Main Portal",
+    "url": "https://www.osssc.gov.in/",
+    "content": "Advertisements & CRE Notices — OSSSC RI, ARI, Amin, JA, Nursing, Pharmacist",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 249,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Maharashtra Police",
+    "name": "Maharashtra Police Recruitment Notice Page",
+    "url": "https://www.mahapolice.gov.in/police-recru.php",
+    "content": "Official Recruitment Redirect Notice — Maharashtra Police Constable / SRPF",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 250,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Maharashtra Police",
+    "name": "Maharashtra Police Selection Lists & Keys",
+    "url": "https://www.mahapolice.gov.in/police-recruitment.php",
+    "content": "District-wise Merit Lists, PET & Answer Keys — MahaBharti",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 251,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "Telangana Police",
+    "name": "TGPRB (formerly TSLPRB) Main Portal",
+    "url": "https://www.tgprb.in/",
+    "content": "Notifications, Preliminary Keys & Cut-offs — Telangana Police SI, PC, Fire, Warder",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 252,
+    "section": "9. State Subordinate Services (Group C & D) & State Police Boards",
+    "tier": "WB Police",
+    "name": "WBPRB Official Recruitment Notification PDF",
+    "url": "https://prb.wb.gov.in/uploads/recruitment/179863406046034.pdf",
+    "content": "Official Recruitment Notification PDF — WB Police Constable / SI",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 253,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Apex Testing Body",
+    "name": "NTA New Unified Candidate Portal",
+    "url": "https://nta.gov.in/",
+    "content": "Exam Windows, Notices & Prep Links — JEE Main, NEET UG, CUET, UGC-NET, CSIR-NET",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 254,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Apex Testing Body",
+    "name": "NTA Legacy Portal",
+    "url": "https://nta.ac.in/",
+    "content": "Public Notices, Exam List & Historical Downloads — All NTA Exams",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 255,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Apex Testing Body",
+    "name": "NTA All Exams Directory",
+    "url": "https://nta.gov.in/exams/",
+    "content": "2026–27 Exam Schedule & Status Directory (20+ National Exams)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 256,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Free Mock Tests",
+    "name": "NTA Exam Prep Karo (Abhyas Successor)",
+    "url": "https://nta.gov.in/prepare/nta-abhyas/",
+    "content": "Official Free CBT Practice Portal Info — JEE Main, NEET UG, CUET, UGC-NET",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 257,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Free Mock Tests",
+    "name": "NTA ExamPrepKaro Web App Login",
+    "url": "https://examprepkaro.nta.gov.in/login",
+    "content": "Official CBT Mock Tests & Analytics — Free (APAAR/Aadhaar/OTP Login)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 258,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Free Mock Tests",
+    "name": "NTA Abhyas Getting Started (Legacy)",
+    "url": "http://www.nta.ac.in/Abhyas/started",
+    "content": "Offline Test Download Guide — JEE Main & NEET UG Mock Tests",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 259,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Engineering UG",
+    "name": "JEE (Main) Official Portal",
+    "url": "https://jeemain.nta.nic.in/",
+    "content": "Syllabus, Bulletin, Notices & Results — NIT/IIIT/GFTI Admissions",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 260,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Engineering UG",
+    "name": "JEE (Advanced) Official Portal",
+    "url": "https://jeeadv.ac.in/",
+    "content": "Exam Info, Notices & IIT Links — IIT B.Tech / Dual Degree",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 261,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Engineering PYQs",
+    "name": "JEE (Advanced) Past Question Papers Archive",
+    "url": "https://jeeadv.ac.in/archive.html",
+    "content": "Official Historical PYQ PDF Archive — JEE Advanced",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 262,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Medical UG",
+    "name": "NEET (UG) Official Portal",
+    "url": "https://neet.nta.nic.in/",
+    "content": "Syllabus, Answer Keys, OMR & Results — MBBS, BDS, AYUSH, BVSc",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 263,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Medical Archive",
+    "name": "NEET (UG) 2025 Archive",
+    "url": "https://neet.nta.nic.in/neetug-2025/",
+    "content": "Historical Archive Page — NEET UG Prior-Cycle Verification",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 264,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "University UG",
+    "name": "CUET (UG) Official Portal",
+    "url": "https://cuet.nta.nic.in/",
+    "content": "Notices, Bulletins & Score Cards — Central & Participating Universities",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 265,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "University PG",
+    "name": "CUET (PG) Official Notice (NTA PDF)",
+    "url": "https://nta.ac.in/Download/Notice/Notice_20250103091635.pdf",
+    "content": "Official Public Notice & Paper Codes — Central University PG",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 266,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Fellowship",
+    "name": "UGC-NET Official Portal",
+    "url": "https://ugcnet.nta.nic.in/",
+    "content": "Information Bulletin, Answer Keys & Notices — Assistant Professor, JRF, PhD",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 267,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Science Fellowship",
+    "name": "Joint CSIR-UGC NET Official Portal",
+    "url": "https://csirnet.nta.nic.in/",
+    "content": "Notices, Answer Keys & E-Certificates — Science JRF / Lectureship",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 268,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Engineering PG/PSU",
+    "name": "GATE 2026 Official Portal (IIT Guwahati)",
+    "url": "https://gate2026.iitg.ac.in/",
+    "content": "Syllabus, Schedule, Notices & Papers — M.Tech/PhD & PSU Recruitment",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 269,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "GATE Bulk PYQs",
+    "name": "GATE 2026 Downloads & Bulk PYQs (2007–2025)",
+    "url": "https://gate2026.iitg.ac.in/download.html",
+    "content": "Official Bulk Question Paper Archive (2007–2025) — All 30 GATE Papers",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 270,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "GATE Master Keys",
+    "name": "GATE 2025 Master QPs & Final Keys (IIT Roorkee)",
+    "url": "https://gate2025.iitr.ac.in/question-papers.html",
+    "content": "Official Master QPs & Final Answer Keys (AE through XL, DA, XE-I)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 271,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Science PG",
+    "name": "IIT JAM 2026 Official Portal (IIT Bombay)",
+    "url": "https://jam2026.iitb.ac.in/",
+    "content": "Admission Info, Reports & JOAPS Notices — M.Sc./Int. PhD at IITs & IISc",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 272,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Management",
+    "name": "IIM CAT 2026 Official Portal",
+    "url": "https://iimcat.ac.in/",
+    "content": "Bulletins, Mock Test, Scoring Process & Keys — IIMs & Top MBA Programs",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 273,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Law Entrance",
+    "name": "CLAT Consortium of NLUs Portal",
+    "url": "https://consortiumofnlus.ac.in/",
+    "content": "Press Releases & Exam Announcements — 5-Year LL.B. & LL.M.",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 274,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Law Entrance",
+    "name": "CLAT 2027 Registration Portal",
+    "url": "https://consortiumofnlus.ac.in/clat-2027/",
+    "content": "CLAT UG & PG 2027 Application & Info Portal",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 275,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Medical / Nursing",
+    "name": "AIIMS Exams Main Portal",
+    "url": "https://aiimsexams.ac.in/",
+    "content": "Academic, NORCET, CRE & PhD Notices — AIIMS PG, NORCET, CRE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 276,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Medical PG",
+    "name": "AIIMS INI-CET PG Official Notice",
+    "url": "https://aiimsexams.ac.in/advertisement/69c8069d80ef498688f01438",
+    "content": "Prospectus, Seat Matrix & Notification — INI-CET",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 277,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Medical PG",
+    "name": "NBEMS Legacy Official Portal",
+    "url": "https://nbe.edu.in/",
+    "content": "Archive & Redirect to natboard.edu.in — NEET PG, FMGE, DNB, DrNB",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 278,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Medical PG",
+    "name": "NBEMS Exam View Portal",
+    "url": "https://natboard.edu.in/viewnbeexam?exam=g",
+    "content": "NBEMS Official Examination View — NEET PG, NEET MDS, NEET SS, FMGE",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 279,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Atomic Energy",
+    "name": "BARC OCES/DGFS Official Portal",
+    "url": "https://barcocesexam.in/",
+    "content": "Engineering & Science Brochures & Apply — Scientific Officer (BARC/IGCAR/IPR)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 280,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Space Recruitment",
+    "name": "ISRO Careers Main Portal",
+    "url": "https://www.isro.gov.in/Careers.html",
+    "content": "ICRB & Centre-wise Notices, Keys & Panels — Scientist/Engineer 'SC', TA, Tech-B",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 281,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Space Recruitment",
+    "name": "ISRO ICRB Scientist/Engineer Recruitment",
+    "url": "https://www.isro.gov.in/ICRB_Recruitment12.html",
+    "content": "Advt, GATE Cut-off PDFs & Selection Panels — ISRO ICRB",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 282,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Space PYQs",
+    "name": "ISRO Old Question Papers Hub",
+    "url": "https://www.isro.gov.in/OldQuestionPapers.html",
+    "content": "Hub for SAC, SHAR, VSSC & PRL PYQ Archives — Scientist, TA, Technician-B",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 283,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Space PYQs",
+    "name": "ISRO PRL Old Question Papers Archive (2018–2025)",
+    "url": "https://www.isro.gov.in/Prl_old_questionPapers.html",
+    "content": "Official PYQ PDFs (2018–2025) — TA, Technician-B, Assistant, JPA",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 284,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Space PYQs (Hindi)",
+    "name": "ISRO PRL Old Question Papers (Hindi Portal)",
+    "url": "https://www.isro.gov.in/ISRO_HINDI/Prl_old_questionPapers.html",
+    "content": "Hindi Mirror of Official ISRO PYQ PDFs (2018–2025)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 285,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Teacher Eligibility",
+    "name": "CTET Main Portal (CBSE)",
+    "url": "https://ctet.nic.in/",
+    "content": "Bulletins, OMR/Key Notices & Admit Cards — CTET Papers I & II",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 286,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Central Schools",
+    "name": "KVS (Kendriya Vidyalaya Sangathan) Portal",
+    "url": "https://kvs.gov.in/",
+    "content": "Recruitment Rules, Notices, Syllabus & Keys — KVS PGT, TGT, PRT, Non-Teaching",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 287,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Central Schools",
+    "name": "NVS (Navodaya Vidyalaya Samiti) Portal",
+    "url": "https://admissions.navodaya.gov.in/",
+    "content": "Official NVS Portal Login & Admissions Reference",
+    "license": "Free Registration / Public",
+    "mirrorable": false
+  },
+  {
+    "id": 288,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Tribal Schools",
+    "name": "EMRS / NESTS Official Portal",
+    "url": "https://nests.tribal.gov.in/",
+    "content": "Tier-I/II Results & Notices — EMRS TGT, PGT, Hostel Warden, Accountant",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 289,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Defence Schools",
+    "name": "AWES (Army Public Schools) Info Portal",
+    "url": "https://awesaps.in/",
+    "content": "AWES & FDRC Overview — Army Public School PRT/TGT/PGT (OST)",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 290,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Higher Ed Regulator",
+    "name": "UGC Official Portal",
+    "url": "https://www.ugc.gov.in/",
+    "content": "Regulations, Fellowships, HEI Lists & NCrF — UGC-NET, PhD Rules",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  },
+  {
+    "id": 291,
+    "section": "10. National Entrance, Engineering, Medical, Research & Teaching Portals",
+    "tier": "Tech Ed Regulator",
+    "name": "AICTE Official Portal",
+    "url": "https://www.aicte.gov.in/",
+    "content": "APH Handbook, Schemes & Approved Technical Colleges",
+    "license": "Free / Govt Public Access",
+    "mirrorable": false
+  }
+]
