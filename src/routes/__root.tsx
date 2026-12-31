@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const THEME_BOOT = `(function(){try{var t=localStorage.getItem("adhyayan-theme");var d=t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.dataset.theme="dark";}catch(e){}})();`;
+const THEME_BOOT = `(function(){try{var t=localStorage.getItem("adhyayan-theme");if(t!=="light")document.documentElement.dataset.theme="dark";}catch(e){document.documentElement.dataset.theme="dark";}})();`;
 
 export const Route = createRootRoute({
   head: () => ({
@@ -16,7 +16,7 @@ export const Route = createRootRoute({
         content:
           "541 live-verified official and open portals for Indian competitive exams and global open textbooks, courses, research, and olympiads.",
       },
-      { name: "theme-color", content: "#2a3278" },
+      { name: "theme-color", content: "#07040f" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
@@ -27,7 +27,7 @@ export const Route = createRootRoute({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;500;600;700&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700&display=swap",
       },
     ],
   }),

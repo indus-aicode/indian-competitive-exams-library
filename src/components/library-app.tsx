@@ -46,7 +46,7 @@ export function LibraryApp() {
   const [view, setView] = useState<ViewMode>("cards");
   const [saved, setSaved] = useState<number[]>([]);
   const [ready, setReady] = useState(false);
-  const [theme, setTheme] = useState<"light" | "dark">("light");
+  const [theme, setTheme] = useState<"light" | "dark">("dark");
   const [copiedId, setCopiedId] = useState<number | null>(null);
   const [toast, setToast] = useState<string | null>(null);
   const searchRef = useRef<HTMLInputElement>(null);
@@ -202,8 +202,8 @@ export function LibraryApp() {
       <header className="border-b border-line">
         <div className="mx-auto max-w-6xl px-4 pb-5 pt-5 sm:pt-8">
           <div className="flex items-start justify-between gap-4">
-            <p className="text-xs font-semibold uppercase tracking-widest text-amber">
-              Open-access directory · Verified December 2026
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-amber">
+              Vice night terminal · India + global
             </p>
             <button
               type="button"
@@ -212,11 +212,11 @@ export function LibraryApp() {
               aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
             >
               {theme === "dark" ? <Sun className="size-4" aria-hidden="true" /> : <Moon className="size-4" aria-hidden="true" />}
-              <span className="hidden sm:inline">{theme === "dark" ? "Light" : "Dark"}</span>
+              <span className="hidden sm:inline">{theme === "dark" ? "Day" : "Night"}</span>
             </button>
           </div>
 
-          <h1 className="mt-2 max-w-3xl font-display text-3xl leading-[1.05] text-ink sm:text-5xl">
+          <h1 className="mt-2 max-w-4xl font-display text-5xl leading-[0.88] text-ink sm:text-7xl">
             Indian Competitive Exams Digital Library
           </h1>
           <p className="mt-2 max-w-2xl text-base text-muted">
